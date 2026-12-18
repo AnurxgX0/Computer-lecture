@@ -1,462 +1,63 @@
 {
   "title": "Computer Science — Linked List",
-  "subtitle": "Computer Fundamentals — Verified Questions",
+  "subtitle": "Data Structures — Linked List Concepts",
   "section": "Computer",
   "section_title": "Computer",
   "questions": [
     {
-      "q": "Which of the following is/are the open-source software(s)?\nI. PHP\nII. Apache",
-      "o": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
-      "a": 2,
-      "e": "Both PHP and Apache are open-source software.",
-      "img": null
-    },
-    {
-      "q": "In the digital realm, the legal rights to protect an invention or creation in intellectual property are given to whom?",
-      "o": ["Employee", "Seller", "Creator/Inventor", "Buyers"],
-      "a": 2,
-      "e": "IPR rights are given to the creator/inventor.",
-      "img": null
-    },
-    {
-      "q": "IPR (Intellectual Property Right) is given for how much time in the digital realm?",
-      "o": ["Certain period of time", "Unlimited period of time", "Uncertain period of time", "Depending on a case-to-case basis"],
+      "q": "Linked List is a _____ data structure.",
+      "o": ["Linear", "Non-linear", "Virtual", "Imaginary"],
       "a": 0,
-      "e": "IPR is granted for a certain period of time.",
+      "e": "Linked List is a linear data structure.",
       "img": null
     },
     {
-      "q": "_____ enables the creator or owner to earn recognition or financial benefit from using their creation or invention.",
-      "o": ["Patent", "Copyright", "Intellectual property right", "Data protection"],
-      "a": 2,
-      "e": "Intellectual property right enables the creator or owner to earn recognition or financial benefit.",
-      "img": null
-    },
-    {
-      "q": "Which among the following is correct in the context of privacy issues in social media and online platforms?",
-      "o": ["The sharing on social media, especially by children, must be monitored at all times.", "The addiction to social media does not hamper the academic performance of a student.", "Rumours and fake news cannot put the administration at risk.", "Mishandling of social media cannot create tension in law and order."],
-      "a": 0,
-      "e": "The sharing on social media, especially by children, must be monitored at all times.",
-      "img": null
-    },
-    {
-      "q": "In the context of the Digital Personal Data Protection Act, 2023, which of the following is correct?",
-      "o": ["\"Child\" means an individual who has not completed the age of eighteen years.", "\"Digital personal data\" means personal data in physical form.", "\"Chairperson\" does not mean the chairperson of the board.", "\"Data\" means representation of facts only."],
-      "a": 0,
-      "e": "A \"Child\" means an individual who has not completed eighteen years of age.",
-      "img": null
-    },
-    {
-      "q": "Match the AI Ethics with its correct description.\nAI Ethics:\nI. Data privacy\nII. K-anonymity\nIII. L-diversity\nDescription:\n1. It is a standard metric that measures how many users in a database share a particular attribute.\n2. It is a trade-off between the amount of data collected and the performance of a product or service.\n3. It extends the idea by merging several sensitive attributes together.",
-      "o": ["I-1, II-3, III-2", "I-2, II-1, III-3", "I-1, II-2, III-3", "I-2, II-3, III-1"],
+      "q": "If the recursive approach of linear search is used to search a key in a linked list of n elements, then what are the time and space complexities to search an element in a linked list?",
+      "o": ["Time Complexity = O(n), Space Complexity = O(1)", "Time Complexity = O(1), Space Complexity = O(1)", "Time Complexity = O(1), Space Complexity = O(n)", "Time Complexity = O(n), Space Complexity = O(n)"],
       "a": 3,
-      "e": "Data privacy is a trade-off (I-2), K-anonymity measures shared attributes (II-1), L-diversity merges sensitive attributes (III-3).",
+      "e": "Recursive linear search takes O(n) time and O(n) space due to recursion stack.",
       "img": null
     },
     {
-      "q": "Which of the following is not malware?",
-      "o": ["Adware", "Keylogger", "Explorer", "Worm"],
+      "q": "Which of the following is an advantage of the linked list over an array?",
+      "o": ["A linked list takes less storage to store n elements as compared to an array.", "A linked list takes less time to access the iᵗʰ element as compared to an array.", "Inserting an element at the beginning of the linked list takes less time as compared to an array.", "Inserting an element as the last element of the linked list takes less time as compared to an array."],
       "a": 2,
-      "e": "Explorer is not malware.",
+      "e": "Inserting at the beginning of a linked list is O(1) vs O(n) for an array due to shifting.",
       "img": null
     },
     {
-      "q": "Copying a computer program/software without the permission of its authors is called:",
-      "o": ["Larceny", "Software piracy", "Highway robbery", "More than one of the above"],
-      "a": 1,
-      "e": "Copying software without permission is software piracy.",
-      "img": null
-    },
-    {
-      "q": "Source code is available to view, modify and redistribute in:",
-      "o": ["Open source", "Licensed", "Proprietary", "More than one of the above"],
-      "a": 0,
-      "e": "Open source software allows viewing, modifying and redistributing source code.",
-      "img": null
-    },
-    {
-      "q": "Choose the correct option for the following statement: Phishing is an unlawful activity where:",
-      "o": ["A computer system is accessed in an unauthorized manner.", "Fake emails that look similar to the original are sent to users to fraudulently collect banking and credit card details.", "The attacker blocks all the data and access to the computer system.", "A virus is installed on the computer system without permission."],
-      "a": 1,
-      "e": "Phishing uses fake emails to fraudulently collect banking and credit card details.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is not an example of open-source software?",
-      "o": ["Linux", "Android", "Photoshop", "OpenOffice"],
+      "q": "What is the value of ((Start → Next) → Next) → Info in the given list? Start → [125] → [140] → [128] → [130] → NULL",
+      "o": ["125", "140", "128", "130"],
       "a": 2,
-      "e": "Photoshop is proprietary software, not open-source.",
+      "e": "Start → Next = 140, → Next = 128, so Info = 128.",
       "img": null
     },
     {
-      "q": "What is the name given to the act of gaining illegal entry to computer files through remote terminals or microcomputers?",
-      "o": ["Hacking", "Decoding", "Beating the system", "More than one of the above"],
-      "a": 0,
-      "e": "Gaining illegal entry to computer files is hacking.",
-      "img": null
-    },
-    {
-      "q": "The main purpose of the Data Protection Act is to:",
-      "o": ["Protect personal privacy", "Prevent viruses", "Increase the security of computer systems", "Reduce project failures"],
-      "a": 0,
-      "e": "The main purpose is to protect personal privacy.",
-      "img": null
-    },
-    {
-      "q": "A scientist invents a new, non-obvious method for purifying water and wants to prevent others from making or selling this specific technology for a limited period of 20 years. Which protection should they apply for?",
-      "o": ["Patent", "Geographical Indication", "Industrial Design", "Copyright"],
-      "a": 0,
-      "e": "A patent protects new inventions for a limited period.",
-      "img": null
-    },
-    {
-      "q": "Sangeeta asks her colleague for her project work and then copies the entire work and submits it to her team leader, claiming it to be her own work. The act performed by Sangeeta is known as:",
-      "o": ["Phishing", "Plagiarism", "Spamming", "Virus"],
-      "a": 1,
-      "e": "Copying someone's work and claiming it as your own is plagiarism.",
-      "img": null
-    },
-    {
-      "q": "In the field of computers, what is GPL?",
-      "o": ["Free and Open-Source Software License", "General Protection of Licenses", "Generic Programming Language", "A Popular Programming Logical Algorithm"],
-      "a": 0,
-      "e": "GPL stands for GNU General Public License, a free and open-source software license.",
-      "img": null
-    },
-    {
-      "q": "In the field of computers, GPL stands for:",
-      "o": ["GNU General Public License", "General Protection of Licenses", "Generic Programming Language", "A Popular Programming Logical Algorithm"],
-      "a": 0,
-      "e": "GPL stands for GNU General Public License.",
-      "img": null
-    },
-    {
-      "q": "Which of the following statements is incorrect?",
-      "o": ["Usernames and passwords can be safely shared among close friends.", "A digital signature is not a barrier for authentic communications, like financial transactions.", "Cybercrime refers to any crime that involves a computer and a network.", "Identity theft is a cybercrime."],
-      "a": 0,
-      "e": "Usernames and passwords should not be shared even with close friends.",
-      "img": null
-    },
-    {
-      "q": "Which of the following statements is correct?",
-      "o": ["CAPTCHA is used to identify whether the user is human or computer.", "A cookie stores a bit of information about the user in a text file.", "It is safe to use \"Username\" as a password.", "Browser software is required to access websites."],
-      "a": 3,
-      "e": "Browser software is required to access websites.",
-      "img": null
-    },
-    {
-      "q": "Which of the following could be a disadvantage of open-source software?",
-      "o": ["High-quality software with lots of features", "Not as customizable", "May not have been tested as much as proprietary software, so might have bugs", "You can edit the source code to customize it"],
+      "q": "Consider a singly linked list containing n elements in which A is the address of the starting node of the linked list. If we first convert the linked list to an array, then sort the array elements, and then create a new linked list from the elements of the sorted array, what is the number of operations required to traverse the linked list and store its data values in an additional array before applying sorting?",
+      "o": ["O(n log n)", "O(log n)", "O(n)", "O(n²)"],
       "a": 2,
-      "e": "Open-source software may not have been tested as much as proprietary software, so might have bugs.",
+      "e": "Traversing n nodes and storing data values takes O(n) operations.",
       "img": null
     },
     {
-      "q": "Which among the following is the expansion of PPA?",
-      "o": ["Provisional Patent Agreement", "Patent Protection Act", "Patent Protection Application", "Provisional Patent Application"],
-      "a": 3,
-      "e": "PPA stands for Provisional Patent Application.",
-      "img": null
-    },
-    {
-      "q": "Which is correct with respect to the patenting process?",
-      "o": ["Extant knowledge is patentable", "Extant knowledge is not patentable", "Both are right", "Both are wrong"],
-      "a": 1,
-      "e": "Extant knowledge is not patentable.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is a common requirement found in both the Apache License and the GPL in software licensing?",
-      "o": ["Both prevent the code from being used on mobile devices.", "Both require the final version of the product to be strictly non-commercial.", "Both require you to pay a fee to the original developers.", "Both require that all modified files include prominent notices stating that you changed the files."],
-      "a": 3,
-      "e": "Both require that all modified files include prominent notices stating that you changed the files.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is referred to as using a computer to commit real-world crimes with respect to cyberlaw?",
-      "o": ["Computer as a target", "Computer as a person", "Computer as a weapon", "Computer as a system"],
+      "q": "Which of the following statements is/are true?\nP: The size of a linked list can grow and shrink dynamically during runtime based on the operations performed.\nQ: Unlike arrays, linked lists allow for constant-time access to elements by index.\nR: The dynamic nature of linked lists means that memory for nodes is allocated only when necessary, leading to better space utilisation.",
+      "o": ["P, Q, R", "Only P and Q", "Only P and R", "Only P"],
       "a": 2,
-      "e": "Computer as a weapon refers to using a computer to commit real-world crimes.",
+      "e": "P is true (dynamic size). Q is false (linked list access is O(n)). R is true (dynamic allocation).",
       "img": null
     },
     {
-      "q": "Which one of the following should not be considered a cybercrime?",
-      "o": ["Picking up 100 new and empty pen drives from a stall and running away without making payment.", "Sending an email containing threatening text.", "Posting provocative text on a social media site to damage someone's identity.", "Getting access to someone's online bank account and transferring funds without the owner's consent."],
-      "a": 0,
-      "e": "Stealing physical pen drives from a stall is theft, not cybercrime.",
-      "img": null
-    },
-    {
-      "q": "Which of the following cannot be reported as a cybercrime?",
-      "o": ["Threatening someone on a social media platform", "Theft of a brand-new hard disk from a showroom", "Sharing of pornographic content online", "Entering someone's online bank account and transferring money from there without his/her consent"],
-      "a": 1,
-      "e": "Theft of a physical hard disk from a showroom is theft, not cybercrime.",
-      "img": null
-    },
-    {
-      "q": "Which of the following cannot be registered under cybercrime?",
-      "o": ["Sending pornographic material online", "Stealing brand-new internet routers from a showroom", "Accessing the CCTV camera of a private company without their knowledge", "Sending threats on social media accounts"],
-      "a": 1,
-      "e": "Stealing physical internet routers from a showroom is theft, not cybercrime.",
-      "img": null
-    },
-    {
-      "q": "Bullying people online on social media, messaging platforms or gaming platforms is known as:",
-      "o": ["Online bullying", "Cyberbullying", "Cyberstalking", "Phishing"],
-      "a": 1,
-      "e": "Bullying people online is known as cyberbullying.",
-      "img": null
-    },
-    {
-      "q": "A user receives an urgent email that appears to be from their bank, claiming their account will be suspended unless they click a link to verify their credentials. This specific type of social engineering attack is known as:",
-      "o": ["Phishing", "Trojan Horse", "Spyware", "Logic Bomb"],
-      "a": 0,
-      "e": "This is phishing.",
-      "img": null
-    },
-    {
-      "q": "Identify the term which refers to unauthorized real-time interception or monitoring of private communication between two entities over a network.",
-      "o": ["Eavesdropping", "Phishing", "Snooping", "Cyberstalking"],
-      "a": 0,
-      "e": "Unauthorized interception of private communication is eavesdropping.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is an example of a very strong password?",
-      "o": ["STRONG", "abc1234", "admin", "Ap9#2@cQ"],
+      "q": "Consider the given memory representation of a singly linked list where Start points to the address of the starting node of the linked list, which is in memory location 0.\n\nMemory Location | Item Value | Pointer to Next Element\n0               | A          | 4\n1               | E          | 3\n2               | B          | NULL\n3               | X          | 2\n4               | C          | 1\n\nIf you traverse all the elements from the given linked list, then which of the following is the correct order?",
+      "o": ["A, B, C, E, X", "A, E, B, X, C", "A, C, X, E, B", "A, C, E, X, B"],
       "a": 3,
-      "e": "Ap9#2@cQ is a strong password with mixed case, numbers and special characters.",
+      "e": "Start at 0(A) → 4(C) → 1(E) → 3(X) → 2(B) → NULL. Order: A, C, E, X, B.",
       "img": null
     },
     {
-      "q": "Out of the following, _____ software helps to protect computer systems from malware.",
-      "o": ["Web Browser", "Cookies", "Antivirus", "File Explorer"],
-      "a": 2,
-      "e": "Antivirus software protects computer systems from malware.",
-      "img": null
-    },
-    {
-      "q": "Which of the following will be considered a good password for an online account, keeping cyber safety in mind?",
-      "o": ["2#K9@Ytx*", "loveupapa", "1234ABCD", "myboss"],
-      "a": 0,
-      "e": "2#K9@Ytx* is a strong password.",
-      "img": null
-    },
-    {
-      "q": "Kaspersky, McAfee, Norton, etc., are popular examples of:",
-      "o": ["Antiviruses", "Trojan Horses", "Spam Viruses", "Worm Viruses"],
-      "a": 0,
-      "e": "Kaspersky, McAfee, Norton are antiviruses.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is not an antivirus program?",
-      "o": ["Tally Prime", "Microsoft Defender", "Norton 360", "Kaspersky"],
-      "a": 0,
-      "e": "Tally Prime is accounting software, not an antivirus.",
-      "img": null
-    },
-    {
-      "q": "Which one is not a physical threat?",
-      "o": ["Hacking", "Storm", "Fire", "Flood"],
-      "a": 0,
-      "e": "Hacking is not a physical threat.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is not a source of a virus entering your system?",
-      "o": ["Hard disk", "Pen drive", "Printouts", "Email attachment"],
-      "a": 2,
-      "e": "Printouts are not a source of a virus entering your system.",
-      "img": null
-    },
-    {
-      "q": "In Windows, which of the following helps protect users from malware and other potentially unwanted software?",
-      "o": ["Windows Mobility Center", "Windows Defender", "Indexing Options", "Windows Updates"],
-      "a": 1,
-      "e": "Windows Defender helps protect users from malware.",
-      "img": null
-    },
-    {
-      "q": "Sometimes text in picture format is shown on a web page, and you are asked to enter the same text in a text box. Such text shown in picture format is known as:",
-      "o": ["O.T.P.", "CAPTCHA", "Q.R. Code", "Link"],
-      "a": 1,
-      "e": "Text shown in picture format on a web page is known as CAPTCHA.",
-      "img": null
-    },
-    {
-      "q": "Which is known as a piece of program code that attaches itself to legitimate program code and runs when the legitimate program runs and harms the system?",
-      "o": ["Virus", "Program", "Process", "Thread"],
-      "a": 0,
-      "e": "A virus attaches itself to legitimate program code and harms the system.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is considered a good cyber-safe practice?",
-      "o": ["Using two-factor authentication", "Adding comments on every post regularly", "Uploading every trip's photos on social media regularly", "Keeping the same password for all accounts for ease of use"],
-      "a": 0,
-      "e": "Using two-factor authentication is a good cyber-safe practice.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is the first computer virus?",
-      "o": ["Sasser", "Blaster", "Creeper", "Both (A) and (C)"],
-      "a": 2,
-      "e": "Creeper is considered the first computer virus.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is not considered a good cyber-safe practice?",
-      "o": ["Saving passwords in a text file on the desktop", "Using two-factor authentication", "Changing online account passwords regularly", "Updating all apps/tools regularly"],
-      "a": 0,
-      "e": "Saving passwords in a text file on the desktop is not a good cyber-safe practice.",
-      "img": null
-    },
-    {
-      "q": "In computer science, what is the primary characteristic of a Trojan Horse malware?",
-      "o": ["It locks the user's files and demands payment.", "It is a hardware device used to intercept data.", "It replicates itself and spreads automatically to other computers.", "It misleads users by appearing as legitimate software while hiding its malicious intent."],
+      "q": "What is the primary advantage of a doubly linked list over a singly linked list?",
+      "o": ["It has faster insertion and deletion operations.", "It is easier to implement.", "It uses less memory.", "It allows traversal in both directions."],
       "a": 3,
-      "e": "A Trojan Horse misleads users by appearing as legitimate software while hiding its malicious intent.",
-      "img": null
-    },
-    {
-      "q": "This is a type of malware that we download onto our smartphones, disguised as useful apps or games, but usually takes control of our smartphones to damage and steal our data.",
-      "o": ["Virus", "Spam", "Trojan", "Phishing"],
-      "a": 2,
-      "e": "This describes a Trojan.",
-      "img": null
-    },
-    {
-      "q": "These are the types of programs we generally download onto our computer systems, disguised as useful and free software, but take control of our computer systems to damage our data.",
-      "o": ["Virus", "Spam", "Worm", "Trojan"],
-      "a": 3,
-      "e": "This describes a Trojan.",
-      "img": null
-    },
-    {
-      "q": "Which of the following is the least threat for virus infection?",
-      "o": ["Downloaded free software", "Downloaded email attachment", "Online printer", "Portable storage devices"],
-      "a": 2,
-      "e": "Online printer is the least threat for virus infection.",
-      "img": null
-    },
-    {
-      "q": "A computer virus is a software program which has the essential ability to:",
-      "o": ["Damage data", "Damage program", "Clone itself", "More than one of the above"],
-      "a": 2,
-      "e": "A computer virus has the essential ability to clone itself.",
-      "img": null
-    },
-    {
-      "q": "What is a multipartite virus?",
-      "o": ["Hybrid of macro virus and stealth virus", "Hybrid of virus and worms", "Hybrid of ActiveX and Java control", "Hybrid of program virus and boot sector virus"],
-      "a": 3,
-      "e": "A multipartite virus is a hybrid of program virus and boot sector virus.",
-      "img": null
-    },
-    {
-      "q": "The primary cyberlaw governing digital transactions and sensitive information in India is:",
-      "o": ["IT Act, 2000", "IT Act, 2003", "Data Protection Act, 2005", "Cyber Act, 2001"],
-      "a": 0,
-      "e": "The IT Act, 2000 is the primary cyberlaw governing digital transactions in India.",
-      "img": null
-    },
-    {
-      "q": "In which year was the Information Technology Act (IT Act) first enacted by the Government of India to provide legal recognition to electronic transactions and to address cyber-related issues?",
-      "o": ["2008", "1998", "2010", "2000"],
-      "a": 3,
-      "e": "The IT Act was first enacted in 2000.",
-      "img": null
-    },
-    {
-      "q": "Which of the following does not come under cybercrime under the IT Act, 2000?",
-      "o": ["Distributing child pornography over the internet", "Misusing personal information over the internet", "Using fake email messages to get personal information", "Stealing a monitor from a store"],
-      "a": 3,
-      "e": "Stealing a monitor from a store is theft, not cybercrime under IT Act, 2000.",
-      "img": null
-    },
-    {
-      "q": "What is the updated version of the IT Act, 2000 called?",
-      "o": ["IT Act, 2008", "Advanced IT Act, 2000", "Advanced IT Act, 2007", "IT Act, 2007"],
-      "a": 0,
-      "e": "The updated version is IT Act, 2008.",
-      "img": null
-    },
-    {
-      "q": "Which amendment to the Information Technology Act (IT Act) introduced significant provisions related to data protection and identity theft in computer and cyberlaw?",
-      "o": ["IT Amendment Act, 2000", "IT Amendment Act, 2018", "IT Amendment Act, 2008", "IT Amendment Act, 2005"],
-      "a": 2,
-      "e": "The IT Amendment Act, 2008 introduced significant provisions related to data protection and identity theft.",
-      "img": null
-    },
-    {
-      "q": "Which section of the IT Act (as amended in 2008) specifically addresses the punishment for \"identity theft,\" such as fraudulently using another person's digital signature or password?",
-      "o": ["Section 65", "Section 66C", "Section 67", "Section 70"],
-      "a": 1,
-      "e": "Section 66C addresses punishment for identity theft.",
-      "img": null
-    },
-    {
-      "q": "As per the recent notification of CERT-In, what is the time limit to report cyber incidents after their detection?",
-      "o": ["2 days", "1 day", "12 hours", "6 hours"],
-      "a": 3,
-      "e": "As per CERT-In, cyber incidents must be reported within 6 hours.",
-      "img": null
-    },
-    {
-      "q": "Under the Information Technology Act, 2000, what is the legal status granted to electronic records and digital signatures?",
-      "o": ["They are considered secondary evidence and require physical copies to be valid.", "They are granted the same legal recognition and validity as paper-based documents and handwritten signatures.", "They are only legally binding in transactions involving government departments.", "They have no legal standing in a court of law but are used for administrative convenience."],
-      "a": 1,
-      "e": "Electronic records and digital signatures are granted the same legal recognition and validity as paper-based documents and handwritten signatures.",
-      "img": null
-    },
-    {
-      "q": "Which organisation took the initiative for the implementation of the Right to Information Act in India?",
-      "o": ["Bharathiya Kisan Union", "Consumer Education and Research Centre", "Amnesty International", "Mazdoor Kisan Sakthi Sangathan"],
-      "a": 3,
-      "e": "Mazdoor Kisan Sakthi Sangathan took the initiative for RTI Act in India.",
-      "img": null
-    },
-    {
-      "q": "A digital signature certificate issued by a certifying authority of India comes under:",
-      "o": ["IT Act 2002", "IT Act 2001", "IT Act 2000", "None of these"],
-      "a": 2,
-      "e": "A digital signature certificate issued by a certifying authority of India comes under IT Act 2000.",
-      "img": null
-    },
-    {
-      "q": "Irreparable computers and other electronic goods are known as _____ in the tech world.",
-      "o": ["Man-made waste", "Natural waste", "Waste", "Electronic waste"],
-      "a": 3,
-      "e": "Irreparable computers and other electronic goods are known as electronic waste.",
-      "img": null
-    },
-    {
-      "q": "The E-Waste (Management) Rules, 2016 of India recognize two broad categories: IT and telecommunication equipment and consumer electrical and electronics, including which of the following materials?\nI. Fluorescent\nII. Mercury",
-      "o": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
-      "a": 2,
-      "e": "Both Fluorescent and Mercury are included.",
-      "img": null
-    },
-    {
-      "q": "Over half of the e-waste generated in the developed world is exported to developing countries, mainly to _____, where metals like copper, iron, silicon, nickel and gold are recovered during the recycling process.",
-      "o": ["Afghanistan", "Kazakhstan", "UAE", "India"],
-      "a": 3,
-      "e": "Over half of the e-waste is exported to India.",
-      "img": null
-    },
-    {
-      "q": "In e-waste management, from which factor does the exposure variability in electronic waste arise?",
-      "o": ["Type of E-waste", "Quantity of the pollutants in air", "Management processes of air pollution", "Medical waste"],
-      "a": 0,
-      "e": "Exposure variability arises from the type of E-waste.",
-      "img": null
-    },
-    {
-      "q": "What is the primary environmental concern associated with the \"informal recycling\" or burning of e-waste in open landfills?",
-      "o": ["The release of persistent organic pollutants (POPs) and toxic fumes like dioxins.", "An increase in the local temperature due to the heat generated by the devices.", "The depletion of atmospheric nitrogen levels.", "The creation of magnetic fields that interfere with local wildlife migration."],
-      "a": 0,
-      "e": "The release of persistent organic pollutants (POPs) and toxic fumes like dioxins is the primary concern.",
+      "e": "Doubly linked list has prev and next pointers, allowing bidirectional traversal.",
       "img": null
     }
   ]

@@ -13,7 +13,7 @@
     <header class="header">
       <div class="header-top">
         <div class="header-left">
-          <button class="btn outline" id="btn-back-home" onclick="renderHome()" style="padding:6px 12px; font-size:13px;">← Back</button>
+          <button class="btn outline" id="btn-back-home" onclick="renderHome()" style="padding:6px 12px; font-size:13px;" hidden>← Back</button>
           <h1 id="page-title">Computer Lecturer</h1>
         </div>
         <div class="header-controls">
@@ -23,60 +23,63 @@
       <p id="page-subtitle">Quiz Sets — questions &amp; options reshuffled every time</p>
     </header>
 
-    <!-- Home / Section Selector -->
-    <section id="home" class="section active fade-in" aria-labelledby="home-heading">
-      <h2 id="home-heading" class="visually-hidden">Choose a Section</h2>
-      <div class="card">
-        <div class="quiz-title">Choose a Section</div>
-        <p class="quiz-sub">Pick a subject area to see its quiz sets.</p>
-        <div class="section-grid" id="section-list" role="list" aria-label="Sections"></div>
-      </div>
-    </section>
+    <main id="main-content" tabindex="-1">
+      <!-- Home / Section Selector -->
+      <section id="home" class="section active fade-in" aria-labelledby="home-heading">
+        <h2 id="home-heading" class="visually-hidden">Choose a Section</h2>
+        <div class="card">
+          <div class="quiz-title">Choose a Section</div>
+          <p class="quiz-sub">Pick a subject area to see its quiz sets.</p>
+          <p id="load-status" role="status">Loading quiz sets…</p>
+          <div class="section-grid" id="section-list"></div>
+        </div>
+      </section>
 
-    <!-- Section / Quiz Selector -->
-    <section id="section" class="section" aria-labelledby="section-heading">
-      <h2 id="section-heading" class="visually-hidden">Choose a Quiz</h2>
-      <div class="card">
-        <div class="quiz-title" id="section-title">Quiz Sets</div>
-        <p class="quiz-sub" id="section-subtitle">Each set has its own questions. Pick one to begin.</p>
-        <div class="quiz-grid" id="quiz-list" role="list" aria-label="Quiz sets"></div>
-      </div>
-    </section>
+      <!-- Section / Quiz Selector -->
+      <section id="section" class="section" aria-labelledby="section-heading">
+        <h2 id="section-heading" class="visually-hidden">Choose a Quiz</h2>
+        <div class="card">
+          <div class="quiz-title" id="section-title">Quiz Sets</div>
+          <p class="quiz-sub" id="section-subtitle">Each set has its own questions. Pick one to begin.</p>
+          <div class="quiz-grid" id="quiz-list"></div>
+        </div>
+      </section>
 
-    <!-- Quiz Taking -->
-    <section id="quiz" class="section" aria-labelledby="quiz-heading">
-      <h2 id="quiz-heading" class="visually-hidden">Quiz in progress</h2>
-      <div class="card">
-        <div class="q-bar">
-          <div class="quiz-title" id="q-title">Quiz</div>
-          <div class="q-progress" id="q-progress" aria-live="polite">Question 1 of 1</div>
+      <!-- Quiz Taking -->
+      <section id="quiz" class="section" aria-labelledby="quiz-heading">
+        <h2 id="quiz-heading" class="visually-hidden">Quiz in progress</h2>
+        <div class="card">
+          <div class="q-bar">
+            <div class="quiz-title" id="q-title">Quiz</div>
+            <div class="q-progress" id="q-progress" aria-live="polite">Question 1 of 1</div>
+          </div>
+          <div class="q-text" id="q-text" role="region" aria-label="Question">Question text</div>
+          <div id="q-img-wrap"></div>
+          <div class="options" id="options" role="radiogroup" aria-label="Answer options"></div>
+          <div class="explainer" id="explainer" role="alert" aria-live="polite"></div>
+          <div class="btn-group">
+            <button class="btn outline" id="prev-btn" disabled onclick="prevQuestion()">Previous</button>
+            <button class="btn primary" id="next-btn">Submit Answer</button>
+          </div>
         </div>
-        <div id="q-img-wrap" style="display:none;" aria-hidden="true"></div>
-        <div class="q-text" id="q-text" role="region" aria-label="Question">Question text</div>
-        <div class="options" id="options" role="radiogroup" aria-label="Answer options"></div>
-        <div class="explainer" id="explainer" role="alert" aria-live="polite"></div>
-        <div class="btn-group">
-          <button class="btn outline" id="prev-btn" disabled onclick="prevQuestion()">Previous</button>
-          <button class="btn primary" id="next-btn" onclick="submitAnswer()">Submit Answer</button>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Result -->
-    <section id="result" class="section" aria-labelledby="result-heading">
-      <h2 id="result-heading" class="visually-hidden">Quiz result</h2>
-      <div class="card">
-        <div class="score-card">
-          <div class="score-big" id="score-big" aria-live="polite">0 / 0</div>
-          <div class="score-pct" id="score-pct">0%</div>
-          <div class="score-msg" id="score-msg"></div>
+      <!-- Result -->
+      <section id="result" class="section" aria-labelledby="result-heading">
+        <h2 id="result-heading" class="visually-hidden">Quiz result</h2>
+        <div class="card">
+          <div class="score-card">
+            <div class="score-big" id="score-big" aria-live="polite">0 / 0</div>
+            <div class="score-pct" id="score-pct">0%</div>
+            <div class="score-msg" id="score-msg"></div>
+          </div>
+          <div class="btn-group" style="margin-top:26px;">
+            <button class="btn outline" onclick="renderHome()">Choose Another Quiz</button>
+            <button class="btn primary" id="btn-retry">Retry This Quiz</button>
+          </div>
         </div>
-        <div class="btn-group" style="margin-top:26px;">
-          <button class="btn outline" onclick="renderHome()">Choose Another Quiz</button>
-          <button class="btn primary" id="btn-retry">Retry This Quiz</button>
-        </div>
-      </div>
-    </section>
+      </section>
+    </main>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>

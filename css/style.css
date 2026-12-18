@@ -13,6 +13,7 @@
   --accent:#0f6b55;
   --accent-hover:#0b5543;
   --accent-soft:#e7f2f0;
+  --button-ink:#ffffff;
   --correct:#2f7d4f;
   --correct-soft:#e9f4ec;
   --wrong:#a33a3a;
@@ -35,6 +36,7 @@
   --accent:#2dd4bf;
   --accent-hover:#1abc9c;
   --accent-soft:#0e3a32;
+  --button-ink:#050505;
   --correct:#4ade80;
   --correct-soft:#14532d;
   --wrong:#f87171;
@@ -197,12 +199,13 @@ body{
 }
 .quiz-btn:hover::before{ opacity:1; }
 .quiz-btn:active{ transform:translateY(0); }
+.quiz-btn .quiz-title{ display:block; }
 .quiz-btn .count{
   float:right;
   font-size:13px;
   color:var(--muted);
   font-weight:600;
-  background:rgba(0,0,0,0.3);
+  background:var(--accent-soft);
   padding:2px 8px;
   border-radius:20px;
 }
@@ -234,14 +237,14 @@ body{
   margin:0 0 18px;
   line-height:1.5;
   word-break:break-word;
+  white-space:pre-wrap;
 }
 .q-img{
-  width:100%;
-  max-height:240px;
-  object-fit:cover;
+  max-width:100%;
+  height:auto;
   border-radius:10px;
   border:1px solid var(--line);
-  background:#1a1a1a;
+  background:#ffffff;
   margin:0 0 14px;
   display:block;
 }
@@ -323,7 +326,7 @@ body{
   margin-top:16px;
   padding:14px 16px;
   border-radius:11px;
-  background:#111111;
+  background:var(--accent-soft);
   border-left:4px solid var(--accent);
   font-size:14px;
   line-height:1.55;
@@ -331,6 +334,8 @@ body{
   animation:slideUp 0.25s ease both;
 }
 .explainer.show{ display:block; }
+.explainer > div{ white-space:pre-line; }
+.explainer .q-img{ margin:12px 0 0; }
 .explainer b.t{
   color:var(--accent);
   text-transform:uppercase;
@@ -356,9 +361,10 @@ body{
   transition:all 0.14s ease;
 }
 .btn:active{ transform:translateY(0); }
+.btn[hidden]{ display:none; }
 .btn.primary{
   background:var(--accent);
-  color:#050505;
+  color:var(--button-ink);
   box-shadow:var(--shadow-sm);
 }
 .btn.primary:hover{ background:var(--accent-hover); transform:translateY(-1px); }
@@ -393,7 +399,7 @@ u{ text-decoration: underline; text-decoration-color: var(--accent); text-decora
   left:50%;
   transform:translateX(-50%) translateY(100px);
   background:var(--ink);
-  color:#050505;
+  color:var(--bg);
   padding:10px 18px;
   border-radius:10px;
   font-size:14px;

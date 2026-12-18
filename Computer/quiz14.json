@@ -1,0 +1,253 @@
+{
+  "title": "Computer Science - Data Structures",
+  "subtitle": "Linked lists, stacks, queues, trees, heaps, graphs, and hashing",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "Which operation takes O(n) time in a singly linked list when only the head pointer is stored?",
+      "o": [
+        "Inserting at the beginning",
+        "Deleting the first node",
+        "Deleting the last node",
+        "Inserting after a node whose reference is given"
+      ],
+      "a": 2,
+      "e": "Deleting the last node requires walking the list to find its predecessor. The other operations update pointers directly in O(1) time.",
+      "img": null
+    },
+    {
+      "q": "What is the postfix form of this infix expression?\n(A + B) * C - (D - E) * (F + G)",
+      "o": [
+        "A B + C * D E - F G + * -",
+        "A B + C * D E - * F G + -",
+        "A B C + * D E - F G + * -",
+        "+ A B * C - D E * + F G -"
+      ],
+      "a": 0,
+      "e": "The two products become A B + C * and D E - F G + *. Append the final subtraction operator after both products.",
+      "img": null
+    },
+    {
+      "q": "What is the maximum number of nodes in a binary tree of height h, measured in edges?",
+      "o": [
+        "2^h - 1",
+        "2^(h + 1) - 1",
+        "2^h",
+        "2h - 1 + 1"
+      ],
+      "a": 1,
+      "e": "A perfect binary tree has 2^k nodes at level k. Adding the levels from 0 through h gives 2^(h + 1) - 1.",
+      "img": null
+    },
+    {
+      "q": "A binary search tree has this postorder traversal:\n1, 3, 2, 7, 9, 8, 5\nWhat is its preorder traversal?",
+      "o": [
+        "5, 2, 1, 3, 8, 7, 9",
+        "5, 1, 2, 3, 7, 8, 9",
+        "5, 8, 9, 7, 2, 3, 1",
+        "5, 2, 3, 1, 8, 9, 7"
+      ],
+      "a": 0,
+      "e": "The last value in postorder is the root, 5. Preorder visits the root, then the left subtree (2, 1, 3), then the right subtree (8, 7, 9).",
+      "img": null,
+      "explanationImg": "images/data-structures/bst-preorder.webp",
+      "explanationImgAlt": "Binary search tree with root 5. Node 2 has children 1 and 3, and node 8 has children 7 and 9."
+    },
+    {
+      "q": "What is the worst-case time complexity of finding the maximum element in a min-heap of n elements?",
+      "o": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "a": 2,
+      "e": "The largest value can be at any leaf. A min-heap has a linear number of leaves, so finding the largest may require checking all of them.",
+      "img": null
+    },
+    {
+      "q": "How many leaf nodes does a full binary tree with n internal nodes have? Every internal node has exactly two children.",
+      "o": [
+        "n",
+        "n + 1",
+        "2n",
+        "n + 2"
+      ],
+      "a": 1,
+      "e": "There are 2n child edges. A tree with n internal nodes and L leaves has n + L - 1 edges, so L = n + 1.",
+      "img": null
+    },
+    {
+      "q": "What is the worst-case time complexity of searching for an element in an AVL tree of n nodes?",
+      "o": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "a": 1,
+      "e": "AVL balancing keeps the tree height logarithmic. The search follows a single path from the root.",
+      "img": null
+    },
+    {
+      "q": "Evaluate this postfix expression using a stack. Operands and operators are separated by spaces.\n12 4 / 5 3 * + 8 2 / -",
+      "o": [
+        "14",
+        "16",
+        "18",
+        "12"
+      ],
+      "a": 0,
+      "e": "Evaluate 12 / 4 = 3 and 5 * 3 = 15, then add them to obtain 18. Subtract 8 / 2 = 4 to get 14.",
+      "img": null,
+      "explanationImg": "images/data-structures/postfix-stack.webp",
+      "explanationImgAlt": "Stack operations for the postfix expression. The running results after the operators are 3, 15, 18, 4, and 14."
+    },
+    {
+      "q": "Which traversal visits the values of a binary search tree in ascending order?",
+      "o": [
+        "Preorder",
+        "Postorder",
+        "Inorder",
+        "Level order"
+      ],
+      "a": 2,
+      "e": "Inorder traversal visits the left subtree, the root, and then the right subtree. In a binary search tree, that is sorted order.",
+      "img": null,
+      "explanationImg": "images/data-structures/bst-inorder.webp",
+      "explanationImgAlt": "Example binary search tree with inorder traversal 2, 3, 4, 5, 8."
+    },
+    {
+      "q": "How is the balance factor of an AVL tree node defined here?",
+      "o": [
+        "Height(left) + Height(right)",
+        "Height(left) - Height(right)",
+        "Height(root) - Height(node)",
+        "Depth(left) - Depth(right)"
+      ],
+      "a": 1,
+      "e": "The convention used in this quiz subtracts the right subtree height from the left subtree height. An AVL node has balance factor -1, 0, or 1 under this convention.",
+      "img": null,
+      "explanationImg": "images/data-structures/avl-balance.webp",
+      "explanationImgAlt": "Root 30 has left child 20 and right child 40. Node 20 has a left child, 10, so the root has balance factor +1."
+    },
+    {
+      "q": "In an undirected simple graph with V vertices and E edges, what is the sum of the degrees of all vertices?",
+      "o": [
+        "E",
+        "2E",
+        "V + E",
+        "2V"
+      ],
+      "a": 1,
+      "e": "Each edge adds one to the degree of each of its two endpoints. All edges together contribute 2E.",
+      "img": null,
+      "explanationImg": "images/data-structures/graph-degrees.webp",
+      "explanationImgAlt": "A graph with three vertices and three edges. Each vertex has degree two."
+    },
+    {
+      "q": "Which data structure does breadth-first search (BFS) use to visit a graph level by level?",
+      "o": [
+        "Stack",
+        "Queue",
+        "Priority queue",
+        "Binary tree"
+      ],
+      "a": 1,
+      "e": "A first-in, first-out queue processes vertices in the order they are discovered.",
+      "img": null
+    },
+    {
+      "q": "A circular singly linked list stores only a pointer to its tail. What is the time complexity of inserting a new node at the head?",
+      "o": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "a": 0,
+      "e": "The tail's next pointer identifies the head. Inserting at the head sets the new node's next pointer to the old head and updates the tail's next pointer.",
+      "img": "images/data-structures/circular-list.webp",
+      "imgAlt": "A circular list runs from head 10 to 20 to tail 30, with 30 pointing back to 10."
+    },
+    {
+      "q": "Which data structure is best suited to checking whether an expression has balanced parentheses?",
+      "o": [
+        "Queue",
+        "Stack",
+        "Linked list",
+        "Binary tree"
+      ],
+      "a": 1,
+      "e": "A stack matches each closing parenthesis with the most recent unmatched opening parenthesis.",
+      "img": null
+    },
+    {
+      "q": "In a 1-indexed min-heap, what is the parent index of a node at index i > 1?",
+      "o": [
+        "2i",
+        "2i + 1",
+        "floor(i / 2)",
+        "ceil(i / 2)"
+      ],
+      "a": 2,
+      "e": "In 1-based indexing, the children of node p have indexes 2p and 2p + 1. Integer division by two recovers the parent.",
+      "img": null,
+      "explanationImg": "images/data-structures/heap-parent-index.webp",
+      "explanationImgAlt": "In the one-based heap, the root at index 1 is the parent of both indexes 2 and 3."
+    },
+    {
+      "q": "An array represents a max-heap with n elements. After inserting one element, how many swaps are needed in the worst case to restore heap order?",
+      "o": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "a": 2,
+      "e": "The new element can move up one level per swap. A heap has logarithmic height.",
+      "img": null
+    },
+    {
+      "q": "When the height of a tree is measured in edges and a one-node tree has height 0, what height is conventionally assigned to an empty binary tree?",
+      "o": [
+        "0",
+        "-1",
+        "1",
+        "Undefined"
+      ],
+      "a": 1,
+      "e": "Using -1 for an empty subtree lets the recurrence height = 1 + max(left height, right height) give a leaf height of 0.",
+      "img": null,
+      "explanationImg": "images/data-structures/binary-tree-height.webp",
+      "explanationImgAlt": "Comparison of an empty tree of height negative one and a single-node tree of height zero."
+    },
+    {
+      "q": "Which array represents the max-heap after removing the root from this heap?\n[50, 30, 40, 10, 20, 35]",
+      "o": [
+        "[40, 30, 35, 10, 20]",
+        "[35, 30, 40, 10, 20]",
+        "[40, 35, 30, 10, 20]",
+        "[30, 20, 35, 10, 40]"
+      ],
+      "a": 0,
+      "e": "Replace the root 50 with the last element, 35. Swap 35 with its larger child, 40. The heap is now [40, 30, 35, 10, 20].",
+      "img": null,
+      "explanationImg": "images/data-structures/max-heap-after-deletion.webp",
+      "explanationImgAlt": "Resulting max-heap: root 40, children 30 and 35, and children 10 and 20 under node 30."
+    },
+    {
+      "q": "What does a hash table load factor greater than 1 mean for the number of entries and the collision-handling method?",
+      "o": [
+        "The hash table has empty slots available.",
+        "Entries outnumber slots, which separate chaining can accommodate.",
+        "Open addressing has failed.",
+        "The hash function is uniform."
+      ],
+      "a": 1,
+      "e": "Load factor is entries divided by slots. A value greater than 1 means entries outnumber slots. Separate chaining allows multiple entries in one bucket.",
+      "img": null
+    }
+  ]
+}

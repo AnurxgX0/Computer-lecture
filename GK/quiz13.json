@@ -1,0 +1,421 @@
+{
+  "title": "General Knowledge - TEST GK 18",
+  "subtitle": "General knowledge, reasoning, English, and Hindi",
+  "section": "GK",
+  "section_title": "General Knowledge",
+  "questions": [
+    {
+      "q": "What share of seats does the 106th Constitutional Amendment Act, 2023 provide for women in India's Lok Sabha and state legislative assemblies?",
+      "o": [
+        "One-half",
+        "One-fourth",
+        "One-third",
+        "One-fifth"
+      ],
+      "a": 2,
+      "e": "The amendment provides for approximately one-third of seats to be reserved for women.",
+      "img": null
+    },
+    {
+      "q": "Which combination formed the basic technology package of India's Green Revolution?",
+      "o": [
+        "HYV seeds, tractors, and pesticides",
+        "HYV seeds, irrigation, and fertilizers",
+        "Irrigation, labour, and pesticides",
+        "HYV seeds, threshers, and banks"
+      ],
+      "a": 1,
+      "e": "The package combined high-yielding varieties with reliable irrigation and chemical fertilizers.",
+      "img": null
+    },
+    {
+      "q": "Which of the following is the largest river basin in India?",
+      "o": [
+        "Godavari Basin",
+        "Brahmaputra Basin",
+        "Krishna Basin",
+        "Ganga Basin"
+      ],
+      "a": 3,
+      "e": "The Ganga Basin has the largest drainage area within India.",
+      "img": null
+    },
+    {
+      "q": "Which Himachal Pradesh department plays a key role in conserving the state's biodiversity?",
+      "o": [
+        "Tourism Department",
+        "Revenue Department",
+        "Forest Department",
+        "Agriculture Department"
+      ],
+      "a": 2,
+      "e": "The Forest Department manages forest and wildlife habitats.",
+      "img": null
+    },
+    {
+      "q": "Who is known as \"Pahari Gandhi\"?",
+      "o": [
+        "Dr. Y. S. Parmar",
+        "Baba Kanshi Ram",
+        "Padam Dev",
+        "Thakur Hazara Singh"
+      ],
+      "a": 1,
+      "e": "The title refers to freedom fighter and poet Baba Kanshi Ram.",
+      "img": null
+    },
+    {
+      "q": "Which bird is recognized as the state bird of Himachal Pradesh?",
+      "o": [
+        "Himalayan Griffon",
+        "Monal",
+        "Western Tragopan",
+        "Cheer Pheasant"
+      ],
+      "a": 2,
+      "e": "The Western Tragopan is also known locally as Jujurana.",
+      "img": null
+    },
+    {
+      "q": "According to the Himachal Pradesh Economic Survey 2025-26, which sector directly employs the largest share of workers in the state?",
+      "o": [
+        "Agriculture and allied activities",
+        "Manufacturing",
+        "Information technology",
+        "Mining"
+      ],
+      "a": 0,
+      "e": "The survey identifies agriculture and allied activities as the largest employment sector.",
+      "img": null
+    },
+    {
+      "q": "In which athletics event did Gurindervir Singh set a new national record in May 2026?",
+      "o": [
+        "200 m sprint",
+        "400 m sprint",
+        "100 m sprint",
+        "110 m hurdles"
+      ],
+      "a": 2,
+      "e": "The event identified by the answer key is the 100 m sprint.",
+      "img": null
+    },
+    {
+      "q": "Which Indian government initiative aims to make medicines more affordable by expanding access to generic drugs?",
+      "o": [
+        "Ayushman Bharat Digital Mission",
+        "National Health Mission",
+        "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+        "Pradhan Mantri Jan Arogya Yojana (PM-JAY)"
+      ],
+      "a": 2,
+      "e": "PMBJP distributes affordable generic medicines through Janaushadhi Kendras.",
+      "img": null
+    },
+    {
+      "q": "Why was the PSLV-N1 mission described as a milestone in India's space programme?",
+      "o": [
+        "It was the first PSLV configured for crew-support applications.",
+        "It was the first PSLV configured for autonomous orbital technology missions.",
+        "It was the first PSLV produced through a consortium led by HAL and L&T.",
+        "It was the first PSLV to carry a strategic communication payload."
+      ],
+      "a": 2,
+      "e": "The milestone concerns the manufacture of a PSLV through an Indian industry consortium.",
+      "img": null
+    },
+    {
+      "q": "What did World Health Day 2026 primarily emphasize under the theme \"Together for health. Stand with science\"?",
+      "o": [
+        "Building trust in science through evidence-based public health action",
+        "Reducing financial barriers by improving access to healthcare",
+        "Expanding healthcare capacity through trained personnel",
+        "Strengthening medicine access through efficient supply chains"
+      ],
+      "a": 0,
+      "e": "The theme calls for using scientific evidence and building public trust in health decisions.",
+      "img": null
+    },
+    {
+      "q": "Which bacterium causes typhoid fever in humans?",
+      "o": [
+        "Plasmodium vivax",
+        "Salmonella Typhi",
+        "Vibrio cholerae",
+        "Entamoeba histolytica"
+      ],
+      "a": 1,
+      "e": "Typhoid fever is caused by Salmonella enterica serovar Typhi.",
+      "img": null
+    },
+    {
+      "q": "Stacks of which structure in a chloroplast are called grana?",
+      "o": [
+        "Stroma",
+        "Stroma lamellae",
+        "Outer membrane",
+        "Thylakoids"
+      ],
+      "a": 3,
+      "e": "A granum is a stack of thylakoid membranes inside a chloroplast.",
+      "img": null
+    },
+    {
+      "q": "Why do elements in the same period of the periodic table have the same number of occupied electron shells in the usual introductory model?",
+      "o": [
+        "They have the same atomic mass.",
+        "They belong to the same group.",
+        "Their outermost electrons occupy the same principal shell.",
+        "They have the same number of valence electrons."
+      ],
+      "a": 2,
+      "e": "A period corresponds to a principal electron shell. Elements in a period can differ in their number of valence electrons.",
+      "img": null
+    },
+    {
+      "q": "What physical quantity is defined as the rate of change of velocity with time?",
+      "o": [
+        "Acceleration",
+        "Impulse",
+        "Force",
+        "Momentum"
+      ],
+      "a": 0,
+      "e": "Acceleration measures how quickly velocity changes.",
+      "img": null
+    },
+    {
+      "q": "C, D, J, K, L, M, and N each have an exam on a different day from Monday to Sunday.\nExactly three people have exams before J.\nD's exam is after C's and before L's.\nM's exam is after N's and before K's.\nN's exam is after J's.\nHow many people have exams between M and D?",
+      "o": [
+        "Four",
+        "Three",
+        "Two",
+        "One"
+      ],
+      "a": 1,
+      "e": "The order is C, D, L, J, N, M, K. L, J, and N are between D and M.",
+      "img": null
+    },
+    {
+      "q": "How many letters in JOINTURE stay in their original positions when the letters are sorted alphabetically?",
+      "o": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "a": 1,
+      "e": "The sorted letters are E, I, J, N, O, R, T, U. Only N remains in the fourth position.",
+      "img": null
+    },
+    {
+      "q": "In a code, EURO uses the digits 8264 and UNIT uses the digits 3587. The digits in each code can appear in any order. Which digit stands for U?",
+      "o": [
+        "8",
+        "2",
+        "3",
+        "7"
+      ],
+      "a": 0,
+      "e": "U is the only letter common to both words, and 8 is the only digit common to both codes.",
+      "img": null
+    },
+    {
+      "q": "Which letter cluster does not follow the same pattern as the other three? Treat the alphabet as circular, with A following Z.",
+      "o": [
+        "WUX",
+        "XUY",
+        "AXB",
+        "ROS"
+      ],
+      "a": 0,
+      "e": "In each of the other clusters, the second letter is three positions before the first, and the third is one position after the first. U is only two positions before W.",
+      "img": null
+    },
+    {
+      "q": "What are the alpine meadows of Himachal Pradesh called in the source material?",
+      "o": [
+        "Bugyals",
+        "Doons",
+        "Khadins",
+        "Bhabar"
+      ],
+      "a": 0,
+      "e": "Bugyals are high-altitude Himalayan meadows.",
+      "img": null
+    },
+    {
+      "q": "Which incentive is intended to increase tourist traffic in Himachal Pradesh?",
+      "o": [
+        "Higher prices for luxury services",
+        "Restrictions on travel days",
+        "Discounts on rail, road, and air fares",
+        "Fewer transport services"
+      ],
+      "a": 2,
+      "e": "Discounted fares reduce the cost of travelling to or within the state.",
+      "img": null
+    },
+    {
+      "q": "Which official heads an administrative division in Himachal Pradesh?",
+      "o": [
+        "Deputy Commissioner",
+        "Sub-Divisional Magistrate",
+        "Secretary",
+        "Divisional Commissioner"
+      ],
+      "a": 3,
+      "e": "A Divisional Commissioner heads a division. A Deputy Commissioner heads a district.",
+      "img": null
+    },
+    {
+      "q": "A microenterprise borrows 8 lakh rupees at 11% annual interest and receives a subsidy of 5 percentage points. What is its effective annual interest rate during the subsidy period?",
+      "o": [
+        "8%",
+        "16%",
+        "5%",
+        "6%"
+      ],
+      "a": 3,
+      "e": "Subtract the subsidy from the original annual rate: 11% - 5 percentage points = 6%.",
+      "img": null
+    },
+    {
+      "q": "Choose the word that completes the sentence.\nThis isn't your pen. It's _____.",
+      "o": [
+        "her",
+        "herself",
+        "hers",
+        "him"
+      ],
+      "a": 2,
+      "e": "\"Hers\" is a possessive pronoun and can stand alone in place of \"her pen\".",
+      "img": null
+    },
+    {
+      "q": "Which one word describes a person who speaks many languages?",
+      "o": [
+        "Orator",
+        "Narrator",
+        "Polyglot",
+        "Playwright"
+      ],
+      "a": 2,
+      "e": "A polyglot speaks or uses several languages.",
+      "img": null
+    },
+    {
+      "q": "Arrange the words to form a grammatical sentence.\nmust / below / not / of / age / the / years / eighteen / children / drive / the",
+      "o": [
+        "The children of years eighteen must drive the not age below.",
+        "Below the eighteen years children of the age must not drive.",
+        "The children below the age of eighteen years must not drive.",
+        "Not drive the children below the age of eighteen years must."
+      ],
+      "a": 2,
+      "e": "\"The children below the age of eighteen years\" is the subject, followed by \"must not drive\".",
+      "img": null
+    },
+    {
+      "q": "Which option rewrites this sentence in the simple future?\nThe flowers are dying without care.",
+      "o": [
+        "The flowers will be dying without care.",
+        "The flowers will die without care.",
+        "The flowers might die without care.",
+        "The flowers would die without care."
+      ],
+      "a": 1,
+      "e": "The simple future uses \"will\" followed by the base form \"die\".",
+      "img": null
+    },
+    {
+      "q": "Choose the antonym of <u>vigilant</u>.",
+      "o": [
+        "Watchful",
+        "Alert",
+        "Careless",
+        "Attentive"
+      ],
+      "a": 2,
+      "e": "A vigilant person is watchful and alert. A careless person fails to pay attention.",
+      "img": null
+    },
+    {
+      "q": "Choose the proverb that best replaces the underlined phrase.\nOn social media, everyone seems happy and fulfilled, but we know that <u>appearances can be misleading</u>.",
+      "o": [
+        "beauty is only skin deep",
+        "the grass is greener on the other side",
+        "all that glitters is not gold",
+        "every dog has its day"
+      ],
+      "a": 2,
+      "e": "\"All that glitters is not gold\" means that an attractive appearance can be misleading.",
+      "img": null
+    },
+    {
+      "q": "\"जो अचानक हो\" वाक्यांश के लिए प्रयुक्त होने वाला शब्द कौन-सा है?",
+      "o": [
+        "आकस्मिक",
+        "अनिवार्य",
+        "तात्कालिक",
+        "अन्यान्य"
+      ],
+      "a": 0,
+      "e": "आकस्मिक का अर्थ है अचानक या अप्रत्याशित रूप से होने वाला।",
+      "img": null,
+      "lang": "hi"
+    },
+    {
+      "q": "दिए गए विकल्पों में से कारक-चिह्न के प्रयोग की दृष्टि से शुद्ध वाक्य चुनिए।",
+      "o": [
+        "बादशाह ने संगमरमर से ताजमहल बनवाया।",
+        "बादशाह का संगमरमर ने ताजमहल बनवाया।",
+        "बादशाह ने संगमरमर के लिए ताजमहल बनवाया।",
+        "बादशाह से संगमरमर को ताजमहल बनवाया।"
+      ],
+      "a": 0,
+      "e": "\"ने\" कर्ता बादशाह के साथ और \"से\" निर्माण की सामग्री संगमरमर के साथ सही प्रयोग है।",
+      "img": null,
+      "lang": "hi"
+    },
+    {
+      "q": "दिए गए विकल्पों में से वचन की दृष्टि से बेमेल वाक्य चुनिए।",
+      "o": [
+        "भीड़ सड़क पर एकत्र हो गई।",
+        "सोना बहुत महँगा हो गया है।",
+        "वर्षा होने लगी हैं।",
+        "दूध उबल गया।"
+      ],
+      "a": 2,
+      "e": "\"वर्षा\" एकवचन है, इसलिए \"वर्षा होने लगी है\" सही है।",
+      "img": null,
+      "lang": "hi"
+    },
+    {
+      "q": "निम्नलिखित वाक्य के रेखांकित अंश से किस लोकोक्ति की अभिव्यंजना हो रही है?\n\"परीक्षा की तैयारी कर रहा था कि अचानक बुखार आ गया, <u>अचानक ये विपत्ति कहाँ से आ गई</u>?\"",
+      "o": [
+        "इधर कुआँ उधर खाई",
+        "आ बैल मुझे मार",
+        "इधर न उधर, यह बला किधर",
+        "खोदा पहाड़ निकली चुहिया"
+      ],
+      "a": 2,
+      "e": "\"इधर न उधर, यह बला किधर\" अचानक आई अनचाही मुसीबत को व्यक्त करता है।",
+      "img": null,
+      "lang": "hi"
+    },
+    {
+      "q": "निम्नलिखित वाक्य में रेखांकित शब्द का विलोम चुनिए।\n\"हमें <u>दूषित</u> भोजन खाने से बचना चाहिए।\"",
+      "o": [
+        "दानव",
+        "दूर",
+        "दूरदर्शी",
+        "स्वच्छ"
+      ],
+      "a": 3,
+      "e": "दूषित का अर्थ है गंदा या अशुद्ध। इसका विलोम स्वच्छ है।",
+      "img": null,
+      "lang": "hi"
+    }
+  ]
+}
