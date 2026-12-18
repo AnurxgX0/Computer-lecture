@@ -4,11 +4,13 @@
    - Web Audio API sound effects (offline, no external files)
    - Vibration feedback
    - Dark theme toggle (pitch black)
-   - Section-based navigation: Home → Section → Quiz
+   - Browse collections, subjects, and topics
    - Minimalist, accessible
    ========================================================================== */
 
 let QUIZZES = {};
+let menuPath = [];
+let currentView = 'home';
 let state = {
   currentQuizId: null,
   questions: [],
@@ -137,48 +139,62 @@ function updateSoundVib(){
   }
 }
 
-// ---------- Render home (section selector) ----------
+// ---------- Browse collections ----------
 function renderHome(){
-  const list = document.getElementById('section-list');
-  list.innerHTML = '';
-
-  // Group quizzes by section
-  const sections = {};
-  Object.entries(QUIZZES).forEach(([id, q])=>{
-    const sec = q.section || 'General';
-    if(!sections[sec]) sections[sec] = { title: q.section_title || sec, quizzes: [] };
-    sections[sec].quizzes.push([id, q]);
-  });
-
-  Object.entries(sections).forEach(([secKey, secData]) => {
-    const btn = document.createElement('button');
-    btn.className = 'btn primary';
-    btn.style.width = '100%';
-    btn.style.marginBottom = '12px';
-    const count = secData.quizzes.length;
-    btn.textContent = `${secData.title} (${count} set${count !== 1 ? 's' : ''})`;
-    btn.onclick = ()=>renderSection(secKey);
-    list.appendChild(btn);
-  });
-
-  showSection('home');
-  window.scrollTo(0,0);
+  renderMenu([]);
 }
 
-function renderSection(sectionKey){
-  const sectionQuizzes = Object.entries(QUIZZES).filter(([id, q])=>(q.section||'General')===sectionKey);
+function groupLectureEnglish(quizzes){
+  const collection = {...quizzes};
+  Object.entries(quizzes).forEach(([id, quiz])=>{
+    if(!quiz.englishQuestions?.length) return;
 
-  const titleEl = document.getElementById('section-title');
-  const subEl   = document.getElementById('section-subtitle');
-  const list    = document.getElementById('quiz-list');
+    const english = new Set(quiz.englishQuestions);
+    collection[id] = {...quiz, questions: quiz.questions.filter((_, index)=>!english.has(index + 1))};
+    collection[`${id}-english`] = {
+      ...quiz,
+      title: quiz.section_title ? quiz.title.replace(/^General Knowledge\s*[-—]\s*/, '') : quiz.title,
+      subtitle: 'English questions from this Computer Lecture set',
+      section_title: 'English',
+      questions: quiz.questions.filter((_, index)=>english.has(index + 1))
+    };
+  });
+  return collection;
+}
 
-  // Find section title from first quiz
-  const firstQuiz = sectionQuizzes[0][1];
-  titleEl.textContent = firstQuiz.section_title || sectionKey;
-  subEl.textContent = `${sectionQuizzes.length} quiz set${sectionQuizzes.length!==1?'s':''}`;
+function renderMenu(path){
+  menuPath = path;
+  const home = path.length === 0;
+  const list = document.getElementById(home ? 'section-list' : 'quiz-list');
+  const groups = new Map();
+  const sets = [];
 
-  list.innerHTML = '';
-  sectionQuizzes.forEach(([id, q]) => {
+  Object.entries(QUIZZES).forEach(([id, quiz])=>{
+    const quizPath = [quiz.collection || 'Computer Lecture', quiz.section_title || quiz.section || 'General'];
+    if(quiz.topic) quizPath.push(...quiz.topic);
+    if(!path.every((label, index)=>quizPath[index] === label)) return;
+
+    const group = quizPath[path.length];
+    if(group) groups.set(group, (groups.get(group) || 0) + 1);
+    else sets.push([id, quiz]);
+  });
+
+  if(!home){
+    document.getElementById('section-title').textContent = path[path.length - 1];
+    const subtitle = document.getElementById('section-subtitle');
+    subtitle.textContent = path.slice(0, -1).join(' / ');
+    subtitle.hidden = path.length === 1;
+  }
+
+  list.replaceChildren();
+  groups.forEach((count, title)=>{
+    const button = document.createElement('button');
+    button.className = home ? 'btn primary row' : 'quiz-btn';
+    button.textContent = `${title} (${count} set${count === 1 ? '' : 's'})`;
+    button.onclick = ()=>renderMenu([...path, title]);
+    list.appendChild(button);
+  });
+  sets.forEach(([id, q])=>{
     const el = document.createElement('button');
     el.className = 'quiz-btn';
     el.innerHTML = `
@@ -190,11 +206,12 @@ function renderSection(sectionKey){
     list.appendChild(el);
   });
 
-  showSection('section');
+  showSection(home ? 'home' : 'section');
   window.scrollTo(0,0);
 }
 
 function showSection(id){
+  currentView = id;
   document.getElementById('btn-back-home').hidden = id === 'home';
   document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
   const s = document.getElementById(id);
@@ -231,7 +248,10 @@ function startQuiz(id){
   });
   state.currentQuizId = id;
   state.index = 0;
-  document.getElementById('q-title').textContent = q.title;
+  const topicName = q.topic?.at(-1);
+  document.getElementById('q-title').textContent = topicName && q.title.startsWith('Set ')
+    ? `${topicName} - ${q.title}`
+    : q.title;
   vibrate([10]);
   showSection('quiz');
   renderQuestion();
@@ -341,6 +361,7 @@ function showResult(){
   else if(pct >= 40) msg.textContent = 'Not bad, review and retry.';
   else msg.textContent = 'Keep studying — you will get there.';
   document.getElementById('btn-retry').onclick = ()=>startQuiz(st.currentQuizId);
+  document.getElementById('btn-choose-quiz').onclick = ()=>renderMenu(menuPath);
   window.scrollTo(0,0);
 }
 
@@ -359,6 +380,9 @@ window.addEventListener('DOMContentLoaded', ()=>{
     // Keep the default theme when browser storage is unavailable.
   }
   initAudioControls();
+  document.getElementById('btn-back-home').onclick = ()=>{
+    renderMenu(currentView === 'section' ? menuPath.slice(0, -1) : menuPath);
+  };
 
   const status = document.getElementById('load-status');
   fetch('quizzes.json')
@@ -367,7 +391,7 @@ window.addEventListener('DOMContentLoaded', ()=>{
       return response.json();
     })
     .then(data=>{
-      QUIZZES = data;
+      QUIZZES = groupLectureEnglish(data);
       renderHome();
       status.hidden = true;
     })
