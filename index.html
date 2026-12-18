@@ -13,7 +13,7 @@
     <header class="header">
       <div class="header-top">
         <div class="header-left">
-          <button class="btn outline" id="btn-back-home" onclick="renderHome()" style="padding:6px 12px; font-size:13px;" hidden>← Back</button>
+          <button class="btn outline" id="btn-back-home" style="padding:6px 12px; font-size:13px;" hidden>← Back</button>
           <h1 id="page-title">Computer Lecturer</h1>
         </div>
         <div class="header-controls">
@@ -29,7 +29,6 @@
         <h2 id="home-heading" class="visually-hidden">Choose a Section</h2>
         <div class="card">
           <div class="quiz-title">Choose a Section</div>
-          <p class="quiz-sub">Pick a subject area to see its quiz sets.</p>
           <p id="load-status" role="status">Loading quiz sets…</p>
           <div class="section-grid" id="section-list"></div>
         </div>
@@ -74,7 +73,7 @@
             <div class="score-msg" id="score-msg"></div>
           </div>
           <div class="btn-group" style="margin-top:26px;">
-            <button class="btn outline" onclick="renderHome()">Choose Another Quiz</button>
+            <button class="btn outline" id="btn-choose-quiz">Choose Another Quiz</button>
             <button class="btn primary" id="btn-retry">Retry This Quiz</button>
           </div>
         </div>
