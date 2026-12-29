@@ -1,0 +1,658 @@
+{
+  "title": "Computer Networks — Set 1",
+  "subtitle": "50 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "Which early computer network, funded by the U.S. Department of Defense in the late 1960s, laid the foundation for the modern Internet?",
+      "o": [
+        "NSFNET",
+        "ARPANET",
+        "Ethernet",
+        "Intranet"
+      ],
+      "a": 1,
+      "e": "ARPANET (Advanced Research Projects Agency Network), launched in 1969, introduced packet switching and the early protocols that evolved into TCP/IP and the modern Internet.",
+      "img": null,
+      "sourceId": "NET/1"
+    },
+    {
+      "q": "Which of the following correctly lists the five fundamental components of a data communication system?",
+      "o": [
+        "Sender, Receiver, Message, Transmission Medium, Protocol",
+        "Router, Switch, Hub, Repeater, Modem",
+        "Browser, Server, Firewall, IP Address, DNS",
+        "CPU, RAM, Hard Disk, Monitor, Keyboard"
+      ],
+      "a": 0,
+      "e": "Data communication requires a sender (transmitter), receiver (destination), message (data/information), transmission medium (physical/wireless path), and protocol (set of rules governing the exchange).",
+      "img": null,
+      "sourceId": "NET/2"
+    },
+    {
+      "q": "In network layering, how do \"services\" relate to \"protocols\"? (PYQ Pattern Match)",
+      "o": [
+        "Protocols define what is provided; services define how it is provided",
+        "Services define what operations a layer provides to the layer above it, while protocols define how peer layers communicate to deliver those services",
+        "Services are physical cables, while protocols are hardware routers",
+        "There is no relationship between services and protocols"
+      ],
+      "a": 1,
+      "e": "A service specifies what a layer offers to the layer directly above it (vertical interaction), whereas a protocol specifies how peer entities on the same layer exchange messages across hosts (horizontal interaction).",
+      "img": null,
+      "sourceId": "NET/3"
+    },
+    {
+      "q": "What is the difference between \"Bandwidth\" and \"Throughput\" in measuring the capacity of a communication medium?",
+      "o": [
+        "Bandwidth is measured in bytes only; throughput is measured in hertz only",
+        "Bandwidth is the maximum theoretical data-carrying capacity of a link, whereas throughput is the actual rate at which data is successfully delivered",
+        "Throughput is generally higher than bandwidth",
+        "Both terms mean the exact same thing in all network conditions"
+      ],
+      "a": 1,
+      "e": "Bandwidth represents the theoretical maximum capacity of a channel (e.g., 100 Mbps). Actual throughput (data transfer rate) is usually lower due to latency, protocol overhead, congestion, and errors.",
+      "img": null,
+      "sourceId": "NET/4"
+    },
+    {
+      "q": "Which data flow mode allows communication in both directions simultaneously (e.g., a telephone call)?",
+      "o": [
+        "Simplex",
+        "Half-Duplex",
+        "Full-Duplex",
+        "Unicast"
+      ],
+      "a": 2,
+      "e": "Simplex is one-way only (e.g., keyboard to CPU). Half-duplex is two-way, one at a time (e.g., walkie-talkie). Full-duplex supports simultaneous two-way transmission.",
+      "img": null,
+      "sourceId": "NET/5"
+    },
+    {
+      "q": "Which unit is standardly used to measure Data Transfer Rate (bit rate) in computer networks?",
+      "o": [
+        "Hertz (Hz)",
+        "Bits per second (bps)",
+        "Bytes per meter (B/m)",
+        "Ohms (Ω)"
+      ],
+      "a": 1,
+      "e": "Data transfer rate is measured in bits per second (bps) and its multiples (Kbps, Mbps, Gbps). Note that in networking, prefixes are typically powers of 10 (1Kbps = 1000 bps).",
+      "img": null,
+      "sourceId": "NET/6"
+    },
+    {
+      "q": "Which of the following is a primary strength of the OSI reference model? (PYQ Pattern Match)",
+      "o": [
+        "It is the most widely deployed model in real-world home networks",
+        "It has fewer layers than the TCP/IP model",
+        "It provides a clear, detailed, and modular conceptual framework for understanding network communication",
+        "It eliminates the need for IP addresses"
+      ],
+      "a": 2,
+      "e": "Although TCP/IP is the protocol suite used in real-world networks, the 7-layer OSI model excels as a clear, standardized conceptual framework for teaching, design, and troubleshooting.",
+      "img": null,
+      "sourceId": "NET/7"
+    },
+    {
+      "q": "What is the difference between a LAN and a WAN?",
+      "o": [
+        "A LAN covers a small geographical area (like a single office or building) with high data rates, whereas a WAN spans large geographical areas (cities, countries, or continents)",
+        "A LAN always uses satellites; a WAN always uses twisted-pair cables",
+        "A LAN cannot use IP addresses",
+        "A WAN is restricted to a maximum of 5 computers"
+      ],
+      "a": 0,
+      "e": "Local Area Networks (LANs) connect devices within a limited area and are typically privately owned. Wide Area Networks (WANs) interconnect LANs across long distances, often using leased lines or public infrastructure.",
+      "img": null,
+      "sourceId": "NET/8"
+    },
+    {
+      "q": "What is \"Latency\" (Delay) in data communication?",
+      "o": [
+        "The maximum number of devices on a hub",
+        "The time taken for a data packet to travel from the sender to the receiver",
+        "The physical thickness of a coaxial cable",
+        "The error rate of an optical fiber"
+      ],
+      "a": 1,
+      "e": "Total latency includes propagation delay, transmission delay, queuing delay, and processing delay.",
+      "img": null,
+      "sourceId": "NET/9"
+    },
+    {
+      "q": "Which protocol suite governs communication on the modern Internet and uses a 4-layer (or 5-layer hybrid) architecture?",
+      "o": [
+        "IPX/SPX",
+        "TCP/IP",
+        "AppleTalk",
+        "NetBEUI"
+      ],
+      "a": 1,
+      "e": "The TCP/IP model (Application, Transport, Internet, Network Access) is the foundational architecture of the global Internet.",
+      "img": null,
+      "sourceId": "NET/10"
+    },
+    {
+      "q": "How many bits long are an IPv4 address and an IPv6 address, respectively?",
+      "o": [
+        "16 bits and 32 bits",
+        "32 bits and 64 bits",
+        "32 bits and 128 bits",
+        "64 bits and 256 bits"
+      ],
+      "a": 2,
+      "e": "IPv4 uses 32-bit addresses (4 octets in dotted-decimal format, ~4.3 billion addresses). IPv6 uses 128-bit addresses (8 groups of 4 hexadecimal digits) to overcome address exhaustion.",
+      "img": null,
+      "sourceId": "NET/11"
+    },
+    {
+      "q": "Which of the following is a valid private IPv4 address range defined by RFC 1918?",
+      "o": [
+        "192.168.0.0 to 192.168.255.255",
+        "192.169.0.0 to 192.169.255.255",
+        "200.100.0.0 to 200.100.255.255",
+        "8.8.8.0 to 8.8.8.255"
+      ],
+      "a": 0,
+      "e": "The three private IPv4 ranges are 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16.",
+      "img": null,
+      "sourceId": "NET/12"
+    },
+    {
+      "q": "What is the purpose of the IPv4 loopback address 127.0.0.1?",
+      "o": [
+        "To broadcast packets to every computer on the Internet",
+        "To allow a host to send network traffic to itself for local testing of the TCP/IP stack",
+        "To identify the default gateway router",
+        "To assign dynamic IP addresses via DHCP"
+      ],
+      "a": 1,
+      "e": "Packets sent to 127.0.0.1 (localhost) never leave the local host; they loop back internally to test software and network stack configuration.",
+      "img": null,
+      "sourceId": "NET/13"
+    },
+    {
+      "q": "In a classful IPv4 addressing scheme, which class is 172.20.15.5 assigned to?",
+      "o": [
+        "Class A",
+        "Class B",
+        "Class C",
+        "Class D"
+      ],
+      "a": 1,
+      "e": "Class A starts with 1–126, Class B starts with 128–191, Class C starts with 192–223, Class D (224–239) is for multicast, and Class E (240–255) is experimental.",
+      "img": null,
+      "sourceId": "NET/14"
+    },
+    {
+      "q": "What happens in a packet-switched network when a packet encounters congestion at an intermediate router? (PYQ Pattern Match)",
+      "o": [
+        "The router permanently merges it with the previous packet",
+        "The packet waits in a router buffer/queue (and may be dropped if the queue overflows)",
+        "The network converts itself into a dedicated circuit immediately",
+        "The sender's MAC address is deleted"
+      ],
+      "a": 1,
+      "e": "In packet switching, routers buffer incoming packets in queues. During heavy congestion, packets wait in the queue—increasing delay—or are discarded if the buffer is full.",
+      "img": null,
+      "sourceId": "NET/15"
+    },
+    {
+      "q": "Which switching technique establishes a dedicated physical communication path between sender and receiver for the entire duration of the call before data transfer begins?",
+      "o": [
+        "Packet switching (Datagram)",
+        "Circuit switching",
+        "Message switching",
+        "Time-division multiplexing only"
+      ],
+      "a": 1,
+      "e": "Circuit switching (used in traditional telephone networks) has three phases: circuit establishment, data transfer, and circuit disconnect. The dedicated path provides constant bandwidth but can waste capacity during silence.",
+      "img": null,
+      "sourceId": "NET/16"
+    },
+    {
+      "q": "Which statement accurately describes a major advantage of Packet Switching over Circuit Switching?",
+      "o": [
+        "Packet switching guarantees zero delay for every message",
+        "Packet switching shares network links dynamically across multiple users, improving bandwidth utilization and fault tolerance",
+        "Packet switching requires a dedicated copper wire between every pair of users",
+        "Packet switching cannot transmit text files"
+      ],
+      "a": 1,
+      "e": "Because packets are routed independently as needed (statistical multiplexing), links are not left idle during pauses, and packets can route around failed nodes.",
+      "img": null,
+      "sourceId": "NET/17"
+    },
+    {
+      "q": "An operator wants to ensure a network backbone never fragments transit IPv4 traffic. Which header flag setting supports this behavior? (PYQ Pattern Match)",
+      "o": [
+        "Set DF = 1 (Don't Fragment) and rely on Path MTU Discovery using ICMP feedback",
+        "Set DF = 0 on all packets",
+        "Increase the TTL field to 255",
+        "Clear the checksum field"
+      ],
+      "a": 0,
+      "e": "Setting the Don't Fragment (DF) bit to 1 instructs routers not to fragment the packet. If a packet exceeds a link's MTU, the router drops it and sends an ICMP \"Fragmentation Needed\" message back to the sender.",
+      "img": null,
+      "sourceId": "NET/18"
+    },
+    {
+      "q": "Which IPv4 header field prevents packets from circulating endlessly in a routing loop?",
+      "o": [
+        "Version",
+        "Time To Live (TTL)",
+        "Identification",
+        "Protocol"
+      ],
+      "a": 1,
+      "e": "Each router decrements the TTL by 1. When TTL reaches 0, the router discards the packet and sends an ICMP Time Exceeded message to the source.",
+      "img": null,
+      "sourceId": "NET/19"
+    },
+    {
+      "q": "In IPv4 subnetting, what is the role of a Subnet Mask (e.g., 255.255.255.0)?",
+      "o": [
+        "To encrypt the data payload",
+        "To distinguish the network ID portion from the host ID portion of an IP address",
+        "To replace the MAC address on Ethernet frames",
+        "To determine the physical cable length"
+      ],
+      "a": 1,
+      "e": "Applying a bitwise AND between an IP address and its subnet mask extracts the network prefix.",
+      "img": null,
+      "sourceId": "NET/20"
+    },
+    {
+      "q": "Which guided (wired) transmission medium transmits data as pulses of light and offers the highest immunity to electromagnetic interference (EMI)?",
+      "o": [
+        "Unshielded Twisted Pair (UTP)",
+        "Shielded Twisted Pair (STP)",
+        "Coaxial Cable",
+        "Optical Fiber Cable"
+      ],
+      "a": 3,
+      "e": "Fiber-optic cables transmit light signals through glass or plastic cores using total internal reflection, making them immune to EMI and ideal for long-distance, high-bandwidth backbones.",
+      "img": null,
+      "sourceId": "NET/21"
+    },
+    {
+      "q": "Why are the copper wires twisted in pairs inside a Twisted Pair (UTP/STP) Ethernet cable?",
+      "o": [
+        "To make the cable easier to bend around corners",
+        "To reduce crosstalk and electromagnetic interference from adjacent wires and external sources",
+        "To double the DC voltage carried by the cable",
+        "To replace the need for RJ45 connectors"
+      ],
+      "a": 1,
+      "e": "Twisting the wires ensures that external interference affects both wires equally, allowing the receiver to cancel out the noise differentially.",
+      "img": null,
+      "sourceId": "NET/22"
+    },
+    {
+      "q": "Which transmission medium is commonly used for cable television networks and consists of a central copper conductor, insulating layer, metallic shield, and outer jacket?",
+      "o": [
+        "Fiber-optic cable",
+        "Coaxial cable",
+        "Infrared wave",
+        "Ribbon cable"
+      ],
+      "a": 1,
+      "e": "Coaxial cable provides better shielding against EMI than UTP and supports higher frequencies over moderate distances.",
+      "img": null,
+      "sourceId": "NET/23"
+    },
+    {
+      "q": "Which unguided (wireless) medium requires a strict Line-of-Sight (LoS) path, cannot penetrate solid walls, and is commonly used in TV remote controls?",
+      "o": [
+        "Radio waves",
+        "Infrared (IR) waves",
+        "Microwaves",
+        "Ground waves"
+      ],
+      "a": 1,
+      "e": "Infrared operates over very short ranges, requires line-of-sight alignment, and is blocked by walls—making it secure and interference-free between adjacent rooms.",
+      "img": null,
+      "sourceId": "NET/24"
+    },
+    {
+      "q": "Which wireless technology is widely used for Wireless LANs (Wi-Fi) and standardized under IEEE 802.11?",
+      "o": [
+        "Bluetooth",
+        "Radio waves",
+        "Infrared",
+        "Coaxial broadband"
+      ],
+      "a": 1,
+      "e": "Wi-Fi (IEEE 802.11) uses radio waves (typically in the 2.4 GHz, 5 GHz, and 6 GHz ISM bands) for local wireless networking.",
+      "img": null,
+      "sourceId": "NET/25"
+    },
+    {
+      "q": "Which characteristic distinguishes Radio Waves from Microwaves?",
+      "o": [
+        "Radio waves are omnidirectional and can penetrate walls; microwaves are mostly unidirectional and require line-of-sight",
+        "Radio waves cannot travel through air",
+        "Microwaves are strictly used for wired LANs",
+        "Radio waves always have higher frequency than X-rays"
+      ],
+      "a": 0,
+      "e": "Because radio waves are omnidirectional, transmitting and receiving antennas do not need to be aligned. Microwaves focus energy in narrow beams for point-to-point terrestrial links and satellite communication.",
+      "img": null,
+      "sourceId": "NET/26"
+    },
+    {
+      "q": "What is the main difference between Single-Mode and Multi-Mode optical fiber?",
+      "o": [
+        "Single-mode uses a thinner core with a laser light source for long-distance transmission; multi-mode uses a thicker core (often with LEDs) for shorter distances",
+        "Multi-mode fiber is strictly faster over 100 km than single-mode fiber",
+        "Single-mode fiber uses copper wires instead of glass",
+        "Both have identical core diameters"
+      ],
+      "a": 0,
+      "e": "Single-mode fiber allows only one light mode to propagate, minimizing modal dispersion and enabling much longer transmission distances.",
+      "img": null,
+      "sourceId": "NET/27"
+    },
+    {
+      "q": "What is \"Attenuation\" in transmission media?",
+      "o": [
+        "The strengthening of a signal over long distances",
+        "The gradual loss of signal strength as it travels through a medium",
+        "The encryption of packets at the sender",
+        "The speed of a router's CPU"
+      ],
+      "a": 1,
+      "e": "Attenuation requires the use of repeaters or amplifiers on long cable runs to restore degraded signals.",
+      "img": null,
+      "sourceId": "NET/28"
+    },
+    {
+      "q": "A bank requires a reliable, high-speed Internet connection for real-time online transactions. Which combination of device and ISP service best meets this requirement? (PYQ Pattern Match)",
+      "o": [
+        "Hub with dial-up access",
+        "Ethernet card with dial-up access",
+        "Router with high-speed broadband",
+        "Repeater with infrared link"
+      ],
+      "a": 2,
+      "e": "A router handles packet forwarding across networks securely and reliably, paired with high-speed broadband (e.g., fiber/leased line) rather than obsolete, low-bandwidth dial-up or passive hubs.",
+      "img": null,
+      "sourceId": "NET/29"
+    },
+    {
+      "q": "What is the primary function of a Modem (Modulator-Demodulator)?",
+      "o": [
+        "To filter packets based on MAC addresses",
+        "To convert digital signals from a computer into analog signals for transmission over analog lines (like telephone/cable) and vice versa",
+        "To amplify digital signals inside a LAN without decoding them",
+        "To assign domain names to IP addresses"
+      ],
+      "a": 1,
+      "e": "A modem modulates outgoing digital data onto an analog carrier and demodulates incoming analog signals back into digital bits.",
+      "img": null,
+      "sourceId": "NET/30"
+    },
+    {
+      "q": "At which layer of the OSI model do a Repeater, a Hub, a Switch, and a Router primarily operate, respectively?",
+      "o": [
+        "Physical, Physical, Data Link, Network",
+        "Data Link, Network, Transport, Application",
+        "Physical, Data Link, Network, Transport",
+        "Network, Physical, Data Link, Application"
+      ],
+      "a": 0,
+      "e": "Repeaters and Hubs operate at Layer 1 (Physical). Standard Switches operate at Layer 2 (Data Link, using MAC addresses). Routers operate at Layer 3 (Network, using IP addresses).",
+      "img": null,
+      "sourceId": "NET/31"
+    },
+    {
+      "q": "Why is a Switch preferred over a Hub in modern Ethernet LANs?",
+      "o": [
+        "A switch broadcasts every incoming frame to all ports simultaneously",
+        "A switch learns MAC addresses and forwards frames only to the specific destination port, reducing collisions and improving efficiency",
+        "A switch requires no power supply",
+        "A switch converts digital signals to analog signals"
+      ],
+      "a": 1,
+      "e": "A hub is a dumb multi-port repeater (single collision domain). A switch creates a separate collision domain per port and forwards frames intelligently using its MAC address table.",
+      "img": null,
+      "sourceId": "NET/32"
+    },
+    {
+      "q": "What is an RJ45 connector used for?",
+      "o": [
+        "Terminating coaxial television cables",
+        "Terminating twisted-pair Ethernet cables (8P8C modular connector)",
+        "Connecting fiber-optic cables to satellites",
+        "Connecting monitors to GPUs"
+      ],
+      "a": 1,
+      "e": "RJ45 (Registered Jack 45) is the standard 8-pin connector used on Cat5e/Cat6/Cat6a twisted-pair Ethernet cables.",
+      "img": null,
+      "sourceId": "NET/33"
+    },
+    {
+      "q": "What is the primary role of a Network Interface Card (NIC / Ethernet Card)?",
+      "o": [
+        "To act as a physical and logical interface enabling a computer to connect to a network, carrying a unique burned-in MAC address",
+        "To store the operating system kernel",
+        "To provide cooling to the motherboard",
+        "To host web pages globally"
+      ],
+      "a": 0,
+      "e": "Each Ethernet NIC comes with a 48-bit (6-byte) hardware MAC address used for Layer 2 communication inside a LAN.",
+      "img": null,
+      "sourceId": "NET/34"
+    },
+    {
+      "q": "When should a Repeater be used in a network?",
+      "o": [
+        "To connect two completely different IP subnets",
+        "To regenerate and restore weakened digital signals on long cable segments before they become unreadable",
+        "To translate HTTP requests into SQL queries",
+        "To block malware and viruses"
+      ],
+      "a": 1,
+      "e": "A repeater extends the maximum transmission distance of a physical medium by regenerating the signal at its original strength and timing.",
+      "img": null,
+      "sourceId": "NET/35"
+    },
+    {
+      "q": "Which device is required to connect two different networks (such as a home/office LAN and the public Internet) and make forwarding decisions based on IP addresses?",
+      "o": [
+        "Repeater",
+        "Hub",
+        "Router",
+        "RJ45 plug"
+      ],
+      "a": 2,
+      "e": "Routers inspect Layer 3 IP headers and consult routing tables to forward packets across distinct networks.",
+      "img": null,
+      "sourceId": "NET/36"
+    },
+    {
+      "q": "In which network topology do all devices connect to a single central cable (backbone), making the entire network fail if that main cable breaks?",
+      "o": [
+        "Star",
+        "Bus",
+        "Mesh",
+        "Ring"
+      ],
+      "a": 1,
+      "e": "A Bus topology uses a single shared backbone cable with terminators at both ends. It is inexpensive to install but vulnerable to backbone failure and signal collisions.",
+      "img": null,
+      "sourceId": "NET/37"
+    },
+    {
+      "q": "Which topology is most commonly used in modern Ethernet LANs, where each device connects individually to a central Switch or Hub?",
+      "o": [
+        "Bus",
+        "Star",
+        "Ring",
+        "Line"
+      ],
+      "a": 1,
+      "e": "In a Star topology, if one node's cable fails, only that node is affected— troubleshooting is easy, though the central switch is a single point of failure.",
+      "img": null,
+      "sourceId": "NET/38"
+    },
+    {
+      "q": "In a Ring topology, how is data typically transmitted between devices?",
+      "o": [
+        "Broadcast simultaneously across a central switch",
+        "Passed sequentially from one device to the next around the closed loop (often using a token to control access)",
+        "Sent directly over satellite links only",
+        "Forwarded exclusively by routers"
+      ],
+      "a": 1,
+      "e": "Nodes in a ring form a closed loop; each node receives a frame/token from its upstream neighbor and passes it to its downstream neighbor.",
+      "img": null,
+      "sourceId": "NET/39"
+    },
+    {
+      "q": "Which topology combines the characteristics of a Bus backbone and multiple Star networks into a hierarchical structure?",
+      "o": [
+        "Tree topology",
+        "Mesh topology",
+        "Point-to-Point topology",
+        "Fully connected ring"
+      ],
+      "a": 0,
+      "e": "Tree (Hierarchical) topology is ideal for large organizations (like a university campus with separate departments connected to a central root switch/backbone).",
+      "img": null,
+      "sourceId": "NET/40"
+    },
+    {
+      "q": "Why are terminators required at both ends of a coaxial Bus topology?",
+      "o": [
+        "To provide internet access automatically",
+        "To absorb signals at the ends of the cable and prevent signal reflection",
+        "To increase the number of IP addresses",
+        "To encrypt transmitted packets"
+      ],
+      "a": 1,
+      "e": "Without terminators, electrical signals bounce back along the backbone, causing interference that corrupts ongoing transmissions.",
+      "img": null,
+      "sourceId": "NET/41"
+    },
+    {
+      "q": "How many bidirectional links connect n nodes in a full mesh?",
+      "o": [
+        "n",
+        "n − 1",
+        "n(n − 1)/2",
+        "n²"
+      ],
+      "a": 2,
+      "e": "Each unordered pair needs one link.",
+      "img": null,
+      "sourceId": "NET/42"
+    },
+    {
+      "q": "Which Application Layer protocol is used to transfer web pages between a web server and a browser, and what is its default port?",
+      "o": [
+        "FTP, Port 21",
+        "HTTP, Port 80",
+        "SMTP, Port 25",
+        "TELNET, Port 23"
+      ],
+      "a": 1,
+      "e": "HTTP (Hypertext Transfer Protocol) operates over TCP port 80 by default and is stateless.",
+      "img": null,
+      "sourceId": "NET/43"
+    },
+    {
+      "q": "How does HTTPS differ from standard HTTP?",
+      "o": [
+        "HTTPS uses UDP instead of TCP",
+        "HTTPS encrypts communication using TLS/SSL over TCP port 443 to provide confidentiality, integrity, and server authentication",
+        "HTTPS cannot transfer images or CSS files",
+        "HTTPS runs on port 21"
+      ],
+      "a": 1,
+      "e": "HTTPS wraps HTTP traffic inside TLS/SSL encryption on default TCP port 443, protecting credentials and data from eavesdropping and tampering.",
+      "img": null,
+      "sourceId": "NET/44"
+    },
+    {
+      "q": "Which protocol is specifically used for sending/pushing email from a client to a mail server or between mail servers?",
+      "o": [
+        "HTTP",
+        "FTP",
+        "SMTP",
+        "TELNET"
+      ],
+      "a": 2,
+      "e": "SMTP (Simple Mail Transfer Protocol, default port 25 / submission 587) handles outgoing mail transfer. Incoming mail retrieval uses POP3 or IMAP.",
+      "img": null,
+      "sourceId": "NET/45"
+    },
+    {
+      "q": "What is the primary purpose of FTP (File Transfer Protocol), and which default TCP ports does it use?",
+      "o": [
+        "Sending emails; port 25",
+        "Transferring files between a client and server; port 21 (control) and port 20 (data)",
+        "Remote text-based login; port 23",
+        "Domain name resolution; port 53"
+      ],
+      "a": 1,
+      "e": "FTP separates control commands (port 21) from actual file data transfer (port 20 in active mode).",
+      "img": null,
+      "sourceId": "NET/46"
+    },
+    {
+      "q": "Why has TELNET (port 23) largely been replaced by SSH (port 22) for remote server administration?",
+      "o": [
+        "TELNET cannot send keyboard characters",
+        "TELNET transmits all data—including usernames and passwords—in plain text, whereas SSH encrypts the entire session",
+        "SSH uses no IP addresses",
+        "TELNET works only on optical fiber cables"
+      ],
+      "a": 1,
+      "e": "Because TELNET lacks encryption, credentials can easily be captured by packet sniffers. SSH provides encrypted remote login and command execution.",
+      "img": null,
+      "sourceId": "NET/47"
+    },
+    {
+      "q": "Which key difference separates TCP from UDP at the Transport Layer of TCP/IP?",
+      "o": [
+        "TCP is connectionless and unreliable; UDP is connection-oriented and reliable",
+        "TCP is connection-oriented and provides reliable, ordered delivery with error/flow control; UDP is connectionless with lower overhead",
+        "UDP guarantees zero packet loss",
+        "TCP cannot carry HTTP traffic"
+      ],
+      "a": 1,
+      "e": "TCP uses a three-way handshake, sequence numbers, acknowledgments, and retransmissions. UDP is lightweight and preferred for real-time apps like VoIP, DNS lookups, and live streaming.",
+      "img": null,
+      "sourceId": "NET/48"
+    },
+    {
+      "q": "In the Domain Name System (DNS), which record type specifies the mail server responsible for accepting email for a domain? (PYQ Pattern Match)",
+      "o": [
+        "A",
+        "NS",
+        "MX",
+        "PTR"
+      ],
+      "a": 2,
+      "e": "MX (Mail Exchange) records point to mail servers for a domain. A maps hostnames to IPv4 addresses, NS identifies authoritative name servers, and PTR is used for reverse DNS lookups.",
+      "img": null,
+      "sourceId": "NET/49"
+    },
+    {
+      "q": "What is the unique address assigned to identify a specific web page or resource on the Internet called? (PYQ Pattern Match)",
+      "o": [
+        "MAC Address",
+        "Uniform Resource Locator (URL)",
+        "Subnet Mask",
+        "Gateway ID"
+      ],
+      "a": 1,
+      "e": "A URL (e.g., [https://example.com/page.html](https://example.com/page.html)) specifies the protocol, domain name, and path needed to locate a specific web resource.",
+      "img": null,
+      "sourceId": "NET/50"
+    }
+  ]
+}

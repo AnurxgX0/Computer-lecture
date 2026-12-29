@@ -1,0 +1,658 @@
+{
+  "title": "Python",
+  "subtitle": "50 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "What is the primary role of the self parameter in a Python class's instance method?",
+      "o": [
+        "It is a reserved keyword used to declare global variables inside a class",
+        "It refers to the current instance of the class, allowing access to its attributes and methods",
+        "It automatically destroys the object after the method finishes executing",
+        "It converts an instance method into a static method"
+      ],
+      "a": 1,
+      "e": "In Python, self is a convention (not a reserved keyword) passed as the first parameter of instance methods so the method can access and modify the specific object's attributes and call other methods on that instance.",
+      "img": null,
+      "sourceId": "PY/1"
+    },
+    {
+      "q": "What will be the output of the following Python code snippet?\nPython\nclass Counter:\n    count = 0\n    def __init__(self):\n        Counter.count += 1\n\na = Counter()\nb = Counter()\nprint(Counter.count, a.count)",
+      "o": [
+        "0 0",
+        "1 1",
+        "2 2",
+        "2 1"
+      ],
+      "a": 2,
+      "e": "count is a class variable shared across all instances. Each time a new Counter object is instantiated, __init__ increments Counter.count. After creating a and b, Counter.count is 2, and accessing a.count resolves to the class variable 2.",
+      "img": null,
+      "sourceId": "PY/2"
+    },
+    {
+      "q": "Which statement accurately describes the __init__ method in Python?",
+      "o": [
+        "It is a destructor called when an object is garbage collected",
+        "It is a special initializer method automatically invoked when a new object is created from a class",
+        "It must return the newly created object explicitly using return self",
+        "It can only accept zero parameters besides self"
+      ],
+      "a": 1,
+      "e": "__init__ initializes the newly created instance's state immediately after __new__ creates the object. It does not explicitly return a value (returning anything other than None raises a TypeError).",
+      "img": null,
+      "sourceId": "PY/3"
+    },
+    {
+      "q": "Which of the following best demonstrates encapsulation via name mangling in Python?",
+      "o": [
+        "Prefixing an attribute with a single underscore (_balance)",
+        "Prefixing an attribute with double underscores (__balance)",
+        "Placing the attribute in a separate module",
+        "Declaring the attribute with the private keyword"
+      ],
+      "a": 1,
+      "e": "Python does not have a private keyword. A double leading underscore (like __balance, without trailing double underscores) triggers name mangling, internally renaming it to _ClassName__balance to discourage accidental external access.",
+      "img": null,
+      "sourceId": "PY/4"
+    },
+    {
+      "q": "What is the difference between a @classmethod and a @staticmethod in Python?",
+      "o": [
+        "@classmethod receives the class (cls) as its first implicit argument; @staticmethod receives no implicit first argument",
+        "@staticmethod can modify class state directly via cls, whereas @classmethod cannot",
+        "@classmethod can only be called on instances, never on the class itself",
+        "@staticmethod must always return a boolean value"
+      ],
+      "a": 0,
+      "e": "A @classmethod takes cls as its first parameter and can access or modify class- level state (often used for factory methods). A @staticmethod behaves like a regular function placed inside a class namespace and takes neither self nor cls.",
+      "img": null,
+      "sourceId": "PY/5"
+    },
+    {
+      "q": "What happens when the following code is executed?\nPython\nclass Box:\n    def __init__(self, x):\n        self.__x = x\n\nb = Box(10)\nprint(b.__x)",
+      "o": [
+        "Prints 10",
+        "Prints None",
+        "Raises an AttributeError",
+        "Raises a SyntaxError"
+      ],
+      "a": 2,
+      "e": "Because __x is name-mangled to _Box__x, trying to access b.__x directly outside the class raises an AttributeError.",
+      "img": null,
+      "sourceId": "PY/6"
+    },
+    {
+      "q": "Which dunder (magic) method defines the human-readable string representation of an\nobject when print(obj) is called?",
+      "o": [
+        "__init__",
+        "__str__",
+        "__len__",
+        "__call__"
+      ],
+      "a": 1,
+      "e": "print(obj) and str(obj) invoke __str__ to produce a readable representation. If __str__ is not defined, Python falls back to __repr__.",
+      "img": null,
+      "sourceId": "PY/7"
+    },
+    {
+      "q": "Consider a scenario where two instances of a class share the same mutable list attribute\nunintentionally. What typically causes this bug?",
+      "o": [
+        "Initializing the list inside __init__ using self.items = []",
+        "Defining items = [] as a class variable instead of an instance variable inside __init__",
+        "Using @property on the list attribute",
+        "Calling len(self.items) inside a method"
+      ],
+      "a": 1,
+      "e": "A mutable object (like a list or dictionary) defined at the class level is shared by all instances. Mutating it via one instance affects all other instances unless each object gets its own list in __init__.",
+      "img": null,
+      "sourceId": "PY/8"
+    },
+    {
+      "q": "What is the purpose of the @property decorator in Python?",
+      "o": [
+        "To make a class inherit from object",
+        "To allow a method to be accessed like an attribute while supporting controlled getting/setting logic",
+        "To prevent any subclass from overriding a method",
+        "To execute a method in a separate CPU thread"
+      ],
+      "a": 1,
+      "e": "@property enables Pythonic getters (and paired with @attr.setter, setters), letting developers add validation or computation without changing how callers access the attribute (obj.attr).",
+      "img": null,
+      "sourceId": "PY/9"
+    },
+    {
+      "q": "Which built-in function checks whether an object obj is an instance of class MyClass (or a\nsubclass of it)?",
+      "o": [
+        "type(obj) == MyClass",
+        "isinstance(obj, MyClass)",
+        "issubclass(obj, MyClass)",
+        "hasattr(obj, MyClass)"
+      ],
+      "a": 1,
+      "e": "isinstance(obj, MyClass) returns True if obj is an instance of MyClass or any of its subclasses, unlike type(obj) == MyClass, which ignores inheritance.",
+      "img": null,
+      "sourceId": "PY/10"
+    },
+    {
+      "q": "What does the __del__ method represent in Python OOP?",
+      "o": [
+        "A method that deletes a class definition from memory immediately",
+        "A finalizer (destructor) called when an object's reference count reaches zero and it is about to be destroyed",
+        "A method used exclusively to delete list elements",
+        "A decorator that removes unused methods"
+      ],
+      "a": 1,
+      "e": "__del__ is invoked when an object is about to be finalized/garbage collected, typically used as a last-resort cleanup hook (though context managers with __enter__/__exit__ are generally preferred).",
+      "img": null,
+      "sourceId": "PY/11"
+    },
+    {
+      "q": "What will the following code print?\nPython\nclass Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n    def __add__(self, other):\n        return Point(self.x + other.x, self.y + other.y)\n\np1 = Point(1, 2)\np2 = Point(3, 4)\np3 = p1 + p2\nprint(p3.x, p3.y)",
+      "o": [
+        "1 2",
+        "4 6",
+        "3 4",
+        "Raises TypeError"
+      ],
+      "a": 1,
+      "e": "Overloading the + operator via __add__ lets p1 + p2 return a new Point(1+3, 2+4), printing 4 6.",
+      "img": null,
+      "sourceId": "PY/12"
+    },
+    {
+      "q": "In Python, what is __dict__ on an instance object?",
+      "o": [
+        "A list of all global functions in the script",
+        "A dictionary storing that object's writable instance attributes and their values",
+        "A read-only tuple of base classes",
+        "A cache of compiled bytecode instructions"
+      ],
+      "a": 1,
+      "e": "By default, each Python instance stores its attributes in a dictionary named __dict__, mapping attribute names (strings) to their values.",
+      "img": null,
+      "sourceId": "PY/13"
+    },
+    {
+      "q": "Which feature allows a class to reduce memory footprint by preventing the creation of\n__dict__ for each instance?",
+      "o": [
+        "__slots__",
+        "__init__",
+        "__repr__",
+        "__mro__"
+      ],
+      "a": 0,
+      "e": "Defining __slots__ = ('x', 'y') tells Python to allocate fixed storage for only those attributes rather than a per-instance __dict__, saving memory when creating many instances.",
+      "img": null,
+      "sourceId": "PY/14"
+    },
+    {
+      "q": "Which of the following types of inheritance is supported in Python?",
+      "o": [
+        "Single and multilevel only",
+        "Single, multiple, multilevel, hierarchical, and hybrid inheritance",
+        "Single inheritance only (like early Java)",
+        "Hierarchical inheritance only"
+      ],
+      "a": 1,
+      "e": "Python supports all standard forms of inheritance, including multiple inheritance (a class inheriting from more than one base class).",
+      "img": null,
+      "sourceId": "PY/15"
+    },
+    {
+      "q": "In Python, how does super() behave inside a subclass method?",
+      "o": [
+        "It creates a brand-new instance of the parent class",
+        "It returns a proxy object that delegates method calls to the next class in the Method Resolution Order (MRO)",
+        "It bypasses the MRO and always calls object.__init__",
+        "It deletes the parent class's attributes from the child"
+      ],
+      "a": 1,
+      "e": "super() follows the class's MRO dynamically, which is essential for cooperative multiple inheritance so that every base class in the diamond hierarchy is called once in the proper order.",
+      "img": null,
+      "sourceId": "PY/16"
+    },
+    {
+      "q": "Which algorithm does Python 3 use to compute the Method Resolution Order (MRO) for\nclasses using multiple inheritance?",
+      "o": [
+        "Breadth-First Search",
+        "Depth-First Left-to-Right Search",
+        "C3 Linearization",
+        "Dijkstra's Algorithm"
+      ],
+      "a": 2,
+      "e": "Python 3 uses C3 Linearization to determine a consistent, monotonic MRO, which can be inspected via ClassName.__mro__ or ClassName.mro().",
+      "img": null,
+      "sourceId": "PY/17"
+    },
+    {
+      "q": "What will be the output of the following code?\nPython\nclass A:\n    def show(self):\n        return \"A\"\n\nclass B(A):\n    def show(self):\n        return \"B\" + super().show()\n\nclass C(A):\n    def show(self):\n        return \"C\" + super().show()\n\nclass D(B, C):\n    pass\n\nprint(D().show())",
+      "o": [
+        "BA",
+        "BCA",
+        "CBA",
+        "A"
+      ],
+      "a": 1,
+      "e": "The MRO of D is [D, B, C, A, object]. D().show() calls B.show(), whose super().show() calls C.show(), whose super().show() calls A.show(). Concatenating them produces \"BCA\".",
+      "img": null,
+      "sourceId": "PY/18"
+    },
+    {
+      "q": "Which built-in function returns True if class Sub is derived from class Base?",
+      "o": [
+        "isinstance(Sub, Base)",
+        "issubclass(Sub, Base)",
+        "inherits(Sub, Base)",
+        "extends(Sub, Base)"
+      ],
+      "a": 1,
+      "e": "issubclass(cls, classinfo) checks class inheritance relationships (Sub is a subclass of Base). Note that isinstance checks object instances.",
+      "img": null,
+      "sourceId": "PY/19"
+    },
+    {
+      "q": "What is \"Method Overriding\" in Python?",
+      "o": [
+        "Defining multiple methods with the same name and different parameter counts in the same class",
+        "Defining a method in a subclass with the same name as a method in its superclass to provide a specialized implementation",
+        "Calling a private method from outside the class",
+        "Converting a class method into a static method"
+      ],
+      "a": 1,
+      "e": "Method overriding allows a subclass to replace or extend the behavior of an inherited method from its parent class.",
+      "img": null,
+      "sourceId": "PY/20"
+    },
+    {
+      "q": "In Python's abc module, what happens if you try to instantiate a subclass that inherits\nfrom ABC without implementing all its @abstractmethod methods?",
+      "o": [
+        "It instantiates normally with empty methods",
+        "It raises a TypeError at instantiation time",
+        "It raises a SyntaxError during compilation",
+        "It silently skips the missing methods"
+      ],
+      "a": 1,
+      "e": "Python prevents instantiating any class that still has unimplemented abstract methods, raising a TypeError.",
+      "img": null,
+      "sourceId": "PY/21"
+    },
+    {
+      "q": "Which statement best describes the \"Diamond Problem\" in multiple inheritance?",
+      "o": [
+        "A syntax error caused by too many indentation levels",
+        "Ambiguity arising when a class inherits from two subclasses that share a common ancestor class",
+        "A memory leak caused by circular list references",
+        "A compiler warning when a file has more than four classes"
+      ],
+      "a": 1,
+      "e": "In a diamond hierarchy (D inherits from B and C, which both inherit from A), C3 Linearization ensures A's methods are resolved predictably without duplicate execution when super() is used.",
+      "img": null,
+      "sourceId": "PY/22"
+    },
+    {
+      "q": "What is the root base class from which every class in Python 3 implicitly inherits?",
+      "o": [
+        "Base",
+        "Root",
+        "object",
+        "type"
+      ],
+      "a": 2,
+      "e": "In Python 3, every class inherits from object by default, even if no parent class is explicitly listed.",
+      "img": null,
+      "sourceId": "PY/23"
+    },
+    {
+      "q": "How does Composition (\"has-a\") generally differ from Inheritance (\"is-a\")?",
+      "o": [
+        "Composition builds complex objects by containing instances of other classes; inheritance extends a parent class's interface and behavior",
+        "Composition is illegal in Python 3",
+        "Inheritance cannot reuse methods from another class",
+        "Both keywords are identical in Python"
+      ],
+      "a": 0,
+      "e": "Inheritance models an \"is-a\" relationship (e.g., Car is a Vehicle), while composition models a \"has-a\" relationship (e.g., Car has an Engine object as an attribute), often offering looser coupling.",
+      "img": null,
+      "sourceId": "PY/24"
+    },
+    {
+      "q": "Which standard library module provides regular expression matching operations in\nPython?",
+      "o": [
+        "regex",
+        "re",
+        "match",
+        "strpattern"
+      ],
+      "a": 1,
+      "e": "Python's built-in re module provides functions such as match(), search(), findall(), sub(), and compile().",
+      "img": null,
+      "sourceId": "PY/25"
+    },
+    {
+      "q": "What is the key difference between re.match() and re.search()?",
+      "o": [
+        "re.match() searches the entire string; re.search() only checks the beginning",
+        "re.match() checks for a match only at the beginning of the string; re.search() scans through the entire string looking for the first match",
+        "re.match() returns a list of all matches; re.search() returns a boolean",
+        "re.search() only works with compiled patterns"
+      ],
+      "a": 1,
+      "e": "re.match(pattern, string) anchors at index 0. re.search(pattern, string) finds the first location anywhere in the string where the pattern matches.",
+      "img": null,
+      "sourceId": "PY/26"
+    },
+    {
+      "q": "What will be returned by re.findall(r'\\d+', 'Room 101 has 24 chairs and 3 tables')?",
+      "o": [
+        "['1', '0', '1', '2', '4', '3']",
+        "['101', '24', '3']",
+        "'101'",
+        "['Room', 'has', 'chairs', 'and', 'tables']"
+      ],
+      "a": 1,
+      "e": "\\d+ matches one or more consecutive digits. re.findall() returns a list of all non- overlapping matches: ['101', '24', '3'].",
+      "img": null,
+      "sourceId": "PY/27"
+    },
+    {
+      "q": "Why is it a recommended best practice to use raw strings (prefix r, e.g., r'\\n') when\nwriting regular expression patterns in Python?",
+      "o": [
+        "Raw strings make regular expressions run in O(1) time",
+        "Raw strings prevent Python from interpreting backslashes as string escape sequences before the re engine sees them",
+        "Regular expressions raise a SyntaxError without the r prefix",
+        "Raw strings automatically ignore case sensitivity"
+      ],
+      "a": 1,
+      "e": "Without r'...', Python interprets sequences like \\n or \\b as newline or backspace characters before passing them to re, requiring tedious double-escaping (\\\\b).",
+      "img": null,
+      "sourceId": "PY/28"
+    },
+    {
+      "q": "Which regex quantifier matches zero or one occurrence of the preceding character or\ngroup?",
+      "o": [
+        "*",
+        "+",
+        "?",
+        "{1,}"
+      ],
+      "a": 2,
+      "e": "In regex, ? means 0 or 1 occurrence (optional), * means 0 or more, and + means 1 or more.",
+      "img": null,
+      "sourceId": "PY/29"
+    },
+    {
+      "q": "What does the metacharacter ^ mean when placed INSIDE square brackets as [^0-9]?",
+      "o": [
+        "Start of the string",
+        "Negation—matches any single character that is NOT a digit",
+        "Matches only digits from 0 to 9",
+        "Matches a literal caret character only"
+      ],
+      "a": 1,
+      "e": "Outside brackets, ^ anchors to the start of a line/string. Inside the start of a character class ([^...]), it negates the set.",
+      "img": null,
+      "sourceId": "PY/30"
+    },
+    {
+      "q": "Which re function replaces all occurrences of a pattern in a string with a specified\nreplacement string?",
+      "o": [
+        "re.replace()",
+        "re.sub()",
+        "re.split()",
+        "re.match()"
+      ],
+      "a": 1,
+      "e": "re.sub(pattern, repl, string) returns a new string with matches of pattern replaced by repl.",
+      "img": null,
+      "sourceId": "PY/31"
+    },
+    {
+      "q": "What is the difference between a greedy quantifier (.*) and a lazy/non-greedy quantifier\n(.*?)?",
+      "o": [
+        ".* matches as little text as possible; .*? matches as much text as possible",
+        ".* matches as much text as possible; .*? matches as few characters as possible while still allowing the overall match",
+        ".*? cannot match spaces",
+        ".* only matches digits"
+      ],
+      "a": 1,
+      "e": "By default, quantifiers are greedy. Adding ? (e.g., .*?, +?) makes them lazy/non- greedy, stopping at the earliest valid match.",
+      "img": null,
+      "sourceId": "PY/32"
+    },
+    {
+      "q": "Which flag in Python's re module makes a pattern perform case-insensitive matching?",
+      "o": [
+        "re.MULTILINE",
+        "re.IGNORECASE (or re.I)",
+        "re.DOTALL",
+        "re.VERBOSE"
+      ],
+      "a": 1,
+      "e": "re.IGNORECASE (re.I) ignores uppercase/lowercase distinctions during matching.",
+      "img": null,
+      "sourceId": "PY/33"
+    },
+    {
+      "q": "What does re.compile(pattern) do?",
+      "o": [
+        "Translates Python code into C bytecode",
+        "Pre-compiles a regex pattern into a Pattern object that can be reused efficiently for multiple searches",
+        "Deletes invalid characters from a string",
+        "Executes a match immediately and returns a list"
+      ],
+      "a": 1,
+      "e": "Compiling a pattern avoids re-parsing the regex string repeatedly when the same pattern is used in a loop or across many calls.",
+      "img": null,
+      "sourceId": "PY/34"
+    },
+    {
+      "q": "What does the regex shorthand \\b represent?",
+      "o": [
+        "A single blank space only",
+        "A word boundary (the position between a word character \\w and a non-word character \\W or string edge)",
+        "A literal backslash",
+        "A boolean value"
+      ],
+      "a": 1,
+      "e": "\\b is a zero-width assertion matching word boundaries, useful for matching whole words (e.g., r'\\bcat\\b' matches \"cat\" in \"the cat sat\" but not in \"catalog\").",
+      "img": null,
+      "sourceId": "PY/35"
+    },
+    {
+      "q": "On a Match object m returned by re.search(r'(\\w+)@(\\w+\\.\\w+)', 'user@example.com'),\nwhat does m.group(1) return?",
+      "o": [
+        "'user@example.com'",
+        "'user'",
+        "'example.com'",
+        "None"
+      ],
+      "a": 1,
+      "e": "group(0) returns the entire matched string, while group(1) returns the text captured by the first parenthesized group (\\w+), which is 'user'.",
+      "img": null,
+      "sourceId": "PY/36"
+    },
+    {
+      "q": "What is the defining characteristic of Event-Driven Programming?",
+      "o": [
+        "Instructions strictly execute top-to-bottom once and terminate immediately",
+        "Program flow is determined by events (such as mouse clicks, key presses, timers, or messages) dispatched to registered handler/callback functions",
+        "The CPU disables all interrupts while the program runs",
+        "It does not support functions or classes"
+      ],
+      "a": 1,
+      "e": "Instead of a linear script flow, event-driven programs wait in an event loop and invoke callback functions (event handlers) in response to user actions or system signals.",
+      "img": null,
+      "sourceId": "PY/37"
+    },
+    {
+      "q": "What is the role of the \"Event Loop\" (Main Loop) in an event-driven application?",
+      "o": [
+        "To sort arrays in the background",
+        "To continuously listen for incoming events, queue them, and dispatch each event to its corresponding handler function",
+        "To compile Python scripts into .exe files",
+        "To close the application after 10 seconds"
+      ],
+      "a": 1,
+      "e": "The event loop keeps the application alive and responsive, pulling events from a queue and calling the appropriate callbacks sequentially.",
+      "img": null,
+      "sourceId": "PY/38"
+    },
+    {
+      "q": "What is a \"Callback Function\" in event-driven programming?",
+      "o": [
+        "A function passed as an argument to be invoked later when a specific event occurs",
+        "A function that can only return integers",
+        "A function that calls itself infinitely",
+        "A constructor method"
+      ],
+      "a": 0,
+      "e": "When binding an event (e.g., a button click), you pass a reference to a callback function (without calling it immediately with ()) so the framework can invoke it when the event happens.",
+      "img": null,
+      "sourceId": "PY/39"
+    },
+    {
+      "q": "Why does placing a long-running blocking operation (like time.sleep(10) or a heavy loop)\ndirectly inside a GUI event handler cause the interface to \"freeze\"?",
+      "o": [
+        "Because Python deletes the GUI window automatically",
+        "Because the blocking call stalls the main event loop, preventing it from processing redraws, clicks, or other pending events until it finishes",
+        "Because GUI widgets cannot run on modern CPUs",
+        "Because time.sleep() destroys all variables in memory"
+      ],
+      "a": 1,
+      "e": "Most GUI frameworks run the event loop on a single main thread. Blocking that thread prevents UI updates and input handling; long tasks are typically offloaded to worker threads, processes, or non-blocking timers (after()).",
+      "img": null,
+      "sourceId": "PY/40"
+    },
+    {
+      "q": "In event binding, what is the common bug in Button(root, text=\"Go\",\ncommand=my_func())?",
+      "o": [
+        "Button does not accept a text parameter",
+        "Adding parentheses () executes my_func immediately during widget creation and passes its return value to command, instead of passing the function reference my_func",
+        "command must be written in uppercase",
+        "root cannot be the first argument"
+      ],
+      "a": 1,
+      "e": "You should pass command=my_func (a callable reference), not command=my_func().",
+      "img": null,
+      "sourceId": "PY/41"
+    },
+    {
+      "q": "In an event-driven architecture, what is an \"Event Object\" typically passed to a bound\nhandler (e.g., def on_click(event):)?",
+      "o": [
+        "The entire Python interpreter",
+        "An object containing contextual metadata about the event, such as mouse coordinates (event.x, event.y), key pressed (event.keysym), or the source widget",
+        "A dictionary of all installed pip packages",
+        "A compiled SQL query"
+      ],
+      "a": 1,
+      "e": "When an event fires, the framework passes an Event object describing what happened, where it happened, and which widget triggered it.",
+      "img": null,
+      "sourceId": "PY/42"
+    },
+    {
+      "q": "Which GUI toolkit comes bundled with Python's standard library?",
+      "o": [
+        "PyQt6",
+        "Tkinter",
+        "Kivy",
+        "wxPython"
+      ],
+      "a": 1,
+      "e": "Tkinter (the standard Python interface to the Tk GUI toolkit) ships with standard Python installations, whereas PyQt, Kivy, and wxPython are third-party packages.",
+      "img": null,
+      "sourceId": "PY/43"
+    },
+    {
+      "q": "In Tkinter, what is the purpose of calling root.mainloop() at the end of a GUI script?",
+      "o": [
+        "To save the window as an image file",
+        "To start Tkinter's event loop so the window remains open and responds to user events until closed",
+        "To destroy all widgets inside root",
+        "To connect the GUI to a MySQL database"
+      ],
+      "a": 1,
+      "e": "Without mainloop(), the window script would finish executing and close immediately before the user could interact with it.",
+      "img": null,
+      "sourceId": "PY/44"
+    },
+    {
+      "q": "Which are the three geometry (layout) managers available in Tkinter?",
+      "o": [
+        "flex(), float(), and stack()",
+        "pack(), grid(), and place()",
+        "box(), table(), and absolute()",
+        "row(), col(), and margin()"
+      ],
+      "a": 1,
+      "e": "Tkinter uses pack() (relative stacking), grid() (row/column table layout), and place() (exact x/y coordinate positioning). Note that pack() and grid() should not be mixed inside the same parent container.",
+      "img": null,
+      "sourceId": "PY/45"
+    },
+    {
+      "q": "Which Tkinter widget is best suited for accepting a single line of text input from a user\n(such as a username or password)?",
+      "o": [
+        "Label",
+        "Entry",
+        "Frame",
+        "Canvas"
+      ],
+      "a": 1,
+      "e": "Entry handles single-line text input (and supports show='*' for passwords). For multi-line text input, the Text widget is used.",
+      "img": null,
+      "sourceId": "PY/46"
+    },
+    {
+      "q": "Which Tkinter widget acts as a container used to group and organize other widgets\nlogically?",
+      "o": [
+        "Label",
+        "Frame",
+        "Radiobutton",
+        "Scrollbar"
+      ],
+      "a": 1,
+      "e": "A Frame is a rectangular container widget used to structure complex layouts by grouping related widgets together.",
+      "img": null,
+      "sourceId": "PY/47"
+    },
+    {
+      "q": "In Tkinter, how are Radiobutton widgets typically configured so that selecting one\nautomatically deselects the others in the same group?",
+      "o": [
+        "By giving them the exact same text label",
+        "By linking them to the same shared control variable (such as StringVar or IntVar) via the variable option",
+        "By placing them inside different Tk() root windows",
+        "By using place() instead of pack()"
+      ],
+      "a": 1,
+      "e": "Sharing a single IntVar/StringVar with distinct value options groups radiobuttons into a mutually exclusive selection set.",
+      "img": null,
+      "sourceId": "PY/48"
+    },
+    {
+      "q": "Which Tkinter method is commonly used to schedule a function to run once after a\nspecified delay (in milliseconds) without blocking the event loop?",
+      "o": [
+        "time.sleep(ms)",
+        "widget.after(ms, callback)",
+        "widget.wait(ms)",
+        "root.pause(ms)"
+      ],
+      "a": 1,
+      "e": "after(ms, callback) integrates directly with Tkinter's event loop, making it ideal for periodic updates, clocks, and animations without freezing the UI.",
+      "img": null,
+      "sourceId": "PY/49"
+    },
+    {
+      "q": "What does the bind() method do on a Tkinter widget, such as btn.bind('<Button-1>',\nhandler)?",
+      "o": [
+        "Permanently deletes the button from the window",
+        "Associates a specific low-level event sequence (like a left mouse click) with a callback function",
+        "Connects the button to a remote web server",
+        "Resizes the button to fill the entire screen"
+      ],
+      "a": 1,
+      "e": "bind(sequence, func) attaches an event handler to a widget for events such as <Button-1> (left click), <Return> (Enter key), or <KeyPress>. 20",
+      "img": null,
+      "sourceId": "PY/50"
+    }
+  ]
+}

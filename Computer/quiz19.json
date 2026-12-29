@@ -1,0 +1,203 @@
+{
+  "title": "C++ — Pointers, Arrays and Inheritance",
+  "subtitle": "15 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "(Arrays — Indexing)\nWhat is the valid index range for int marks[12]; in C++?",
+      "o": [
+        "1 to 12",
+        "0 to 12",
+        "0 to 11",
+        "-1 to 11"
+      ],
+      "a": 2,
+      "e": "0-based indexing runs from 0 to n - 1.",
+      "img": null,
+      "sourceId": "CPP/1"
+    },
+    {
+      "q": "(Arrays — String Storage)\nWhich declaration correctly stores \"HIM\" as a null-terminated C-style string?",
+      "o": [
+        "char s[3] = \"HIM\";",
+        "char s[] = \"HIM\";",
+        "char s = \"HIM\";",
+        "char s[2] = \"HIM\";"
+      ],
+      "a": 1,
+      "e": "Compiler sizes the array to fit \"HIM\" plus '\\0'.",
+      "img": null,
+      "sourceId": "CPP/2"
+    },
+    {
+      "q": "(Pointers — Core State)\nA pointer holds a memory address whose heap block was already freed, and the pointer was\nnot reassigned. What is it called?",
+      "o": [
+        "Wild pointer",
+        "Dangling pointer",
+        "Null pointer",
+        "Function pointer"
+      ],
+      "a": 1,
+      "e": "Stale address after deallocation = dangling pointer.",
+      "img": null,
+      "sourceId": "CPP/3"
+    },
+    {
+      "q": "(Pointers — Qualifier Trap)\nIn C++, what does const int* p mean?",
+      "o": [
+        "Pointer address cannot change, value can change",
+        "Neither pointer address nor value can change",
+        "Value pointed to cannot be modified through p",
+        "Pointer can only point to global variables"
+      ],
+      "a": 2,
+      "e": "const before * (in standard const T*) protects the target value via p.",
+      "img": null,
+      "sourceId": "CPP/4"
+    },
+    {
+      "q": "(Pointers — Arithmetic)\nIf int* ptr points to 1000 and sizeof(int) is 4 bytes, what address does ptr + 2 represent in\npointer arithmetic?",
+      "o": [
+        "1002",
+        "1004",
+        "1008",
+        "1016"
+      ],
+      "a": 2,
+      "e": "1000 + 2 * 4 = 1008.",
+      "img": null,
+      "sourceId": "CPP/5"
+    },
+    {
+      "q": "(Functions — Purpose)\nWhat is the primary reason for breaking logic into functions in C++?",
+      "o": [
+        "It removes the need for type checking",
+        "It modularizes code and enables reuse",
+        "It turns all local variables into global ones",
+        "It guarantees zero stack usage"
+      ],
+      "a": 1,
+      "e": "Reuse and modularity are core function benefits.",
+      "img": null,
+      "sourceId": "CPP/6"
+    },
+    {
+      "q": "(Functions — Default Arguments)\nGiven int score(int base, int bonus = 5) { return base + bonus; }, what does score(20); return?",
+      "o": [
+        "20",
+        "5",
+        "25",
+        "Compile-time error"
+      ],
+      "a": 2,
+      "e": "Default bonus = 5 applies, so 20 + 5 = 25.",
+      "img": null,
+      "sourceId": "CPP/7"
+    },
+    {
+      "q": "(Functions — Passing Mechanism)\nWhich parameter-passing style in C++ creates an alias to the caller's variable without copying\nthe whole object?",
+      "o": [
+        "Pass by value",
+        "Pass by reference",
+        "Macro expansion",
+        "Return-type overloading"
+      ],
+      "a": 1,
+      "e": "References alias existing objects without full-value copying.",
+      "img": null,
+      "sourceId": "CPP/8"
+    },
+    {
+      "q": "(Inheritance — Visibility)\nIn class Child : public Parent, which members of Parent remain protected inside Child?",
+      "o": [
+        "private",
+        "protected",
+        "Only static",
+        "None"
+      ],
+      "a": 1,
+      "e": "public inheritance keeps protected as protected.",
+      "img": null,
+      "sourceId": "CPP/9"
+    },
+    {
+      "q": "(Inheritance — Concept & Java Trap)\nWhich statement best reflects OOP inheritance vs. Java/C++ rules?",
+      "o": [
+        "Inheritance models an is-a relationship for reuse",
+        "Java allows multiple inheritance of classes directly",
+        "Inheritance forces all base private members to become public",
+        "Inheritance disables method overriding"
+      ],
+      "a": 0,
+      "e": "Core is-a reuse principle; Java uses interfaces for multiple-type contracts.",
+      "img": null,
+      "sourceId": "CPP/10"
+    },
+    {
+      "q": "(Inheritance — Nested Class Distractor)\nIn Java, if Outer has a non-static Inner class, which instantiation style is valid from an outside\nclass?",
+      "o": [
+        "new Outer.Inner()",
+        "new Outer().new Inner()",
+        "Outer.Inner.new()",
+        "Outer::new Inner()"
+      ],
+      "a": 1,
+      "e": "Non-static inner instances require an enclosing Outer instance.",
+      "img": null,
+      "sourceId": "CPP/11"
+    },
+    {
+      "q": "(Constructors — Basic Rule)\nWhich statement about a constructor is true?",
+      "o": [
+        "It must have void as its return type",
+        "It can be called explicitly like a normal math function to rename the class",
+        "It shares the class name and initializes objects automatically",
+        "It runs only after the destructor finishes"
+      ],
+      "a": 2,
+      "e": "Constructors have no return type and initialize state on creation.",
+      "img": null,
+      "sourceId": "CPP/12"
+    },
+    {
+      "q": "(Constructors — Order)\nWhen Derived inherits from Base, in what order do constructors execute for Derived d;?",
+      "o": [
+        "Derived first, then Base",
+        "Base first, then Derived",
+        "Both simultaneously",
+        "Randomly based on compiler flags"
+      ],
+      "a": 1,
+      "e": "Base state must initialize before derived members build on it.",
+      "img": null,
+      "sourceId": "CPP/13"
+    },
+    {
+      "q": "(Constructors — Copy & Ownership)\nWhat is the main risk of a default shallow copy when a class manages a dynamically\nallocated pointer?",
+      "o": [
+        "Syntax error during linking",
+        "Double deletion or shared unintended mutation",
+        "Automatic conversion to private",
+        "Loss of if-else branching"
+      ],
+      "a": 1,
+      "e": "Two objects pointing to the same raw buffer risk double-free/UB.",
+      "img": null,
+      "sourceId": "CPP/14"
+    },
+    {
+      "q": "(Constructors — Initialization List)\nWhy is a member initializer list preferred or required in C++ constructors?",
+      "o": [
+        "It replaces destructors",
+        "It initializes const/reference members and base parts directly",
+        "It skips public access checks",
+        "It converts arrays into linked lists"
+      ],
+      "a": 1,
+      "e": "Required for const/reference members and avoids redundant default-then-assign work.",
+      "img": null,
+      "sourceId": "CPP/15"
+    }
+  ]
+}

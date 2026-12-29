@@ -1,0 +1,658 @@
+{
+  "title": "Artificial Intelligence — Set 2",
+  "subtitle": "50 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "In a Semantic Network, what does an \"IS-A\" link represent?",
+      "o": [
+        "Ownership between two objects",
+        "Class membership or subclass inheritance (e.g., Dog IS-A Mammal)",
+        "A mathematical equation",
+        "A temporal sequence of events"
+      ],
+      "a": 1,
+      "e": "In Semantic Networks, IS-A links establish inheritance hierarchies between classes and subclasses or instances, allowing properties to be inherited automatically.",
+      "img": null,
+      "sourceId": "AI/51"
+    },
+    {
+      "q": "In a Frame-based knowledge representation, what are the attributes of an object and their corresponding values called?",
+      "o": [
+        "Nodes and arcs",
+        "Slots and fillers",
+        "Keys and foreign keys",
+        "Tokens and lexemes"
+      ],
+      "a": 1,
+      "e": "Frames represent stereotypical objects or situations as records containing slots (attribute names) and fillers (values, default values, or attached procedures).",
+      "img": null,
+      "sourceId": "AI/52"
+    },
+    {
+      "q": "Which structured knowledge representation technique is specifically designed to represent stereotypical sequences of events (such as visiting a restaurant)?",
+      "o": [
+        "Propositional calculus",
+        "Scripts",
+        "Truth tables",
+        "Decision trees"
+      ],
+      "a": 1,
+      "e": "Scripts (developed by Roger Schank) capture structured, stereotypical event sequences including roles, props, entry conditions, scenes, and results.",
+      "img": null,
+      "sourceId": "AI/53"
+    },
+    {
+      "q": "In a rule-based system's conflict resolution phase, what does the \"Specificity\" strategy do?",
+      "o": [
+        "Fires the rule that was added most recently to the knowledge base",
+        "Fires the rule with the most specific (usually the largest number of) conditions in its IF-part",
+        "Fires rules in alphabetical order",
+        "Picks a rule completely at random"
+      ],
+      "a": 1,
+      "e": "Specificity prefers more specific rules (those with more conditions/constraints) over general default rules, ensuring exceptions are handled properly.",
+      "img": null,
+      "sourceId": "AI/54"
+    },
+    {
+      "q": "Which conflict resolution strategy prefers the rule that matches the most recently added facts in working memory?",
+      "o": [
+        "Recency",
+        "Refractoriness",
+        "Specificity",
+        "First-match"
+      ],
+      "a": 0,
+      "e": "Recency prioritizes rules whose conditions match the newest facts, keeping the reasoning focused on the most current state of the problem.",
+      "img": null,
+      "sourceId": "AI/55"
+    },
+    {
+      "q": "What does \"Refractoriness\" prevent in a rule-based forward reasoning system?",
+      "o": [
+        "Using more than one fact in a rule",
+        "Firing the exact same rule repeatedly on the exact same facts in an infinite loop",
+        "Adding new rules to the knowledge base",
+        "Using backward chaining"
+      ],
+      "a": 1,
+      "e": "Refractoriness ensures that a rule instance that has already fired on a specific set of facts is not fired again immediately on those same unchanged facts.",
+      "img": null,
+      "sourceId": "AI/56"
+    },
+    {
+      "q": "Which of the following is an example of Procedural Knowledge?",
+      "o": [
+        "\"Water boils at 1000C at sea level.\"",
+        "\"Paris is the capital of France.\"",
+        "A step-by-step algorithm describing how to sort a list using Quick Sort",
+        "\"All birds have feathers.\""
+      ],
+      "a": 2,
+      "e": "Procedural knowledge represents \"how-to\" knowledge (algorithms, instructions, procedures), whereas the other options are factual (declarative) statements.",
+      "img": null,
+      "sourceId": "AI/57"
+    },
+    {
+      "q": "Which logic system is used to handle reasoning with uncertainty and degrees of truth between 0 and 1?",
+      "o": [
+        "Boolean Logic",
+        "Fuzzy Logic",
+        "Binary Logic",
+        "Propositional Calculus"
+      ],
+      "a": 1,
+      "e": "Unlike classical Boolean logic (which allows only 0/False or 1/True), Fuzzy Logic allows continuous degrees of truth ranging from 0 to 1, making it useful for vague concepts like \"warm\" or \"fast.\"",
+      "img": null,
+      "sourceId": "AI/58"
+    },
+    {
+      "q": "Which rule is modus ponens?",
+      "o": [
+        "Given P → Q and P, infer Q",
+        "Given P → Q and Q, infer P",
+        "Given P ∨ Q, infer ¬P",
+        "Given P ∧ Q, infer ¬P"
+      ],
+      "a": 0,
+      "e": "A true antecedent and its implication establish the consequent.",
+      "img": null,
+      "sourceId": "AI/59"
+    },
+    {
+      "q": "In Predicate Logic, what is the process of converting a formula into \"Conjunctive Normal Form\" (CNF) commonly used for?",
+      "o": [
+        "Graphics rendering",
+        "Resolution theorem proving",
+        "Lexical analysis",
+        "Packet routing"
+      ],
+      "a": 1,
+      "e": "Resolution-based automated theorem proving requires formulas to be converted into clauses (disjunctions of literals), which together form a Conjunctive Normal Form (CNF).",
+      "img": null,
+      "sourceId": "AI/60"
+    },
+    {
+      "q": "What is the role of an activation function in a neuron?",
+      "o": [
+        "Store training data",
+        "Transform weighted input into output, often nonlinearly",
+        "Delete unused features",
+        "Compile the network"
+      ],
+      "a": 1,
+      "e": "Nonlinear activations allow networks to model complex relationships.",
+      "img": null,
+      "sourceId": "AI/61"
+    },
+    {
+      "q": "Which logic gate CANNOT be learned by a single-layer perceptron?",
+      "o": [
+        "AND gate",
+        "OR gate",
+        "XOR gate",
+        "NOT gate"
+      ],
+      "a": 2,
+      "e": "As famously shown by Minsky and Papert (1969), XOR is not linearly separable, so no single straight line (single-layer perceptron) can separate its true and false outputs.",
+      "img": null,
+      "sourceId": "AI/62"
+    },
+    {
+      "q": "What is the weight matrix of a standard Hopfield network like?",
+      "o": [
+        "Asymmetric with nonzero diagonal",
+        "Symmetric with zero diagonal",
+        "Random diagonal",
+        "Strictly lower triangular"
+      ],
+      "a": 1,
+      "e": "Weights are reciprocal and neurons lack self-connections.",
+      "img": null,
+      "sourceId": "AI/63"
+    },
+    {
+      "q": "Which algorithm is most commonly used to train Multilayer Perceptrons (MLPs) by propagating the error backward from the output layer to hidden layers?",
+      "o": [
+        "Breadth-First Search",
+        "Backpropagation",
+        "Alpha-Beta Pruning",
+        "Bubble Sort"
+      ],
+      "a": 1,
+      "e": "Backpropagation computes the gradient of the loss function with respect to each weight using the chain rule, and updates the weights (typically via gradient descent) to minimize prediction error.",
+      "img": null,
+      "sourceId": "AI/64"
+    },
+    {
+      "q": "What is a major feature of a \"Feedforward Neural Network\"?",
+      "o": [
+        "Connections form directed cycles (feedback loops)",
+        "Information moves in only one direction—from input layer, through hidden layers, to output layer—with no cycles",
+        "It cannot have hidden layers",
+        "It only operates on audio signals"
+      ],
+      "a": 1,
+      "e": "In feedforward networks (like MLPs), signals flow strictly forward without looping back to previous layers, unlike Recurrent Neural Networks (RNNs) or Hopfield networks.",
+      "img": null,
+      "sourceId": "AI/65"
+    },
+    {
+      "q": "In a Hopfield network, what do the local minima of the Lyapunov (energy) function correspond to?",
+      "o": [
+        "Unstable states that crash the system",
+        "Stored memory patterns (stable attractor states)",
+        "Random noise vectors",
+        "Input layer biases"
+      ],
+      "a": 1,
+      "e": "A Hopfield network stores patterns as local minima (attractors) of its energy function. When given a noisy or partial input, the network iteratively updates its states to roll down into the nearest stored pattern.",
+      "img": null,
+      "sourceId": "AI/66"
+    },
+    {
+      "q": "Which learning rule is classically used to store patterns in a Hopfield network?",
+      "o": [
+        "Hebbian learning rule (\"neurons that fire together, wire together\")",
+        "K-means clustering",
+        "Minimax rule",
+        "First-Fit allocation"
+      ],
+      "a": 0,
+      "e": "Hebbian learning sets the weight between two neurons proportional to the product of their activations across the patterns to be stored.",
+      "img": null,
+      "sourceId": "AI/67"
+    },
+    {
+      "q": "What is the output range of σ(x) = 1/(1 + e⁻ˣ) for finite real x?",
+      "o": [
+        "All real numbers",
+        "Strictly between 0 and 1",
+        "Always an integer",
+        "Always negative"
+      ],
+      "a": 1,
+      "e": "The denominator exceeds one and is positive.",
+      "img": null,
+      "sourceId": "AI/68"
+    },
+    {
+      "q": "Which layer in a Multilayer Neural Network receives the raw features from the environment?",
+      "o": [
+        "Hidden layer",
+        "Output layer",
+        "Input layer",
+        "Pooling layer"
+      ],
+      "a": 2,
+      "e": "The input layer passes the raw feature values into the network; hidden layers perform intermediate feature transformations; the output layer produces the final prediction.",
+      "img": null,
+      "sourceId": "AI/69"
+    },
+    {
+      "q": "In neural networks, what is \"Overfitting\"?",
+      "o": [
+        "When a model fails to learn the training data at all",
+        "When a model memorizes the training data (including noise) too well and performs poorly on unseen test data",
+        "When the network has too few neurons",
+        "When weights are initialized to zero"
+      ],
+      "a": 1,
+      "e": "Overfitting occurs when a model has high accuracy on training data but fails to generalize to new, unseen data. Techniques like regularization, dropout, and early stopping help reduce it.",
+      "img": null,
+      "sourceId": "AI/70"
+    },
+    {
+      "q": "In a Genetic Algorithm, what does a \"Chromosome\" represent?",
+      "o": [
+        "A single hardware transistor",
+        "A candidate solution to the optimization problem, typically encoded as a string of genes",
+        "The CPU clock speed",
+        "The final error message"
+      ],
+      "a": 1,
+      "e": "Each individual in the GA population is represented by a chromosome (e.g., a binary string, integer array, or real-valued vector) encoding a potential solution.",
+      "img": null,
+      "sourceId": "AI/71"
+    },
+    {
+      "q": "What is the role of the \"Fitness Function\" in a Genetic Algorithm?",
+      "o": [
+        "To randomly shuffle the population",
+        "To quantitatively evaluate how good a candidate solution (chromosome) is relative to the problem objective",
+        "To terminate the operating system",
+        "To perform crossover between two strings"
+      ],
+      "a": 1,
+      "e": "The fitness function assigns a score to each chromosome indicating its quality. Higher-fitness individuals generally have a better chance of being selected for reproduction.",
+      "img": null,
+      "sourceId": "AI/72"
+    },
+    {
+      "q": "Which selection method in Genetic Algorithms gives each individual a probability of selection proportional to its fitness score?",
+      "o": [
+        "Random deletion",
+        "Roulette Wheel Selection (Fitness-Proportionate Selection)",
+        "Depth-First Selection",
+        "Round-Robin CPU scheduling"
+      ],
+      "a": 1,
+      "e": "In Roulette Wheel Selection, each individual occupies a slice of a wheel proportional to its fitness share, so fitter individuals are more likely to be selected as parents.",
+      "img": null,
+      "sourceId": "AI/73"
+    },
+    {
+      "q": "What is the primary purpose of the \"Crossover\" (Recombination) operator in a Genetic Algorithm?",
+      "o": [
+        "To introduce completely random noise into a single gene",
+        "To combine genetic information from two parent chromosomes to produce new offspring",
+        "To measure the fitness of the population",
+        "To delete the entire population and restart"
+      ],
+      "a": 1,
+      "e": "Crossover swaps segments between two parent chromosomes (e.g., single-point, two-point, or uniform crossover) to combine good traits (building blocks) from both parents.",
+      "img": null,
+      "sourceId": "AI/74"
+    },
+    {
+      "q": "What is the primary purpose of the \"Mutation\" operator in a Genetic Algorithm?",
+      "o": [
+        "To copy the best individual unchanged",
+        "To introduce small random changes in a chromosome to maintain genetic diversity and avoid getting stuck in local optima",
+        "To sort the population in descending order",
+        "To combine two parents"
+      ],
+      "a": 1,
+      "e": "Mutation randomly flips or alters one or more genes (typically with a low probability). It prevents the population from becoming too homogeneous and helps explore new areas of the search space.",
+      "img": null,
+      "sourceId": "AI/75"
+    },
+    {
+      "q": "In Genetic Algorithms, what does \"Elitism\" mean?",
+      "o": [
+        "Deleting the top 10% of solutions in every generation",
+        "Directly carrying over one or a few of the best individuals unchanged into the next generation",
+        "Using only mutation without crossover",
+        "Setting the mutation rate to 100%"
+      ],
+      "a": 1,
+      "e": "Elitism ensures that the best solution found so far is never lost due to crossover or mutation, guaranteeing that peak fitness never decreases across generations.",
+      "img": null,
+      "sourceId": "AI/76"
+    },
+    {
+      "q": "In \"Tournament Selection,\" how is a parent chosen?",
+      "o": [
+        "Every individual is sorted by name",
+        "A small random subset of individuals competes, and the one with the highest fitness in that subset is selected",
+        "Only the oldest individual is selected",
+        "The worst individual is always selected"
+      ],
+      "a": 1,
+      "e": "Tournament selection picks k individuals randomly from the population and selects the fittest among them. It is simple, efficient, and easy to tune via tournament size k.",
+      "img": null,
+      "sourceId": "AI/77"
+    },
+    {
+      "q": "Which of the following is a valid termination condition for a Genetic Algorithm?",
+      "o": [
+        "Reaching a maximum number of generations",
+        "Reaching a satisfactory fitness threshold",
+        "Stagnation (no significant improvement in fitness over many generations)",
+        "All of the above"
+      ],
+      "a": 3,
+      "e": "A GA typically stops when it hits a generation/time limit, finds a solution meeting the target fitness, or stops improving for a set number of generations.",
+      "img": null,
+      "sourceId": "AI/78"
+    },
+    {
+      "q": "What is \"Binary Encoding\" in a Genetic Algorithm?",
+      "o": [
+        "Representing every chromosome as a string of 0s and 1s",
+        "Representing chromosomes as English sentences",
+        "Using floating-point matrices only",
+        "Encrypting chromosomes with AES-256"
+      ],
+      "a": 0,
+      "e": "Binary encoding is the classic and simplest GA representation, where each chromosome is a bitstring such as 10110010.",
+      "img": null,
+      "sourceId": "AI/79"
+    },
+    {
+      "q": "Which limitation makes Genetic Algorithms less suitable for simple, smooth, convex optimization problems?",
+      "o": [
+        "They cannot find any solution at all",
+        "They are generally slower and computationally more expensive than traditional gradient- based or analytical methods",
+        "They require the function to be strictly linear",
+        "They can only process 2 bits at a time"
+      ],
+      "a": 1,
+      "e": "GAs shine on complex, non-differentiable, multi-modal, or discrete problems. For simple smooth functions, calculus/gradient-based methods usually converge much faster.",
+      "img": null,
+      "sourceId": "AI/80"
+    },
+    {
+      "q": "What are the two main components of an Expert System's core architecture?",
+      "o": [
+        "Knowledge Base and Inference Engine",
+        "Compiler and Linker",
+        "ALU and Control Unit",
+        "HTML and CSS"
+      ],
+      "a": 0,
+      "e": "Every standard Expert System is built around a Knowledge Base (storing domain facts and IF-THEN rules) and an Inference Engine (applying reasoning to those rules).",
+      "img": null,
+      "sourceId": "AI/81"
+    },
+    {
+      "q": "Which component of an Expert System allows the user to ask \"Why?\" a question was asked or \"How?\" a conclusion was reached?",
+      "o": [
+        "Knowledge Base",
+        "Explanation Facility (Subsystem)",
+        "Working Memory",
+        "Input Buffer"
+      ],
+      "a": 1,
+      "e": "The Explanation Facility provides transparency by tracing the chain of rules used to justify a recommendation (\"HOW\") or explain why a specific fact is being requested (\"WHY\").",
+      "img": null,
+      "sourceId": "AI/82"
+    },
+    {
+      "q": "MYCIN, one of the most famous early Expert Systems, was developed for which domain?",
+      "o": [
+        "Chess playing",
+        "Diagnosing bacterial blood infections and recommending antibiotics",
+        "Stock market trading",
+        "Weather forecasting"
+      ],
+      "a": 1,
+      "e": "Developed at Stanford in the 1970s, MYCIN used backward chaining and certainty factors to assist physicians in diagnosing severe bacterial infections.",
+      "img": null,
+      "sourceId": "AI/83"
+    },
+    {
+      "q": "DENDRAL, another pioneering Expert System, was designed to assist with:",
+      "o": [
+        "Legal contract drafting",
+        "Identifying chemical molecular structures from mass spectrometry data",
+        "Computer network routing",
+        "Airline ticket booking"
+      ],
+      "a": 1,
+      "e": "DENDRAL (1960s, Stanford) helped chemists determine the molecular structure of organic compounds from spectrometer data.",
+      "img": null,
+      "sourceId": "AI/84"
+    },
+    {
+      "q": "What is the primary difference between \"Forward Chaining\" and \"Backward Chaining\" in an Expert System?",
+      "o": [
+        "Forward chaining is goal-driven; backward chaining is data-driven",
+        "Forward chaining is data-driven (starts from known facts); backward chaining is goal-driven (starts from a hypothesis/goal)",
+        "Forward chaining works only on numbers; backward chaining works only on text",
+        "There is no difference between the two"
+      ],
+      "a": 1,
+      "e": "Forward chaining moves from data/facts to new conclusions (bottom-up). Backward chaining starts with a goal/hypothesis and searches backward for supporting facts (top-down).",
+      "img": null,
+      "sourceId": "AI/85"
+    },
+    {
+      "q": "Which of the following is an \"Expert System Shell\"?",
+      "o": [
+        "A complete operating system kernel like Linux",
+        "An expert system framework with a built-in inference engine and user interface, but an empty knowledge base ready to be populated for a new domain",
+        "A command-line text editor",
+        "A hardware firewall"
+      ],
+      "a": 1,
+      "e": "An expert system shell (such as CLIPS, Jess, or EMYCIN) lets developers build new expert systems quickly by reusing the inference engine and adding only domain-specific rules.",
+      "img": null,
+      "sourceId": "AI/86"
+    },
+    {
+      "q": "In the context of Expert Systems, what is the \"Knowledge Acquisition Bottleneck\"?",
+      "o": [
+        "Running out of hard drive space",
+        "The difficulty and time required to extract accurate, complete expertise from human experts and encode it into formal rules",
+        "Slow internet download speeds",
+        "Limited monitor resolution"
+      ],
+      "a": 1,
+      "e": "Human experts often rely on intuition and tacit skills that are hard to articulate clearly as IF-THEN rules, making knowledge acquisition the slowest and hardest part of building an expert system.",
+      "img": null,
+      "sourceId": "AI/87"
+    },
+    {
+      "q": "How does \"Skill\" generally differ from \"Knowledge\" in Expert Systems?",
+      "o": [
+        "Skill is purely factual data stored in a database, while knowledge is muscle memory",
+        "Knowledge consists of explicit facts and domain rules that can be encoded; skill involves practical proficiency and implicit intuition gained through experience",
+        "Both terms mean the exact same thing in AI",
+        "Skill can always be coded in a single IF statement"
+      ],
+      "a": 1,
+      "e": "Knowledge (facts, heuristics, domain rules) is relatively straightforward to document in a knowledge base. Human skill often includes tacit judgment, perception, and execution proficiency that are harder to formalize.",
+      "img": null,
+      "sourceId": "AI/88"
+    },
+    {
+      "q": "Which characteristic is a key advantage of an Expert System over a single human expert?",
+      "o": [
+        "Expert systems have genuine human emotions and empathy",
+        "Expert systems provide consistent, permanent, and easily replicable availability without fatigue",
+        "Expert systems can automatically handle completely unprecedented common-sense situations better than humans",
+        "Expert systems never need updates when domain knowledge changes"
+      ],
+      "a": 1,
+      "e": "Unlike humans, expert systems do not get tired, forget rules, or leave the organization; they can be copied and deployed in multiple locations consistently.",
+      "img": null,
+      "sourceId": "AI/89"
+    },
+    {
+      "q": "In an Expert System, what is \"Working Memory\"?",
+      "o": [
+        "Permanent read-only ROM",
+        "Dynamic memory that stores current case-specific facts, user inputs, and intermediate conclusions during a consultation session",
+        "The hard disk storing the operating system",
+        "The backup archive of old source code"
+      ],
+      "a": 1,
+      "e": "Working memory holds the temporary, session-specific data that the inference engine matches against the static rules in the Knowledge Base.",
+      "img": null,
+      "sourceId": "AI/90"
+    },
+    {
+      "q": "What is the first typical step in preprocessing raw text in an NLP pipeline?",
+      "o": [
+        "Pragmatic analysis",
+        "Tokenization (splitting text into words, subwords, or sentences)",
+        "Discourse integration",
+        "Image segmentation"
+      ],
+      "a": 1,
+      "e": "Tokenization breaks continuous raw text into discrete units (tokens) such as words, punctuation marks, or subwords so further analysis can proceed.",
+      "img": null,
+      "sourceId": "AI/91"
+    },
+    {
+      "q": "Which stage of NLP focuses on analyzing the structure of individual words (prefixes, suffixes, root forms)?",
+      "o": [
+        "Morphological analysis",
+        "Syntactic analysis",
+        "Semantic analysis",
+        "Pragmatic analysis"
+      ],
+      "a": 0,
+      "e": "Morphological analysis studies morphemes (the smallest meaningful units of a word), such as splitting \"running\" into \"run\" + \"-ing\" or \"unhappy\" into \"un-\" + \"happy.\"",
+      "img": null,
+      "sourceId": "AI/92"
+    },
+    {
+      "q": "What is the difference between \"Stemming\" and \"Lemmatization\" in NLP?",
+      "o": [
+        "Stemming uses a dictionary and grammar to return a valid base word; lemmatization chops off endings blindly",
+        "Stemming heuristically chops off word suffixes (sometimes producing non-words like \"studi\"), whereas lemmatization uses vocabulary and morphological analysis to return the proper dictionary root (\"study\")",
+        "Both perform syntactic tree parsing",
+        "Lemmatization removes all vowels from text"
+      ],
+      "a": 1,
+      "e": "Stemming (e.g., Porter Stemmer) is faster and rule-based, while lemmatization is more accurate because it maps words to their valid dictionary lemma (e.g., \"better\" \\rightarrow \"good\").",
+      "img": null,
+      "sourceId": "AI/93"
+    },
+    {
+      "q": "In NLP, what is a \"Parse Tree\" (Syntax Tree)?",
+      "o": [
+        "A binary search tree for sorting integers",
+        "A tree diagram representing the syntactic/grammatical structure of a sentence according to a formal grammar",
+        "A table storing email passwords",
+        "A neural network architecture"
+      ],
+      "a": 1,
+      "e": "A parse tree shows how a sentence is derived from a Context-Free Grammar (CFG), with the start symbol (e.g., S) at the root, phrases (NP, VP) as internal nodes, and words/tokens as leaves.",
+      "img": null,
+      "sourceId": "AI/94"
+    },
+    {
+      "q": "Which parsing ambiguity occurs when a single sentence can have two or more valid parse trees (e.g., \"I saw the man with the telescope\")?",
+      "o": [
+        "Lexical overflow",
+        "Structural (Syntactic) ambiguity",
+        "Buffer underflow",
+        "Semantic deadlock"
+      ],
+      "a": 1,
+      "e": "Structural ambiguity arises when the same sequence of words can be grouped grammatically in more than one way, producing different meanings (did I use the telescope, or did the man have it?).",
+      "img": null,
+      "sourceId": "AI/95"
+    },
+    {
+      "q": "Which phase of NLP analyzes how the meaning of a sentence depends on surrounding sentences (e.g., resolving what \"he\" or \"it\" refers to)?",
+      "o": [
+        "Morphological analysis",
+        "Tokenization",
+        "Discourse integration (and coreference resolution)",
+        "Lexical stemming"
+      ],
+      "a": 2,
+      "e": "Discourse integration links the meaning of a sentence to the preceding sentences in a paragraph or conversation, including resolving pronouns (anaphora/coreference).",
+      "img": null,
+      "sourceId": "AI/96"
+    },
+    {
+      "q": "What does \"Pragmatic Analysis\" deal with in NLP?",
+      "o": [
+        "Checking spelling errors only",
+        "Understanding the intended meaning of an utterance based on real-world context, speaker intent, and social conventions",
+        "Counting the number of bytes in a text file",
+        "Splitting sentences by periods"
+      ],
+      "a": 1,
+      "e": "Pragmatics goes beyond literal meaning. For instance, \"Can you pass the salt?\" is literally a yes/no question, but pragmatically it is a polite request.",
+      "img": null,
+      "sourceId": "AI/97"
+    },
+    {
+      "q": "Which of the following is a classic example of a Top-Down parser in language parsing?",
+      "o": [
+        "Shift-Reduce parser",
+        "Recursive Descent parser",
+        "LR(1) parser",
+        "SLR parser"
+      ],
+      "a": 1,
+      "e": "A Recursive Descent parser expands from the start symbol down to the input tokens (Top-Down). Shift-Reduce and LR/SLR parsers work from the input tokens up to the start symbol (Bottom-Up).",
+      "img": null,
+      "sourceId": "AI/98"
+    },
+    {
+      "q": "What can happen to a naive recursive-descent parser on A → Aα or β?",
+      "o": [
+        "Always succeeds",
+        "Infinite recursion",
+        "Cannot parse the letter A",
+        "Automatically becomes bottom-up"
+      ],
+      "a": 1,
+      "e": "Left recursion can call the same rule without consuming input.",
+      "img": null,
+      "sourceId": "AI/99"
+    },
+    {
+      "q": "Which grammar commonly models phrase structure using rules such as S → NP VP?",
+      "o": [
+        "Regular grammar",
+        "Context-free grammar",
+        "Assembly grammar",
+        "Binary grammar"
+      ],
+      "a": 1,
+      "e": "A single nonterminal expands into a sequence of symbols.",
+      "img": null,
+      "sourceId": "AI/100"
+    }
+  ]
+}

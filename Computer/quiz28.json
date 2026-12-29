@@ -1,0 +1,645 @@
+{
+  "title": "Operating Systems — Set 2",
+  "subtitle": "49 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "Why is it generally impossible to break Mutual Exclusion for all resources?",
+      "o": [
+        "Because CPUs do not support locking",
+        "Because some resources (like printers, mutex locks, or write-access files) are intrinsically non- shareable and must be used by only one process at a time",
+        "Because RAM is read-only",
+        "Because disks cannot be partitioned"
+      ],
+      "a": 1,
+      "e": "Read-only files can be shared without mutual exclusion, but non-shareable resources inherently require it.",
+      "img": null,
+      "sourceId": "OS/52"
+    },
+    {
+      "q": "What is the difference between Deadlock Prevention and Deadlock Avoidance?",
+      "o": [
+        "Prevention ensures at least one of the 4 Coffman conditions can never hold; avoidance dynamically checks every resource request (e.g., Banker's Algorithm) to ensure the system remains in a safe state",
+        "Avoidance ignores deadlocks completely",
+        "Prevention requires running Banker's Algorithm on every click",
+        "Both terms mean killing all processes"
+      ],
+      "a": 0,
+      "e": "Avoidance needs a priori knowledge of each process's maximum resource claims.",
+      "img": null,
+      "sourceId": "OS/53"
+    },
+    {
+      "q": "In Banker's Algorithm, what is a \"Safe State\"?",
+      "o": [
+        "A state where zero processes are running",
+        "A state where there exists at least one safe sequence in which all processes can acquire their maximum needed resources and finish without deadlocking",
+        "A state where no password is required",
+        "A state where CPU utilization is 100%"
+      ],
+      "a": 1,
+      "e": "Note: An unsafe state does not guarantee a deadlock will immediately occur, but it removes the OS's guarantee that deadlock can be avoided.",
+      "img": null,
+      "sourceId": "OS/54"
+    },
+    {
+      "q": "In a Resource Allocation Graph (RAG) where every resource type has only a single instance, what does a cycle indicate?",
+      "o": [
+        "A safe state",
+        "Both a necessary and sufficient condition for deadlock",
+        "No deadlock is possible",
+        "High CPU throughput"
+      ],
+      "a": 1,
+      "e": "When resource types have multiple instances, a cycle is necessary for deadlock, but not sufficient (another process outside the cycle might release an instance).",
+      "img": null,
+      "sourceId": "OS/55"
+    },
+    {
+      "q": "Which graph is used for deadlock detection when all resource types have only a single instance?",
+      "o": [
+        "Wait-for Graph (obtained by collapsing resource nodes from the RAG)",
+        "Parse Tree",
+        "Binary Search Tree",
+        "Network Topology Map"
+      ],
+      "a": 0,
+      "e": "A cycle in a wait-for graph identifies deadlock for single-instance resources.",
+      "img": null,
+      "sourceId": "OS/56"
+    },
+    {
+      "q": "Which is the Ostrich Algorithm for handling deadlocks?",
+      "o": [
+        "Running Banker's Algorithm continuously",
+        "Ignoring the deadlock problem altogether (assuming deadlocks occur very rarely and the cost of handling them outweighs the benefit)",
+        "Killing every user process immediately",
+        "Adding redundant CPUs"
+      ],
+      "a": 1,
+      "e": "Many general-purpose OSs (like desktop Windows and Linux) largely ignore rare application-level deadlocks and let users/admins restart stuck apps when needed.",
+      "img": null,
+      "sourceId": "OS/57"
+    },
+    {
+      "q": "Once a deadlock is detected, what are the two main approaches to Deadlock Recovery?",
+      "o": [
+        "Process termination (aborting one or more deadlocked processes) and Resource preemption (forcing a victim process to release resources and rolling it back)",
+        "Increasing the time quantum and paging",
+        "Changing the monitor resolution",
+        "Switching from Star to Bus topology"
+      ],
+      "a": 0,
+      "e": "Victim selection must guard against starvation (so the same process isn't repeatedly aborted).",
+      "img": null,
+      "sourceId": "OS/58"
+    },
+    {
+      "q": "In the banker’s algorithm, how is Need calculated?",
+      "o": [
+        "Allocation + Available",
+        "Max − Allocation",
+        "Max + Allocation",
+        "Available − Max"
+      ],
+      "a": 1,
+      "e": "Need is the additional amount a process may request.",
+      "img": null,
+      "sourceId": "OS/59"
+    },
+    {
+      "q": "A system has 3 identical printers and 3 processes, each needing a maximum of 2 printers to finish. Can deadlock occur?",
+      "o": [
+        "Yes, if each holds one and waits for another",
+        "No, deadlock is impossible",
+        "Only if using FCFS",
+        "Only in time-sharing OS"
+      ],
+      "a": 0,
+      "e": "Each process could hold one printer while waiting for a second.",
+      "img": null,
+      "sourceId": "OS/60"
+    },
+    {
+      "q": "How many minimum identical resources are required so that 4 processes, each needing a maximum of 3 resources, can NEVER deadlock?",
+      "o": [
+        "8",
+        "9",
+        "12",
+        "4"
+      ],
+      "a": 1,
+      "e": "Four processes may each hold two. One more guarantees progress.",
+      "img": null,
+      "sourceId": "OS/61"
+    },
+    {
+      "q": "What is Livelock compared to Deadlock?",
+      "o": [
+        "In livelock, processes continuously change state in response to each other without making real forward progress; in deadlock, processes remain completely blocked waiting",
+        "Livelock is a hardware failure",
+        "Deadlock consumes 100% CPU constantly",
+        "Both terms are identical"
+      ],
+      "a": 0,
+      "e": "Think of two people stepping aside in the exact same direction repeatedly in a hallway.",
+      "img": null,
+      "sourceId": "OS/62"
+    },
+    {
+      "q": "Which factor is typically considered when selecting a victim process to abort during deadlock recovery?",
+      "o": [
+        "Process priority, CPU time already used, resources held, and how many more resources it needs to finish",
+        "Screen brightness",
+        "Keyboard layout",
+        "Font size"
+      ],
+      "a": 0,
+      "e": "The OS aims to minimize recovery cost by aborting lower-priority processes that have done less work or hold the fewest critical resources.",
+      "img": null,
+      "sourceId": "OS/63"
+    },
+    {
+      "q": "Why is Resource Preemption easily applied to CPU registers and memory, but difficult for printers?",
+      "o": [
+        "Printers have no saved rollback state mid-job; mixing two processes' output mid-page ruins the printout",
+        "CPU registers cannot be saved",
+        "Memory cannot be swapped to disk",
+        "Printers run at 5 GHz"
+      ],
+      "a": 0,
+      "e": "Preempting stateful, non-rollbackable physical devices requires spooling or aborting the job entirely.",
+      "img": null,
+      "sourceId": "OS/64"
+    },
+    {
+      "q": "In a variable-sized memory partition scheme using First-Fit allocation, what typically happens over time? (PYQ Pattern Match)",
+      "o": [
+        "Free memory remains cleanly sorted in one giant block",
+        "The free-list becomes fragmented with many small leftover holes near the beginning, making it harder to allocate larger jobs",
+        "First-fit automatically coalesces adjacent holes without extra logic",
+        "External fragmentation drops to zero"
+      ],
+      "a": 1,
+      "e": "Because First-Fit always scans from the start, tiny unusable fragments accumulate near the beginning of memory.",
+      "img": null,
+      "sourceId": "OS/65"
+    },
+    {
+      "q": "What are the three times at which Address Binding (mapping logical addresses to physical addresses) can occur?",
+      "o": [
+        "Compile time, Load time, and Execution time",
+        "Boot time, Sleep time, and Shutdown time",
+        "Input time, Output time, and Print time",
+        "Link time, Save time, and Copy time"
+      ],
+      "a": 0,
+      "e": "Execution-time binding requires hardware support from the MMU (Memory Management Unit) and allows processes to be moved around in memory during execution.",
+      "img": null,
+      "sourceId": "OS/66"
+    },
+    {
+      "q": "What is the difference between a Logical (Virtual) Address and a Physical Address?",
+      "o": [
+        "Logical address is generated by the CPU; physical address is the actual location loaded into the memory address register (MAR) of RAM",
+        "Physical address is generated by the compiler; logical address is stored on the monitor",
+        "Both are identical under paging",
+        "Physical addresses are always negative"
+      ],
+      "a": 0,
+      "e": "The MMU translates logical addresses into physical addresses at runtime.",
+      "img": null,
+      "sourceId": "OS/67"
+    },
+    {
+      "q": "What is the difference between Internal Fragmentation and External Fragmentation?",
+      "o": [
+        "Internal fragmentation is wasted unused space inside an allocated fixed block/partition; external fragmentation is enough total free memory scattered in non-contiguous small holes so a large request cannot fit",
+        "Internal fragmentation happens only on SSDs",
+        "Paging eliminates internal fragmentation completely",
+        "External fragmentation happens inside a single byte"
+      ],
+      "a": 0,
+      "e": "Paging eliminates external fragmentation (any free frame can fit any page) but suffers minor internal fragmentation in the last page of a process.",
+      "img": null,
+      "sourceId": "OS/68"
+    },
+    {
+      "q": "Which technique resolves External Fragmentation in contiguous memory allocation by shifting allocated blocks together to create one large contiguous free block?",
+      "o": [
+        "Compaction",
+        "Thrashing",
+        "Spooling",
+        "Thrashing recovery"
+      ],
+      "a": 0,
+      "e": "Compaction requires dynamic execution-time address binding and is computationally expensive.",
+      "img": null,
+      "sourceId": "OS/69"
+    },
+    {
+      "q": "Compare First-Fit, Best-Fit, and Worst-Fit contiguous allocation strategies.",
+      "o": [
+        "First-Fit picks the first hole large enough; Best-Fit picks the smallest hole large enough (leaving tiny leftovers); Worst-Fit picks the largest hole (leaving larger reusable leftovers)",
+        "Best-Fit is always fastest",
+        "Worst-Fit never causes fragmentation",
+        "First-Fit searches the entire list every time"
+      ],
+      "a": 0,
+      "e": "First-Fit is generally fastest; Best-Fit can generate tiny unusable slivers; Worst-Fit avoids tiny slivers but breaks down large blocks.",
+      "img": null,
+      "sourceId": "OS/70"
+    },
+    {
+      "q": "In Paging, what are the fixed-size blocks of logical memory and physical memory called, respectively?",
+      "o": [
+        "Segments and Clusters",
+        "Pages and Frames",
+        "Frames and Pages",
+        "Tracks and Sectors"
+      ],
+      "a": 1,
+      "e": "Logical memory is split into pages; physical RAM is split into frames of the exact same size (always a power of 2).",
+      "img": null,
+      "sourceId": "OS/71"
+    },
+    {
+      "q": "In a paging system, a logical address consists of which two parts?",
+      "o": [
+        "Segment number (s) and Limit (l)",
+        "Page number (p) and Page offset (d)",
+        "Frame number (f) and Track number (t)",
+        "Base register and PID"
+      ],
+      "a": 1,
+      "e": "The page number p indexes the Page Table to retrieve frame number f, which is combined with offset d to form the physical address.",
+      "img": null,
+      "sourceId": "OS/72"
+    },
+    {
+      "q": "What is the primary purpose of a TLB (Translation Lookaside Buffer)?",
+      "o": [
+        "To store backup files on disk",
+        "A small, fast hardware associative cache that stores recent page-to-frame translations to speed up virtual-to-physical address lookup",
+        "To replace RAM completely",
+        "To detect deadlocks"
+      ],
+      "a": 1,
+      "e": "Without a TLB, every memory access would take two RAM accesses (one for the page table, one for the actual data).",
+      "img": null,
+      "sourceId": "OS/73"
+    },
+    {
+      "q": "A TLB lookup takes t, a memory access takes m, and the hit probability is h. With single-level paging and serial lookups, what is effective access time without page faults?",
+      "o": [
+        "h(t + m) + (1 − h)(t + 2m)",
+        "h + m",
+        "2mh",
+        "t/m"
+      ],
+      "a": 0,
+      "e": "Hits need one memory access and misses need two.",
+      "img": null,
+      "sourceId": "OS/74"
+    },
+    {
+      "q": "What is Segmentation in memory management?",
+      "o": [
+        "Dividing memory into fixed-size 4 KB frames",
+        "Dividing a process's logical address space into variable-sized logical units reflecting the user's view (code, stack, data, functions)",
+        "Removing the MMU",
+        "Disabling virtual memory"
+      ],
+      "a": 1,
+      "e": "A segment table stores each segment's Base (starting physical address) and Limit (length), supporting protection and sharing per logical module.",
+      "img": null,
+      "sourceId": "OS/75"
+    },
+    {
+      "q": "Which type of fragmentation can occur in pure Segmentation?",
+      "o": [
+        "Internal fragmentation only",
+        "External fragmentation (because segments are variable-sized)",
+        "Zero fragmentation ever",
+        "Only register overflow"
+      ],
+      "a": 1,
+      "e": "Variable-sized segments behave like variable partitions in RAM, causing external fragmentation—which is why modern x86/ARM architectures combine paged segmentation or flat paging.",
+      "img": null,
+      "sourceId": "OS/76"
+    },
+    {
+      "q": "What is Swapping in OS memory management?",
+      "o": [
+        "Replacing a faulty RAM stick",
+        "Temporarily moving an entire inactive process from main memory (RAM) to backing store (disk) and bringing another process into RAM",
+        "Converting binary to hexadecimal",
+        "Swapping two CPU registers"
+      ],
+      "a": 1,
+      "e": "Swapping increases the degree of multiprogramming beyond physical RAM limits, though disk transfer latency makes it slow.",
+      "img": null,
+      "sourceId": "OS/77"
+    },
+    {
+      "q": "Given a logical address space of 64 pages of 1024 words each, mapped onto physical memory of 32 frames, how many bits are required for the logical address and physical address?",
+      "o": [
+        "Logical: 16 bits; Physical: 15 bits",
+        "Logical: 10 bits; Physical: 10 bits",
+        "Logical: 32 bits; Physical: 16 bits",
+        "Logical: 12 bits; Physical: 12 bits"
+      ],
+      "a": 0,
+      "e": "The offset takes 10 bits. Add 6 page bits or 5 frame bits.",
+      "img": null,
+      "sourceId": "OS/78"
+    },
+    {
+      "q": "What is the valid-invalid bit inside a Page Table entry used for?",
+      "o": [
+        "Checking whether a page is encrypted",
+        "Indicating whether the page is currently in physical memory (valid) or not in memory / illegal (invalid)",
+        "Storing the user's password",
+        "Counting how many CPUs exist"
+      ],
+      "a": 1,
+      "e": "Accessing a page marked invalid triggers a page fault trap to the OS.",
+      "img": null,
+      "sourceId": "OS/79"
+    },
+    {
+      "q": "What is Pure Dynamic Relocation using a Base (Relocation) Register and Limit Register?",
+      "o": [
+        "Hardware adds the Base register to every logical address after verifying the address is less than the Limit register",
+        "Software manually rewrites every line of code",
+        "Files are stored in alphabetical order",
+        "CPU skips all memory bounds checks"
+      ],
+      "a": 0,
+      "e": "If a process tries to access an address \\ge Limit, the hardware traps with a protection error (segmentation fault / addressing violation).",
+      "img": null,
+      "sourceId": "OS/80"
+    },
+    {
+      "q": "Why are Page Sizes always powers of 2 (e.g., 4 KB, 8 KB)?",
+      "o": [
+        "Because splitting a binary address into page number and offset requires simple bit slicing with no division arithmetic",
+        "Because RAM chips only come in circles",
+        "Because OSs cannot count in base 10",
+        "Because printers use base 2"
+      ],
+      "a": 0,
+      "e": "The low-order k bits are directly the offset, and the upper bits are the page number.",
+      "img": null,
+      "sourceId": "OS/81"
+    },
+    {
+      "q": "In a 64-bit system, why would a simple flat single-level page table be impractical?",
+      "o": [
+        "It would consume far too much contiguous memory per process; hence multi-level (hierarchical) paging or inverted page tables are used",
+        "It cannot address more than 1 KB",
+        "CPUs cannot read 64-bit addresses",
+        "It deletes the TLB"
+      ],
+      "a": 0,
+      "e": "Multi-level page tables allocate entries only for actually used virtual memory regions.",
+      "img": null,
+      "sourceId": "OS/82"
+    },
+    {
+      "q": "What is Overlaying (historically used before virtual memory)?",
+      "o": [
+        "Manually dividing a large program into modules so only currently needed instructions/data reside in memory at once",
+        "Running Windows on top of Linux",
+        "Stacking two hard disks together",
+        "Using dual monitors"
+      ],
+      "a": 0,
+      "e": "Virtual memory automated this burden away from application programmers.",
+      "img": null,
+      "sourceId": "OS/83"
+    },
+    {
+      "q": "What is an Inverted Page Table?",
+      "o": [
+        "A page table with one entry per physical frame in RAM rather than one entry per virtual page of every process, drastically reducing page table memory overhead",
+        "A page table stored upside down in ROM",
+        "A table used only for swap files",
+        "A list of deadlocked processes"
+      ],
+      "a": 0,
+      "e": "Each entry stores (PID, virtual_page_number), usually indexed via a hash table for fast lookup.",
+      "img": null,
+      "sourceId": "OS/84"
+    },
+    {
+      "q": "What is Virtual Memory?",
+      "o": [
+        "Extra RAM soldered onto the motherboard",
+        "A memory management technique that separates logical memory from physical memory, allowing execution of processes that are not completely loaded in RAM",
+        "Cloud storage on Google Drive",
+        "CPU L1 cache"
+      ],
+      "a": 1,
+      "e": "Virtual memory gives each process its own large, isolated address space backed by RAM + swap space on disk.",
+      "img": null,
+      "sourceId": "OS/85"
+    },
+    {
+      "q": "What is Demand Paging?",
+      "o": [
+        "Loading the entire program into RAM before execution starts",
+        "Loading a page into physical memory only when it is actually referenced (lazy swapping)",
+        "Never allowing pages to leave RAM",
+        "Deleting idle files from the desktop"
+      ],
+      "a": 1,
+      "e": "Demand paging avoids loading rarely used code (e.g., error handlers), saving memory and speeding up process startup.",
+      "img": null,
+      "sourceId": "OS/86"
+    },
+    {
+      "q": "What happens when a valid page on disk causes a page fault?",
+      "o": [
+        "The OS immediately kills the process",
+        "Trap to OS → check validity → obtain frame → load page → update mapping → retry instruction",
+        "Computer reboots",
+        "CPU permanently skips the instruction"
+      ],
+      "a": 1,
+      "e": "The OS handles the fault and restores the missing page before resuming execution.",
+      "img": null,
+      "sourceId": "OS/87"
+    },
+    {
+      "q": "Which page replacement algorithm theoretically achieves the lowest possible page fault rate by evicting the page that will not be used for the longest period in the future?",
+      "o": [
+        "FIFO",
+        "LRU",
+        "Optimal (Belady's MIN)",
+        "Random"
+      ],
+      "a": 2,
+      "e": "Optimal requires future knowledge of the reference string, so it cannot be implemented in general OSs—it serves as a benchmark to compare FIFO, LRU, and Clock algorithms.",
+      "img": null,
+      "sourceId": "OS/88"
+    },
+    {
+      "q": "What is Belady's Anomaly?",
+      "o": [
+        "Increasing the number of allocated physical frames can paradoxically increase the number of page faults in certain algorithms like FIFO",
+        "CPU running faster when overloaded",
+        "Deadlock caused by two mice",
+        "A bug in Best-Fit allocation"
+      ],
+      "a": 0,
+      "e": "FIFO exhibits Belady's anomaly. Stack algorithms (LRU and Optimal) are immune to it.",
+      "img": null,
+      "sourceId": "OS/89"
+    },
+    {
+      "q": "How does LRU (Least Recently Used) page replacement choose which page to evict?",
+      "o": [
+        "Evicts the oldest page loaded into memory",
+        "Evicts the page that has not been referenced for the longest time in the past",
+        "Evicts the page used most frequently",
+        "Evicts a random page"
+      ],
+      "a": 1,
+      "e": "LRU approximates the Optimal algorithm by assuming that recently used pages are likely to be used again soon (temporal locality).",
+      "img": null,
+      "sourceId": "OS/90"
+    },
+    {
+      "q": "What is Thrashing in a virtual memory system?",
+      "o": [
+        "High-speed CPU execution with zero faults",
+        "A severe performance collapse where a system spends more time swapping pages between RAM and disk (paging) than executing actual instructions",
+        "Overheating of the CPU fan",
+        "Sorting a page table quickly"
+      ],
+      "a": 1,
+      "e": "Thrashing occurs when the combined working sets of active processes exceed physical RAM. It is mitigated by lowering the degree of multiprogramming or using the Working- Set model / Page-Fault Frequency (PFF).",
+      "img": null,
+      "sourceId": "OS/91"
+    },
+    {
+      "q": "What is the Working Set of a process?",
+      "o": [
+        "The total size of the hard drive",
+        "The set of pages a process is actively referencing within a recent time window (\\Delta)",
+        "All processes currently logged in",
+        "The list of open TCP ports"
+      ],
+      "a": 1,
+      "e": "If the OS ensures each active process has enough frames to hold its working set, thrashing is largely avoided.",
+      "img": null,
+      "sourceId": "OS/92"
+    },
+    {
+      "q": "Which bit in a Page Table entry prevents the OS from needlessly writing an unmodified victim page back to disk during page replacement?",
+      "o": [
+        "Valid bit",
+        "Dirty (Modify) bit",
+        "Reference bit",
+        "Mode bit"
+      ],
+      "a": 1,
+      "e": "If the dirty bit is 0, the copy on disk is already identical to RAM, so the frame can simply be overwritten without a slow disk write.",
+      "img": null,
+      "sourceId": "OS/93"
+    },
+    {
+      "q": "How does the Second-Chance (Clock) page replacement algorithm improve upon basic FIFO?",
+      "o": [
+        "It uses a reference (use) bit: if the oldest page has ref = 1, it clears the bit to 0, gives it a second chance, and advances the clock hand until finding a page with ref = 0",
+        "It reads the future reference string",
+        "It requires sorting the entire hard disk",
+        "It eliminates the dirty bit"
+      ],
+      "a": 0,
+      "e": "Second-Chance/Clock is a widely used, low-overhead practical approximation of LRU.",
+      "img": null,
+      "sourceId": "OS/94"
+    },
+    {
+      "q": "What is Locality of Reference (the principle making caching and virtual memory effective)?",
+      "o": [
+        "Programs tend to access a relatively small subset of instructions/data repeatedly over short periods (temporal locality) and access nearby memory addresses sequentially (spatial locality)",
+        "Every memory access is uniformly random across RAM",
+        "Files are stored in the exact same physical sector worldwide",
+        "CPUs ignore memory caches"
+      ],
+      "a": 0,
+      "e": "Loops exhibit temporal locality; array traversals exhibit spatial locality.",
+      "img": null,
+      "sourceId": "OS/95"
+    },
+    {
+      "q": "What is Copy-on-Write (COW) during fork() in modern OSs?",
+      "o": [
+        "Immediately duplicating every single RAM page of the parent process for the child",
+        "Allowing parent and child to share the same physical read-only pages initially, duplicating a page only when either process attempts to modify it",
+        "Writing every file twice to the SSD",
+        "Disabling virtual memory for child processes"
+      ],
+      "a": 1,
+      "e": "COW makes fork() vastly faster and saves RAM, especially when followed immediately by exec().",
+      "img": null,
+      "sourceId": "OS/96"
+    },
+    {
+      "q": "Which page replacement algorithm counts how many times each page has been referenced and replaces the page with the smallest count?",
+      "o": [
+        "LFU (Least Frequently Used)",
+        "LRU (Least Recently Used)",
+        "FIFO",
+        "Optimal"
+      ],
+      "a": 0,
+      "e": "LFU can keep heavily used early pages stuck in memory even after they are no longer needed, unless counts are periodically decayed/shifted.",
+      "img": null,
+      "sourceId": "OS/97"
+    },
+    {
+      "q": "What is Prepaging?",
+      "o": [
+        "Bringing in a group of pages that are likely to be needed soon (e.g., all pages of a working set at process restart) before faults actually happen",
+        "Formatting the hard drive before OS install",
+        "Deleting page tables on shutdown",
+        "Disabling the TLB"
+      ],
+      "a": 0,
+      "e": "Prepaging reduces the initial burst of page faults when restarting a swapped-out process, though unused prefetched pages waste I/O.",
+      "img": null,
+      "sourceId": "OS/98"
+    },
+    {
+      "q": "What is the difference between Local Replacement and Global Replacement page replacement policies?",
+      "o": [
+        "Local replacement restricts a faulting process to pick a victim only from its own allocated frames; global replacement allows it to take a frame from the set of all frames (even belonging to another process)",
+        "Global replacement works only on networks",
+        "Local replacement disables demand paging",
+        "Both policies behave identically"
+      ],
+      "a": 0,
+      "e": "Global replacement generally yields higher system throughput, though one process's fault rate can depend on external process behavior.",
+      "img": null,
+      "sourceId": "OS/99"
+    },
+    {
+      "q": "For a fixed reference string, which page replacement algorithm is guaranteed to produce the same or fewer faults when given more frames (no Belady's anomaly)?",
+      "o": [
+        "FIFO",
+        "Random",
+        "LRU (Least Recently Used)",
+        "None of the above"
+      ],
+      "a": 2,
+      "e": "LRU satisfies the inclusion property (it is a stack algorithm), so adding frames never increases page faults. 24",
+      "img": null,
+      "sourceId": "OS/100"
+    }
+  ]
+}

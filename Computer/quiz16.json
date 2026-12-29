@@ -1,0 +1,216 @@
+{
+  "title": "Computer Architecture and Memory",
+  "subtitle": "16 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "In a load-word instruction on a multi-cycle datapath, which is the correct sequence of ALU roles across execution stages?",
+      "o": [
+        "IF: ALU performs multiply; ID: ALU performs divide; EX: ALU idle; MEM: address on data bus",
+        "IF: ALU adds PC + 4; ID: ALU decodes opcode; EX: ALU adds base + offset; MEM: memory read; WB: write register",
+        "IF: ALU writes memory; ID: ALU sets branch flag; EX: ALU shifts immediate; MEM: ALU drives control bus",
+        "IF: ALU computes branch target; MEM: ALU performs subtraction; WB: ALU generates opcode"
+      ],
+      "a": 1,
+      "e": "Correct answer — IF: ALU adds PC + 4; ID: ALU decodes opcode; EX: ALU adds base + offset; MEM: memory read; WB: write register",
+      "img": null,
+      "sourceId": "F2/1"
+    },
+    {
+      "q": "Which of the following statements best explains why a Read-Only Memory (ROM) is classified as a combinational circuit rather than a sequential circuit?",
+      "o": [
+        "Because its stored data can be modified using control signals during normal operation.",
+        "Because its outputs depend only on the current address inputs, not on any previous state.",
+        "Because it requires a continuous clock signal to synchronize data output.",
+        "Because its memory cells are built from edge-triggered flip-flops that retain previous outputs."
+      ],
+      "a": 1,
+      "e": "Correct answer — Because its outputs depend only on the current address inputs, not on any previous state.",
+      "img": null,
+      "sourceId": "F2/2"
+    },
+    {
+      "q": "A 64 MB DRAM has a 60 ns access time. How many 10 ns processor clock periods does an access occupy?",
+      "o": [
+        "10 cycles",
+        "100 cycles",
+        "6 cycles",
+        "60 cycles"
+      ],
+      "a": 2,
+      "e": "60 ns / 10 ns = 6 periods. Additional stall cycles depend on the baseline timing.",
+      "img": null,
+      "sourceId": "F2/3"
+    },
+    {
+      "q": "In a modern multicore CPU, private L1 caches are typically split, while the shared last-level cache (LLC) is unified. Which configuration statement is correct?",
+      "o": [
+        "L1 is split into I-cache and D-cache per core, while the LLC (e.g., L3) is unified and shared",
+        "L2 is always shared by all sockets in a multi-socket system",
+        "L3 is split into separate per-core instruction and data caches",
+        "L1 is unified and shared across all cores"
+      ],
+      "a": 0,
+      "e": "Correct answer — L1 is split into I-cache and D-cache per core, while the LLC (e.g., L3) is unified and shared",
+      "img": null,
+      "sourceId": "F2/4"
+    },
+    {
+      "q": "In an associative memory (Content-Addressable Memory) system, the Key Register (K) defines the bit-level comparison behavior during a search. Which statement accurately describes its technical function ?",
+      "o": [
+        "It contains the search argument that is simultaneously compared against all memory words.",
+        "It stores the result vector indicating which memory words match the argument.",
+        "It sequentially selects memory addresses for comparison with the argument register.",
+        "It acts as a bitwise mask, enabling comparison only for argument bits corresponding to logical ones in the key register."
+      ],
+      "a": 3,
+      "e": "Correct answer — It acts as a bitwise mask, enabling comparison only for argument bits corresponding to logical ones in the key register.",
+      "img": null,
+      "sourceId": "F2/5"
+    },
+    {
+      "q": "Which of the following statements correctly distinguishes between the operation code (opcode) field and the addressing mode field in a machine instruction?",
+      "o": [
+        "The operation code field determines operand location, while the addressing mode field defines the operation type.",
+        "Both fields jointly determine the arithmetic operation to perform.",
+        "Both fields are only used for 1/0 operations.",
+        "The operation code field specifies what operation to perform, while the addressing mode field specifies how to access operands."
+      ],
+      "a": 3,
+      "e": "Correct answer — The operation code field specifies what operation to perform, while the addressing mode field specifies how to access operands.",
+      "img": null,
+      "sourceId": "F2/6"
+    },
+    {
+      "q": "Which of the following memory units communicates directly with the CPU for ordinary instruction and data access?",
+      "o": [
+        "Auxiliary memory",
+        "Tertiary memory",
+        "Main memory",
+        "Secondary memory"
+      ],
+      "a": 2,
+      "e": "Correct answer — Main memory",
+      "img": null,
+      "sourceId": "F2/7"
+    },
+    {
+      "q": "Which of the following operations is typically NOT performed directly by the Arithmetic Logic Unit (ALU) as a standalone memory-access step?",
+      "o": [
+        "Bitwise operations",
+        "Memory addressing (bus selection and read/write access)",
+        "Arith metic operations",
+        "Logical comparisons"
+      ],
+      "a": 1,
+      "e": "Correct answer — Memory addressing (bus selection and read/write access)",
+      "img": null,
+      "sourceId": "F2/9"
+    },
+    {
+      "q": "Consider the following statements regarding microprocessors and bus architectures: (i) The Intel 8085 is an 8-bit microprocessor with a 16-bit address bus, capable of addressing 64 KB of memory. (ii) Both Intel 8086 and Intel 80386 are 16-bit microprocessors. (iii) A 10-bit address bus can uniquely identify 1024 memory locations.",
+      "o": [
+        "Only (i) and (iii)",
+        "Only (i) and (ii)",
+        "Only (ii) and (iii)",
+        "(i), (ii), and (iii)"
+      ],
+      "a": 0,
+      "e": "Correct answer — Only (i) and (iii)",
+      "img": null,
+      "sourceId": "F2/10"
+    },
+    {
+      "q": "State whether the following statements regarding primary memory technologies are true or false: (i) An SRAM cell uses a flip-flop latch (typically 6 transistors) and retains data without periodic refreshing as long as power is supplied. (ii) A DRAM cell stores each bit as an electrical charge on a capacitor and requires periodic refresh cycles to prevent data loss.",
+      "o": [
+        "(i) True, (ii) False",
+        "(i) False, (ii) True",
+        "(i) True, (ii) True",
+        "(i) False, (ii) False"
+      ],
+      "a": 2,
+      "e": "Correct answer — (i) True, (ii) True",
+      "img": null,
+      "sourceId": "F2/11"
+    },
+    {
+      "q": "Which of the following CPU registers holds the address of the next instruction to be fetched, and which register holds the instruction currently being decoded?",
+      "o": [
+        "Instruction Register (IR) and Program Counter (PC), respectively",
+        "Program Counter (PC) and Instruction Register (IR), respectively",
+        "Memory Address Register (MAR) and Accumulator (AC), respectively",
+        "Stack Pointer (SP) and Memory Buffer Register (MBR), respectively"
+      ],
+      "a": 1,
+      "e": "Correct answer — Program Counter (PC) and Instruction Register (IR), respectively",
+      "img": null,
+      "sourceId": "F2/12"
+    },
+    {
+      "q": "Which statement best captures the architectural distinction between system software and application software?",
+      "o": [
+        "System software manages hardware resources and provides an execution platform, whereas application software performs specific user-oriented tasks.",
+        "System software is stored exclusively in ROM, whereas application software is stored exclusively in RAM.",
+        "System software executes directly in high-level language, whereas application software requires a compiler.",
+        "System software operates without CPU scheduling, whereas application software requires interrupts."
+      ],
+      "a": 0,
+      "e": "Correct answer — System software manages hardware resources and provides an execution platform, whereas application software performs specific user-oriented tasks.",
+      "img": null,
+      "sourceId": "F2/13"
+    },
+    {
+      "q": "In Flynn's taxonomy of parallel computer architectures, what does MISD stand for, and how does it operate?",
+      "o": [
+        "Multiple Interrupt stream, Single Data stream — multiple interrupts share one data bus",
+        "Multiple Instruction stream, Single Data stream — multiple processing units execute different instructions on the same data stream",
+        "Multiple Instruction stream, Single Digital stream — a single instruction controls multiple digital ALUs",
+        "Memory Instruction stream, Single Data stream — instructions are fetched directly from cache"
+      ],
+      "a": 1,
+      "e": "Correct answer — Multiple Instruction stream, Single Data stream — multiple processing units execute different instructions on the same data stream",
+      "img": null,
+      "sourceId": "F2/14"
+    },
+    {
+      "q": "Which of the following statements is/are true about the internal organization of a standard CPU? (i) A CPU consists solely of the Control Unit and the Main Memory. (ii) The Control Unit generates timing and control signals to coordinate instruction execution across the datapath. (iii) Internal processor registers provide the fastest, smallest-capacity storage tier in the memory hierarchy.",
+      "o": [
+        "Only (i) and (ii)",
+        "Only (ii) and (iii)",
+        "Only (ii)",
+        "(i), (ii), and (iii)"
+      ],
+      "a": 1,
+      "e": "Correct answer — Only (ii) and (iii)",
+      "img": null,
+      "sourceId": "F2/15"
+    },
+    {
+      "q": "In a stack-organized CPU, what happens to the Stack Pointer (SP) during PUSH and POP operations (assuming a stack growing toward higher memory addresses)?",
+      "o": [
+        "SP holds the base address of the stack and remains constant during PUSH and POP.",
+        "SP holds the address of the top element; it increments on PUSH and decrements on POP.",
+        "SP holds the next instruction address and increments after every ALU operation.",
+        "SP stores the topmost data value itself rather than its memory address."
+      ],
+      "a": 1,
+      "e": "Correct answer — SP holds the address of the top element; it increments on PUSH and decrements on POP.",
+      "img": null,
+      "sourceId": "F2/17"
+    },
+    {
+      "q": "How many 16K × 1-bit RAM chips are needed to build 128K × 1 byte?",
+      "o": [
+        "16",
+        "32",
+        "64",
+        "128"
+      ],
+      "a": 2,
+      "e": "Eight banks supply the depth and eight chips per bank supply the width. 8 × 8 = 64.",
+      "img": null,
+      "sourceId": "F2/27"
+    }
+  ]
+}

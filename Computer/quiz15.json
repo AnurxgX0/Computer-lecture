@@ -1,0 +1,473 @@
+{
+  "title": "Computer Fundamentals",
+  "subtitle": "32 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "In stack organisation of a CPU, the register that holds the address of stack is referred to as",
+      "o": [
+        "stack register",
+        "memory register",
+        "stack pointer",
+        "memory pointer"
+      ],
+      "a": 2,
+      "e": "Correct answer — stack pointer",
+      "img": null,
+      "sourceId": "F1/1"
+    },
+    {
+      "q": "Select the option that best describes the truthfulness of the following statements. i) RAM is volatile memory and generally has less storage capacity than secondary-storage devices. ii) Secondary memory is auxiliary storage outside primary memory; RAM and ROM are examples of primary memory.",
+      "o": [
+        "i-True, ii-True",
+        "i-False, ii-True",
+        "i-True, ii-False",
+        "i-False, ii-False"
+      ],
+      "a": 0,
+      "e": "Correct answer — i-True, ii-True",
+      "img": null,
+      "sourceId": "F1/2",
+      "alsoIn": [
+        "F2/18"
+      ]
+    },
+    {
+      "q": "Which of the following address lines are typically used for decoding in a system with 16 KB of memory?",
+      "o": [
+        "A0–A13",
+        "A0–A10",
+        "A0–A3",
+        "A0–A7"
+      ],
+      "a": 0,
+      "e": "Correct answer — A0–A13",
+      "img": null,
+      "sourceId": "F1/3",
+      "alsoIn": [
+        "F2/19"
+      ]
+    },
+    {
+      "q": "With reference to Operating System overview, which of the following defines the repertoire of machine language instructions that a computer can follow?",
+      "o": [
+        "Execution hardware",
+        "Application binary interface (ABI)",
+        "Application programming interface (API)",
+        "Instruction set architecture (ISA)"
+      ],
+      "a": 3,
+      "e": "Correct answer — Instruction set architecture (ISA)",
+      "img": null,
+      "sourceId": "F1/4",
+      "alsoIn": [
+        "F2/20"
+      ]
+    },
+    {
+      "q": "In which of the following type of computers do the programs and data often reside in a different memory system?",
+      "o": [
+        "Stored-program computers",
+        "RISC computers",
+        "CISC computers",
+        "Embedded computers"
+      ],
+      "a": 3,
+      "e": "Correct answer — Embedded computers",
+      "img": null,
+      "sourceId": "F1/5"
+    },
+    {
+      "q": "Which of the following statement(s) is/are NOT true about magnetic tapes? I. Direct access device II. Store large volume of data III. Use for backup purpose",
+      "o": [
+        "II and III",
+        "I and III",
+        "only I",
+        "only II"
+      ],
+      "a": 2,
+      "e": "Correct answer — only I",
+      "img": null,
+      "sourceId": "F1/6",
+      "alsoIn": [
+        "F2/22"
+      ]
+    },
+    {
+      "q": "When computers are classified by their role within a larger device, which class commonly uses microcontrollers whose program instructions and runtime data reside in separate memory systems?",
+      "o": [
+        "Stored-program computers",
+        "RISC computers",
+        "CISC computers",
+        "Embedded computers"
+      ],
+      "a": 3,
+      "e": "Correct answer — Embedded computers",
+      "img": null,
+      "sourceId": "F1/7",
+      "alsoIn": [
+        "F2/21",
+        "F1/8"
+      ]
+    },
+    {
+      "q": "Arrange the following memory units in descending order. Gigabyte, Megabyte, Exabyte, Zettabyte, Petabyte, Yottabyte",
+      "o": [
+        "Yottabyte, Zettabyte, Exabyte, Petabyte, Gigabyte, Megabyte",
+        "Zettabyte, Yottabyte, Petabyte, Exabyte, Megabyte, Gigabyte",
+        "Yottabyte, Exabyte, Petabyte, Zettabyte, Gigabyte, Megabyte",
+        "Zettabyte, Petabyte, Yottabyte, Exabyte, Gigabyte, Megabyte"
+      ],
+      "a": 0,
+      "e": "Correct answer — Yottabyte, Zettabyte, Exabyte, Petabyte, Gigabyte, Megabyte",
+      "img": null,
+      "sourceId": "F1/9",
+      "alsoIn": [
+        "F2/23"
+      ]
+    },
+    {
+      "q": "What is the full form of 'The EDVAC', the first generation computer?",
+      "o": [
+        "The electronic discrete variable automatic computer",
+        "The electronic digital variable automatic computer",
+        "The electronic discrete variable automatic calculator",
+        "The electronic digital variable automatic calculator"
+      ],
+      "a": 0,
+      "e": "Correct answer — The electronic discrete variable automatic computer",
+      "img": null,
+      "sourceId": "F1/10"
+    },
+    {
+      "q": "Which memory access method takes the same time regardless of the location accessed?",
+      "o": [
+        "Random access",
+        "Sequential access",
+        "Direct access",
+        "Associative search"
+      ],
+      "a": 0,
+      "e": "RAM permits address-based access without scanning preceding entries.",
+      "img": null,
+      "sourceId": "F1/11",
+      "alsoIn": [
+        "F2/24"
+      ]
+    },
+    {
+      "q": "What is the full form of 'The ENIAC' the first all electronics computer?",
+      "o": [
+        "The electronic numerical integrator automatic calculator",
+        "The electronic numerical integrator automatic computer",
+        "The electronic numerical integrator and computer",
+        "The electronic numerical integrator and calculator"
+      ],
+      "a": 2,
+      "e": "Correct answer — The electronic numerical integrator and computer",
+      "img": null,
+      "sourceId": "F1/12"
+    },
+    {
+      "q": "How many address and data lines does a 64K × 8 memory unit need?",
+      "o": [
+        "16 address lines, 3 data lines",
+        "6 address lines, 3 data lines",
+        "16 address lines, 8 data lines",
+        "10 address lines, 8 data lines"
+      ],
+      "a": 2,
+      "e": "64K = 2¹⁶ words. Each word has eight bits.",
+      "img": null,
+      "sourceId": "F1/13",
+      "alsoIn": [
+        "F2/25"
+      ]
+    },
+    {
+      "q": "Assigned ordering among the characters used by the computer is known as",
+      "o": [
+        "character sequence",
+        "linear sequence",
+        "collating sequence",
+        "data sequence"
+      ],
+      "a": 2,
+      "e": "Correct answer — collating sequence",
+      "img": null,
+      "sourceId": "F1/14",
+      "alsoIn": [
+        "F2/26"
+      ]
+    },
+    {
+      "q": "Which of the given options best describes the truthfulness of the following statements? i) A compiler translates the entire source code line by line. ii) Computer architecture refers to those attributes of a system which are visible to a programmer. iii) The Reduced Instruction Set Architecture (RISC) computer organisation reduces the cycles per instruction at the cost of the number of instructions per program to increase the CPU performance. iv) All the arithmetic and logical processing is performed by the Arithmetic Logic Unit under the supervision of a control unit.",
+      "o": [
+        "i-True, ii-True, iii-True, iv-True",
+        "i-False, ii-True, iii-True, iv-True",
+        "i-True, ii-False, iii-True, iv-True",
+        "i-False, ii-False, iii-True, iv-False"
+      ],
+      "a": 1,
+      "e": "Correct answer — i-False, ii-True, iii-True, iv-True",
+      "img": null,
+      "sourceId": "F1/15",
+      "alsoIn": [
+        "F2/28"
+      ]
+    },
+    {
+      "q": "For main memory, mark the statements true or false. (i) A transfer must always consist of exactly one byte. (ii) A unit of transfer need not equal a word or addressable unit.",
+      "o": [
+        "(i) True, (ii) True",
+        "(i) True, (ii) False",
+        "(i) False, (ii) True",
+        "(i) False, (ii) False"
+      ],
+      "a": 2,
+      "e": "A memory bus can transfer multiple bytes together. The original wording of statement (i) was ambiguous.",
+      "img": null,
+      "sourceId": "F1/16",
+      "alsoIn": [
+        "F2/29"
+      ]
+    },
+    {
+      "q": "What is an interpreter?",
+      "o": [
+        "A program that converts machine language to high-level language",
+        "A program that converts whole of a program code into machine language in one step",
+        "A program that converts program into machine code line by line as the program is run",
+        "A program that writes instructions to perform tasks"
+      ],
+      "a": 2,
+      "e": "Correct answer — A program that converts program into machine code line by line as the program is run",
+      "img": null,
+      "sourceId": "F1/17"
+    },
+    {
+      "q": "A computer program that converts a high-level language program into an equivalent machine language program is called",
+      "o": [
+        "assembler",
+        "compiler",
+        "loader",
+        "More than one of these"
+      ],
+      "a": 1,
+      "e": "Correct answer — compiler",
+      "img": null,
+      "sourceId": "F1/18"
+    },
+    {
+      "q": "By the kinds of data processing it combines, a hybrid computer —",
+      "o": [
+        "Resembles digital computer",
+        "Resembles analogue computer",
+        "Resembles both digital and analogue computer",
+        "Resembles only supercomputer"
+      ],
+      "a": 2,
+      "e": "Correct answer — Resembles both digital and analogue computer",
+      "img": null,
+      "sourceId": "F1/19",
+      "alsoIn": [
+        "F2/32"
+      ]
+    },
+    {
+      "q": "Which of the following examples most appropriately represents the \"diligence\" characteristic of the computer?",
+      "o": [
+        "Calculation and generation of the salary slips of thousands of employees of an organization",
+        "Result of division of any two numbers up to 10 decimal places",
+        "Performing long and complex calculations with the same speed and accuracy from the start till the end",
+        "At one moment one can use the computer to prepare a letter document and in the next moment one may play music or print a document"
+      ],
+      "a": 2,
+      "e": "Correct answer — Performing long and complex calculations with the same speed and accuracy from the start till the end",
+      "img": null,
+      "sourceId": "F1/20"
+    },
+    {
+      "q": "Hardware mechanism that enables a device to notify the CPU is called:",
+      "o": [
+        "busy-waiting",
+        "interrupt",
+        "polling",
+        "DMA"
+      ],
+      "a": 1,
+      "e": "Correct answer — interrupt",
+      "img": null,
+      "sourceId": "F1/21",
+      "alsoIn": [
+        "F2/31"
+      ]
+    },
+    {
+      "q": "Which statement best describes the main purpose of a Unicode Transformation Format (UTF) such as UTF-8, UTF-16, or UTF-32?",
+      "o": [
+        "To specify how Unicode code points are encoded as sequences of bits for storage and transmission",
+        "To restrict text to only ASCII characters so legacy systems can read it",
+        "To compress text data so it always takes up the least possible space",
+        "To define every possible character used in writing systems worldwide"
+      ],
+      "a": 0,
+      "e": "Correct answer — To specify how Unicode code points are encoded as sequences of bits for storage and transmission",
+      "img": null,
+      "sourceId": "F1/22",
+      "alsoIn": [
+        "F2/8"
+      ]
+    },
+    {
+      "q": "Which method of program translation in a computer executes code more slowly but provides easier error detection and debugging?",
+      "o": [
+        "Loader",
+        "Compiler",
+        "Assembler",
+        "Interpreter"
+      ],
+      "a": 3,
+      "e": "Correct answer — Interpreter",
+      "img": null,
+      "sourceId": "F1/23",
+      "alsoIn": [
+        "F2/30"
+      ]
+    },
+    {
+      "q": "What does the term \"Harvard architecture\" refer to in the context of microcontrollers?",
+      "o": [
+        "A type of microcontroller with high processing speed",
+        "A microcontroller architecture that uses a separate memory space for instructions and data",
+        "A microcontroller with advanced addressing modes",
+        "A microcontroller with a large number of I/O ports"
+      ],
+      "a": 1,
+      "e": "Correct answer — A microcontroller architecture that uses a separate memory space for instructions and data",
+      "img": null,
+      "sourceId": "F1/24"
+    },
+    {
+      "q": "What is the full form of MISD?",
+      "o": [
+        "Multiple Interrupt stream and Single Data stream",
+        "Multiple Instruction stream and Single Data stream",
+        "Many Interrupt stream and Single Digital stream",
+        "Many Instruction stream and Single Digital stream"
+      ],
+      "a": 1,
+      "e": "Correct answer — Multiple Instruction stream and Single Data stream",
+      "img": null,
+      "sourceId": "F1/24b"
+    },
+    {
+      "q": "Which of the following registers of a CPU stores the address of the next instruction to be executed?",
+      "o": [
+        "IR",
+        "MAR",
+        "AC",
+        "PC"
+      ],
+      "a": 3,
+      "e": "Correct answer — PC",
+      "img": null,
+      "sourceId": "F1/25"
+    },
+    {
+      "q": "Which of the following statements is/are true about components of CPU? (i) A CPU has only 2 components. (ii) Control Unit is a CPU's component.",
+      "o": [
+        "Only (i)",
+        "Only (ii)",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "a": 1,
+      "e": "Correct answer — Only (ii)",
+      "img": null,
+      "sourceId": "F1/25b"
+    },
+    {
+      "q": "What is the main difference between system software and application software?",
+      "o": [
+        "System software is always free, but application software is paid.",
+        "Application software is only for mobile phones, and system software is only for computers.",
+        "System software manages computer hardware, while application software helps users perform specific tasks.",
+        "Application software controls the hardware, and system software is used for games."
+      ],
+      "a": 2,
+      "e": "Correct answer — System software manages computer hardware, while application software helps users perform specific tasks.",
+      "img": null,
+      "sourceId": "F1/26"
+    },
+    {
+      "q": "What is a key difference between system software and application software?",
+      "o": [
+        "System software includes programs like web browsers, while application software includes operating systems.",
+        "System software is designed for end-users, while application software is designed for system administrators only.",
+        "System software operates the computer hardware, whereas application software is designed to perform specific user-oriented tasks.",
+        "System software is optional for computer operation, while application software is mandatory."
+      ],
+      "a": 2,
+      "e": "Correct answer — System software operates the computer hardware, whereas application software is designed to perform specific user-oriented tasks.",
+      "img": null,
+      "sourceId": "F1/27"
+    },
+    {
+      "q": "Due to which property a computer can work for hours without creating any error and without grumbling?",
+      "o": [
+        "No I.Q.",
+        "Versatility",
+        "Diligence",
+        "Speed"
+      ],
+      "a": 2,
+      "e": "Correct answer — Diligence",
+      "img": null,
+      "sourceId": "F1/28"
+    },
+    {
+      "q": "Which of the following memory access methods in a computer system involves referring to any location that can be selected at random and directly addressed and accessed?",
+      "o": [
+        "Sequential access",
+        "Random access",
+        "Static access",
+        "Dynamic access"
+      ],
+      "a": 1,
+      "e": "Correct answer — Random access",
+      "img": null,
+      "sourceId": "F1/29"
+    },
+    {
+      "q": "The worksheet describes basic ASCII as supporting roughly how many languages directly, illustrating limited multilingual coverage?",
+      "o": [
+        "0–1",
+        "1–2",
+        "10–20",
+        "100–200"
+      ],
+      "a": 1,
+      "e": "The worksheet gives 1–2 as a rough illustration. ASCII defines 128 codes, mainly for English. It does not specify a language count.",
+      "img": null,
+      "sourceId": "F1/30"
+    },
+    {
+      "q": "Which of the following is typically stored in control memory?",
+      "o": [
+        "Data for arithmetic operations",
+        "System-level instructions",
+        "Microprograms and microinstructions",
+        "User programs"
+      ],
+      "a": 2,
+      "e": "Correct answer — Microprograms and microinstructions",
+      "img": null,
+      "sourceId": "F1/31",
+      "alsoIn": [
+        "F2/16"
+      ]
+    }
+  ]
+}

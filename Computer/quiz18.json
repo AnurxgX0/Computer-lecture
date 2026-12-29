@@ -1,0 +1,190 @@
+{
+  "title": "Data Link Layer",
+  "subtitle": "14 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "From which layer does the data link layer take packets to encapsulate into frames?",
+      "o": [
+        "Network",
+        "Physical",
+        "Transport",
+        "Application"
+      ],
+      "a": 0,
+      "e": "Layer 2 frames layer 3 packets.",
+      "img": null,
+      "sourceId": "DLL/1"
+    },
+    {
+      "q": "Which data link sublayer performs medium-dependent functions?",
+      "o": [
+        "Logical link control",
+        "Media access control",
+        "Error control",
+        "Network interface control"
+      ],
+      "a": 1,
+      "e": "MAC controls access to the medium.",
+      "img": null,
+      "sourceId": "DLL/2"
+    },
+    {
+      "q": "Two or more changed bits within a span of a transmitted data unit constitute which error pattern?",
+      "o": [
+        "Single-bit error",
+        "Burst error",
+        "Erasure only",
+        "Inverted error"
+      ],
+      "a": 1,
+      "e": "A burst extends from the first affected bit to the last.",
+      "img": null,
+      "sourceId": "DLL/3"
+    },
+    {
+      "q": "What does CRC stand for?",
+      "o": [
+        "Cyclic redundancy check",
+        "Code repeat check",
+        "Code redundancy check",
+        "Cyclic repeat check"
+      ],
+      "a": 0,
+      "e": "CRC is an error-detection technique.",
+      "img": null,
+      "sourceId": "DLL/4"
+    },
+    {
+      "q": "What is delaying an acknowledgement to include it in the next outgoing data frame called?",
+      "o": [
+        "Piggybacking",
+        "CRC",
+        "Fletcher’s checksum",
+        "Parity checking"
+      ],
+      "a": 0,
+      "e": "One frame carries data and an acknowledgement.",
+      "img": null,
+      "sourceId": "DLL/5"
+    },
+    {
+      "q": "Which are multiple-access protocols?",
+      "o": [
+        "CSMA/CD only",
+        "CSMA/CA only",
+        "Both CSMA/CD and CSMA/CA",
+        "HDLC"
+      ],
+      "a": 2,
+      "e": "One detects collisions and the other attempts to avoid them.",
+      "img": null,
+      "sourceId": "DLL/6"
+    },
+    {
+      "q": "Prefix an even parity bit to 1101 0001. Which result is correct?",
+      "o": [
+        "1 1101 0001",
+        "0 1101 0001",
+        "1 101 0001",
+        "1101 0001 1"
+      ],
+      "a": 1,
+      "e": "Four ones already give even parity.",
+      "img": null,
+      "sourceId": "DLL/7"
+    },
+    {
+      "q": "Prefix an odd parity bit to 1111 0111. Which result is correct?",
+      "o": [
+        "0 1111 0111",
+        "1 1111 0111",
+        "0 1011 0111",
+        "1111 0111 1"
+      ],
+      "a": 0,
+      "e": "Seven ones already give odd parity.",
+      "img": null,
+      "sourceId": "DLL/8"
+    },
+    {
+      "q": "With even parity, which prefix and payload are correct for 0000 0000?",
+      "o": [
+        "0 0000 0000",
+        "1 0000 0000",
+        "0 0000 0001",
+        "1 1000 0000"
+      ],
+      "a": 0,
+      "e": "Zero is even and the payload is unchanged.",
+      "img": null,
+      "sourceId": "DLL/9"
+    },
+    {
+      "q": "Find ? in ?1000110 for even parity.",
+      "o": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 1,
+      "e": "Three ones require one more.",
+      "img": null,
+      "sourceId": "DLL/10"
+    },
+    {
+      "q": "Find ? in ?0000000 for odd parity.",
+      "o": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 1,
+      "e": "One bit must be set.",
+      "img": null,
+      "sourceId": "DLL/11"
+    },
+    {
+      "q": "What is the minimum distance between distinct valid standard Hamming(7,4) codewords?",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 2,
+      "e": "Distance three permits single-bit correction.",
+      "img": null,
+      "sourceId": "DLL/12"
+    },
+    {
+      "q": "Which CSMA persistence methods are recognized? I. 1-persistent II. 2-persistent III. p-persistent IV. O-persistent",
+      "o": [
+        "I, II, IV",
+        "I, III, IV",
+        "II, III, IV",
+        "I, II, III"
+      ],
+      "a": 1,
+      "e": "O-persistent uses an assigned order. 2-persistent is not a standard method.",
+      "img": null,
+      "sourceId": "DLL/13"
+    },
+    {
+      "q": "Given data 111111 and a supplied CRC remainder 110, which codeword is formed by appending the remainder?",
+      "o": [
+        "011111101",
+        "001010110",
+        "111111110",
+        "110111111"
+      ],
+      "a": 2,
+      "e": "Place the three remainder bits after the six data bits.",
+      "img": null,
+      "sourceId": "DLL/14"
+    }
+  ]
+}
