@@ -1,0 +1,658 @@
+{
+  "title": "Computer Networks — Set 2",
+  "subtitle": "50 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "What was the primary contribution of NSFNET (1980s) to the evolution of computer networking?",
+      "o": [
+        "It replaced Ethernet cables with Bluetooth worldwide",
+        "It created a high-speed academic backbone network that connected regional networks and accelerated the commercialization of the Internet",
+        "It invented the first web browser",
+        "It introduced the first analog telephone switchboard"
+      ],
+      "a": 1,
+      "e": "The National Science Foundation Network (NSFNET) linked university supercomputer centers and became the major Internet backbone after ARPANET was decommissioned.",
+      "img": null,
+      "sourceId": "NET/51"
+    },
+    {
+      "q": "Which of the following best describes a \"Protocol\" in data communication?",
+      "o": [
+        "The physical copper wire carrying electrical pulses",
+        "A formal set of rules and conventions governing syntax, semantics, and timing of communication between devices",
+        "The maximum storage capacity of a server",
+        "A hardware device that amplifies wireless signals"
+      ],
+      "a": 1,
+      "e": "Without a shared protocol (covering message format, meaning, and synchronization), sender and receiver could connect physically yet fail to understand each other.",
+      "img": null,
+      "sourceId": "NET/52"
+    },
+    {
+      "q": "Which term refers to the variation in packet arrival delay across a network, which severely degrades real-time audio and video streaming?",
+      "o": [
+        "Attenuation",
+        "Jitter",
+        "Bandwidth",
+        "Throughput"
+      ],
+      "a": 1,
+      "e": "Jitter is the fluctuation in latency between consecutive packets. Voice and video apps use jitter buffers to smooth out uneven arrival times.",
+      "img": null,
+      "sourceId": "NET/53"
+    },
+    {
+      "q": "A communication channel has a high bandwidth of 100 Mbps, but users experience only 40 Mbps actual download speed due to network congestion. What is the 40 Mbps value called?",
+      "o": [
+        "Propagation speed",
+        "Throughput",
+        "Frequency",
+        "Latency"
+      ],
+      "a": 1,
+      "e": "Throughput measures the actual rate at which data is successfully transferred over a link, as opposed to theoretical maximum bandwidth.",
+      "img": null,
+      "sourceId": "NET/54"
+    },
+    {
+      "q": "Which type of network typically spans a city or metropolitan area (up to ~50 km), such as a cable TV network or inter-campus fiber ring?",
+      "o": [
+        "PAN (Personal Area Network)",
+        "LAN (Local Area Network)",
+        "MAN (Metropolitan Area Network)",
+        "WPAN (Wireless Personal Area Network)"
+      ],
+      "a": 2,
+      "e": "A MAN bridges multiple LANs across a city or large municipality.",
+      "img": null,
+      "sourceId": "NET/55"
+    },
+    {
+      "q": "In the 7-layer OSI model, which layer is responsible for end-to-end reliable data delivery, segmentation, flow control, and error recovery?",
+      "o": [
+        "Network Layer",
+        "Transport Layer",
+        "Data Link Layer",
+        "Presentation Layer"
+      ],
+      "a": 1,
+      "e": "The Transport Layer (Layer 4, e.g., TCP/UDP) handles process-to-process communication via port numbers, segmentation, and reliability.",
+      "img": null,
+      "sourceId": "NET/56"
+    },
+    {
+      "q": "In the OSI model, which layer is primarily responsible for data encryption, compression, and character encoding translation (e.g., ASCII/UTF-8)?",
+      "o": [
+        "Session Layer",
+        "Presentation Layer",
+        "Physical Layer",
+        "Network Layer"
+      ],
+      "a": 1,
+      "e": "The Presentation Layer (Layer 6) acts as the syntax translator for the Application Layer, handling formatting, compression, and encryption/decryption.",
+      "img": null,
+      "sourceId": "NET/57"
+    },
+    {
+      "q": "What is \"Encapsulation\" during data transmission down the OSI/TCP-IP protocol stack?",
+      "o": [
+        "Removing headers at the sender before sending bits onto the wire",
+        "Wrapping data passed from an upper layer with the current layer's header (and trailer at Data Link) to form a Protocol Data Unit (PDU)",
+        "Converting binary files into plain text emails",
+        "Assigning a static IP address to a switch"
+      ],
+      "a": 1,
+      "e": "Correct answer — Wrapping data passed from an upper layer with the current layer's header (and trailer at Data Link) to form a Protocol Data Unit (PDU)",
+      "img": null,
+      "sourceId": "NET/58"
+    },
+    {
+      "q": "Which of the following is a classic example of Half-Duplex communication?",
+      "o": [
+        "FM radio broadcast",
+        "Walkie-talkie (two-way radio)",
+        "Standard telephone conversation",
+        "Keyboard sending keystrokes to a PC"
+      ],
+      "a": 1,
+      "e": "In half-duplex mode, both devices can transmit and receive, but not at the exact same instant—each must wait for the other to finish.",
+      "img": null,
+      "sourceId": "NET/59"
+    },
+    {
+      "q": "What is the key difference between a \"Point-to-Point\" link and a \"Multipoint\" link?",
+      "o": [
+        "A point-to-point link dedicates the entire channel capacity to two devices, whereas a multipoint link shares the channel among three or more devices",
+        "A multipoint link cannot carry digital data",
+        "A point-to-point link is only wireless",
+        "Both terms describe identical cabling setups"
+      ],
+      "a": 0,
+      "e": "Point-to-point links (e.g., a leased line between two routers) provide dedicated capacity, while multipoint links (e.g., a shared bus or Wi-Fi channel) share capacity among multiple stations.",
+      "img": null,
+      "sourceId": "NET/60"
+    },
+    {
+      "q": "How many usable host IP addresses are available in a standard /24 IPv4 subnet (subnet mask 255.255.255.0)?",
+      "o": [
+        "256",
+        "255",
+        "254",
+        "128"
+      ],
+      "a": 2,
+      "e": "With 8 host bits, there are $2^8 = 256$ total addresses. Subtracting 1 for the Network ID and 1 for the Broadcast address leaves 254 usable host addresses.",
+      "img": null,
+      "sourceId": "NET/61"
+    },
+    {
+      "q": "Which of the following is NOT a valid IPv4 address?",
+      "o": [
+        "192.168.1.1",
+        "10.0.0.254",
+        "172.16.300.5",
+        "8.8.8.8"
+      ],
+      "a": 2,
+      "e": "Each octet in an IPv4 address is 8 bits, so values must range from 0 to 255. 300 is invalid.",
+      "img": null,
+      "sourceId": "NET/62"
+    },
+    {
+      "q": "Which IPv4 address class is reserved specifically for Multicast communication?",
+      "o": [
+        "Class A",
+        "Class B",
+        "Class C",
+        "Class D"
+      ],
+      "a": 3,
+      "e": "Class D (224.0.0.0 to 239.255.255.255) is used for one-to-many multicast groups and has no default host subnet mask.",
+      "img": null,
+      "sourceId": "NET/63"
+    },
+    {
+      "q": "What is the primary purpose of NAT (Network Address Translation) on a home or office router?",
+      "o": [
+        "To speed up optical fiber light pulses",
+        "To translate private internal IPv4 addresses into one or more public IPv4 addresses, conserving global IPv4 address space",
+        "To replace DNS name resolution",
+        "To convert Ethernet frames into Wi-Fi beacons"
+      ],
+      "a": 1,
+      "e": "NAT allows many internal devices using private RFC 1918 addresses (e.g., 192.168.x.x) to share a single public IPv4 address when accessing the Internet.",
+      "img": null,
+      "sourceId": "NET/64"
+    },
+    {
+      "q": "What is the default subnet mask for a Class C IPv4 address?",
+      "o": [
+        "255.0.0.0",
+        "255.255.0.0",
+        "255.255.255.0",
+        "255.255.255.255"
+      ],
+      "a": 2,
+      "e": "In classful addressing, Class A uses /8 (255.0.0.0), Class B uses /16 (255.255.0.0), and Class C uses /24 (255.255.255.0).",
+      "img": null,
+      "sourceId": "NET/65"
+    },
+    {
+      "q": "In Message Switching, how is an entire message moved from source to destination?",
+      "o": [
+        "Over a dedicated physical circuit reserved before transmission",
+        "Using the store-and-forward technique, where each intermediate node receives the complete message, stores it temporarily, and forwards it to the next node",
+        "Split into fixed 53-byte cells only",
+        "Broadcast directly over satellites without routing"
+      ],
+      "a": 1,
+      "e": "Message switching treats the whole message as a single unit stored and forwarded hop by hop. It avoids dedicated circuits but causes high delay and requires large buffers at intermediate nodes.",
+      "img": null,
+      "sourceId": "NET/66"
+    },
+    {
+      "q": "In a Packet-Switched network, which approach allows packets of the same message to take different routes and potentially arrive out of order?",
+      "o": [
+        "Circuit switching",
+        "Datagram approach (connectionless packet switching)",
+        "Dedicated leased-line switching",
+        "Virtual circuit approach"
+      ],
+      "a": 1,
+      "e": "In datagram packet switching (like IP), routers make independent forwarding decisions for each packet, so packets may follow different paths and must be reordered by the destination's transport layer (e.g., TCP).",
+      "img": null,
+      "sourceId": "NET/67"
+    },
+    {
+      "q": "What is a \"Virtual Circuit\" in packet switching?",
+      "o": [
+        "A physical copper cable dedicated to one user",
+        "A pre-established logical path through a packet-switched network where all packets of a session follow the same route in order",
+        "A wireless radio wave reflected off the ionosphere",
+        "A backup hard drive on a switch"
+      ],
+      "a": 1,
+      "e": "Virtual-circuit packet switching establishes a logical route before data transfer so packets carry a short circuit identifier and arrive in sequence, while still sharing underlying physical links dynamically.",
+      "img": null,
+      "sourceId": "NET/68"
+    },
+    {
+      "q": "Which special IPv4 address (169.254.x.x) is automatically assigned by an operating system when a device cannot reach a DHCP server?",
+      "o": [
+        "Loopback address",
+        "APIPA (Automatic Private IP Addressing / link-local) address",
+        "Default gateway address",
+        "Multicast address"
+      ],
+      "a": 1,
+      "e": "APIPA (169.254.0.0/16) allows devices on the same local segment to communicate briefly when DHCP configuration fails.",
+      "img": null,
+      "sourceId": "NET/69"
+    },
+    {
+      "q": "How does CIDR (Classless Inter-Domain Routing) improve IPv4 address allocation compared to classful addressing?",
+      "o": [
+        "It restricts every network to exactly 254 hosts",
+        "It removes rigid Class A/B/C boundaries, allowing variable-length prefix lengths (e.g., /26, /20) to allocate addresses efficiently and reduce routing table size",
+        "It doubles the length of an IPv4 address to 64 bits",
+        "It eliminates the need for subnet masks"
+      ],
+      "a": 1,
+      "e": "CIDR enables fine-grained subnetting and route aggregation (supernetting), dramatically slowing IPv4 address waste.",
+      "img": null,
+      "sourceId": "NET/70"
+    },
+    {
+      "q": "What is the main advantage of STP (Shielded Twisted Pair) over UTP (Unshielded Twisted Pair) cable?",
+      "o": [
+        "STP is much cheaper and thinner than UTP",
+        "STP includes an extra metallic foil/braid shield around the pairs to provide stronger protection against electromagnetic interference (EMI) and crosstalk",
+        "STP transmits data using laser light instead of electricity",
+        "STP requires no connectors"
+      ],
+      "a": 1,
+      "e": "STP is used in high-EMI industrial environments, though it is bulkier, more expensive, and harder to install than UTP.",
+      "img": null,
+      "sourceId": "NET/71"
+    },
+    {
+      "q": "What is the typical maximum segment length for a standard Cat5e or Cat6 twisted-pair Ethernet cable run before a repeater or switch is required?",
+      "o": [
+        "10 meters",
+        "100 meters",
+        "1,000 meters (1 km)",
+        "10 kilometers"
+      ],
+      "a": 1,
+      "e": "IEEE 802.3 Ethernet over twisted pair specifies a maximum horizontal cable length of 100 meters (typically 90m solid core + 10m patch cords).",
+      "img": null,
+      "sourceId": "NET/72"
+    },
+    {
+      "q": "Which physical principle enables light signals to remain trapped inside the core of an Optical Fiber Cable?",
+      "o": [
+        "Electromagnetic induction",
+        "Total Internal Reflection (TIR)",
+        "Diffraction",
+        "Magnetic resonance"
+      ],
+      "a": 1,
+      "e": "Because the fiber's core has a higher refractive index than its surrounding cladding, light striking the boundary at an angle greater than the critical angle reflects continuously down the fiber.",
+      "img": null,
+      "sourceId": "NET/73"
+    },
+    {
+      "q": "Which wireless communication technology is designed for very short-range Personal Area Networks (PANs), such as connecting wireless earbuds or keyboards within ~10 meters?",
+      "o": [
+        "Satellite microwave",
+        "Bluetooth (IEEE 802.15.1)",
+        "WiMAX",
+        "Fiber-optic broadband"
+      ],
+      "a": 1,
+      "e": "Bluetooth uses short-wavelength radio waves in the 2.4 GHz band for low-power, short-range device pairing.",
+      "img": null,
+      "sourceId": "NET/74"
+    },
+    {
+      "q": "Which type of propagation allows Terrestrial Microwave links to transmit high-speed signals between towers?",
+      "o": [
+        "Ground-wave propagation following Earth's curvature",
+        "Line-of-Sight (LoS) propagation between aligned directional antennas",
+        "Underwater acoustic waves",
+        "Through-wall infrared reflection"
+      ],
+      "a": 1,
+      "e": "Microwaves travel in straight lines and cannot pass through obstacles or bend significantly around Earth's curvature, so towers must be spaced with clear line of sight.",
+      "img": null,
+      "sourceId": "NET/75"
+    },
+    {
+      "q": "What is \"Crosstalk\" in wired copper transmission media?",
+      "o": [
+        "Two users chatting on an email server",
+        "Unwanted electromagnetic coupling where a signal on one wire induces interference on an adjacent wire",
+        "Data encryption between two routers",
+        "A packet looping infinitely between switches"
+      ],
+      "a": 1,
+      "e": "Twisting wire pairs tightly and adding shielding both help minimize crosstalk.",
+      "img": null,
+      "sourceId": "NET/76"
+    },
+    {
+      "q": "Which wired medium is typically preferred for high-speed undersea intercontinental Internet cables?",
+      "o": [
+        "Unshielded Twisted Pair (Cat5)",
+        "Thicknet Coaxial cable",
+        "Optical Fiber cable",
+        "Telephone copper wire"
+      ],
+      "a": 2,
+      "e": "Submarine fiber-optic cables carry the vast majority of global Internet traffic due to ultra-high bandwidth, low attenuation, and long repeater spacing.",
+      "img": null,
+      "sourceId": "NET/77"
+    },
+    {
+      "q": "Which wireless band offers longer range and better wall penetration in standard Wi-Fi networks, though with lower peak speed compared to 5 GHz?",
+      "o": [
+        "60 GHz",
+        "2.4 GHz",
+        "5 GHz",
+        "Infrared"
+      ],
+      "a": 1,
+      "e": "Lower-frequency 2.4 GHz signals penetrate solid walls better and travel farther, whereas 5 GHz offers higher speeds and less crowding over shorter distances.",
+      "img": null,
+      "sourceId": "NET/78"
+    },
+    {
+      "q": "How many collision domains and broadcast domains exist on a standard 8-port Layer 2 Ethernet Switch (assuming a single default VLAN)?",
+      "o": [
+        "1 collision domain, 1 broadcast domain",
+        "8 collision domains, 1 broadcast domain",
+        "8 collision domains, 8 broadcast domains",
+        "1 collision domain, 8 broadcast domains"
+      ],
+      "a": 1,
+      "e": "Each port on a switch is its own collision domain (preventing collisions between hosts on different ports), while broadcast frames are still flooded out all ports (1 broadcast domain).",
+      "img": null,
+      "sourceId": "NET/79"
+    },
+    {
+      "q": "How many collision domains exist on a standard 8-port Hub?",
+      "o": [
+        "1",
+        "4",
+        "8",
+        "0"
+      ],
+      "a": 0,
+      "e": "A hub simply repeats electrical signals to every port, so all connected devices share a single collision domain.",
+      "img": null,
+      "sourceId": "NET/80"
+    },
+    {
+      "q": "What type of address does a Layer 2 Switch use in its internal forwarding table (CAM table) to make frame-forwarding decisions?",
+      "o": [
+        "IPv4 address",
+        "MAC (Media Access Control) address",
+        "URL",
+        "TCP Port number"
+      ],
+      "a": 1,
+      "e": "Switches inspect the destination 48-bit MAC address in Ethernet frame headers and match it to the corresponding switch port.",
+      "img": null,
+      "sourceId": "NET/81"
+    },
+    {
+      "q": "Which network device operates at Layer 3 (Network Layer) and breaks up broadcast domains?",
+      "o": [
+        "Repeater",
+        "Hub",
+        "Router",
+        "Unmanaged Layer 2 Switch"
+      ],
+      "a": 2,
+      "e": "Routers do not forward Layer 2 broadcast frames across interfaces by default; each router interface separates one broadcast domain (subnet) from another.",
+      "img": null,
+      "sourceId": "NET/82"
+    },
+    {
+      "q": "What is the difference between a Gateway and a basic Repeater?",
+      "o": [
+        "A gateway translates between different network architectures or protocols (often up to the Application Layer), whereas a repeater merely regenerates weak Layer 1 electrical/optical signals",
+        "A repeater filters spam emails; a gateway twists copper cables",
+        "Both operate strictly at Layer 1",
+        "A gateway cannot connect to the Internet"
+      ],
+      "a": 0,
+      "e": "Gateways serve as entry/exit points bridging dissimilar protocols or networks, while repeaters are simple physical-layer signal regenerators.",
+      "img": null,
+      "sourceId": "NET/83"
+    },
+    {
+      "q": "What is the primary role of a Wireless Access Point (WAP) in a corporate LAN?",
+      "o": [
+        "To replace all network cables worldwide",
+        "To bridge wireless Wi-Fi client devices into the existing wired Ethernet network",
+        "To permanently store user databases",
+        "To compile source code remotely"
+      ],
+      "a": 1,
+      "e": "A WAP acts as a Layer 2 bridge between the wireless IEEE 802.11 medium and the wired IEEE 802.3 switch infrastructure.",
+      "img": null,
+      "sourceId": "NET/84"
+    },
+    {
+      "q": "What is a MAC Address burned into an Ethernet Network Interface Card (NIC)?",
+      "o": [
+        "A 32-bit logical address assigned by a DHCP server",
+        "A 48-bit (6-byte) physical hardware address, typically displayed in hexadecimal format (e.g., 00:1A:2B:3C:4D:5E)",
+        "A 128-bit domain name",
+        "A temporary port number for HTTP"
+      ],
+      "a": 1,
+      "e": "The first 24 bits identify the manufacturer (OUI) and the last 24 bits uniquely identify the interface.",
+      "img": null,
+      "sourceId": "NET/85"
+    },
+    {
+      "q": "Why is a DSL/Cable Modem combined with a Router in most home Wi-Fi boxes?",
+      "o": [
+        "Because a modem only performs signal modulation/demodulation between ISP media and Ethernet, while a router handles IP addressing, NAT, and local traffic forwarding",
+        "Because modems cannot operate on electricity without a router",
+        "Because routers cannot use RJ45 ports",
+        "Because Ethernet cards do not support IPv4"
+      ],
+      "a": 0,
+      "e": "Separating those functions conceptually clarifies why a home \"Wi-Fi router\" actually integrates modem (for ISP link), router (Layer 3), switch (LAN ports), and WAP (Wi-Fi) roles.",
+      "img": null,
+      "sourceId": "NET/86"
+    },
+    {
+      "q": "Which network topology is generally the easiest to troubleshoot when a single workstation loses connectivity?",
+      "o": [
+        "Bus topology",
+        "Star topology",
+        "Ring topology",
+        "Shared coax line"
+      ],
+      "a": 1,
+      "e": "In a Star topology, every device has its own dedicated link to the central switch, so a faulty cable or NIC isolates only that single host without disrupting the rest of the network.",
+      "img": null,
+      "sourceId": "NET/87"
+    },
+    {
+      "q": "In a Bus topology, what is the major consequence of a break occurring anywhere in the main backbone cable?",
+      "o": [
+        "Only the last computer disconnects",
+        "The entire network segment stops functioning due to loss of continuity and signal reflection",
+        "The network automatically converts into a Star topology",
+        "Data speed doubles"
+      ],
+      "a": 1,
+      "e": "A break in the shared bus backbone acts as an unterminated end, reflecting signals and splitting the segment.",
+      "img": null,
+      "sourceId": "NET/88"
+    },
+    {
+      "q": "Which topology is most fault-tolerant because it provides multiple redundant paths between nodes, even if it is the most expensive to cable?",
+      "o": [
+        "Bus",
+        "Star",
+        "Ring",
+        "Mesh"
+      ],
+      "a": 3,
+      "e": "In a Mesh topology, if one link fails, traffic reroutes immediately via alternate paths.",
+      "img": null,
+      "sourceId": "NET/89"
+    },
+    {
+      "q": "In a standard single Ring topology, how can a fault in one workstation or link be mitigated in enterprise fiber rings like FDDI?",
+      "o": [
+        "Using a terminator resistor",
+        "Using a dual counter-rotating ring so traffic wraps around the failure",
+        "Replacing all switches with hubs",
+        "Using coaxial cable instead of fiber"
+      ],
+      "a": 1,
+      "e": "Dual-ring architectures keep a secondary ring rotating in the opposite direction to provide automatic failover if the primary ring breaks.",
+      "img": null,
+      "sourceId": "NET/90"
+    },
+    {
+      "q": "How many cables connect n peripheral devices to a central hub in a star?",
+      "o": [
+        "n − 1",
+        "n",
+        "n(n − 1)/2",
+        "n + 1"
+      ],
+      "a": 1,
+      "e": "Each device has one cable to the hub.",
+      "img": null,
+      "sourceId": "NET/91"
+    },
+    {
+      "q": "Which topology is created when two different topologies (such as a Star and a Ring) are connected together in a single organization?",
+      "o": [
+        "Linear topology",
+        "Hybrid topology",
+        "Simplex topology",
+        "Point-to-point topology"
+      ],
+      "a": 1,
+      "e": "A Hybrid topology integrates two or more standard topologies to balance cost, scalability, and reliability across different departments.",
+      "img": null,
+      "sourceId": "NET/92"
+    },
+    {
+      "q": "Which protocol is used by a web client to retrieve resources from a server using methods like GET, POST, PUT, and DELETE?",
+      "o": [
+        "FTP",
+        "HTTP / HTTPS",
+        "SMTP",
+        "TELNET"
+      ],
+      "a": 1,
+      "e": "HTTP/HTTPS defines request methods such as GET (retrieve resource), POST (submit data), PUT (replace/update resource), and DELETE (remove resource).",
+      "img": null,
+      "sourceId": "NET/93"
+    },
+    {
+      "q": "What does it mean when HTTP is described as a stateless protocol?",
+      "o": [
+        "It cannot transmit images or videos",
+        "The server does not retain any memory of previous requests from the same client by default; each request is independent",
+        "It works only without TCP",
+        "It encrypts all packets automatically"
+      ],
+      "a": 1,
+      "e": "Because HTTP itself is stateless, web applications rely on cookies, sessions, or tokens to track logged-in users across requests.",
+      "img": null,
+      "sourceId": "NET/94"
+    },
+    {
+      "q": "Which protocol pair is primarily used to retrieve/read incoming emails from a mail server (in contrast to SMTP, which sends emails)?",
+      "o": [
+        "FTP and TELNET",
+        "POP3 (port 110) and IMAP (port 143)",
+        "HTTP and DNS",
+        "DHCP and ARP"
+      ],
+      "a": 1,
+      "e": "POP3 typically downloads mail to a local client, while IMAP synchronizes emails across multiple devices directly on the server.",
+      "img": null,
+      "sourceId": "NET/95"
+    },
+    {
+      "q": "What is the function of ARP (Address Resolution Protocol) in a TCP/IP network?",
+      "o": [
+        "Translating domain names (like google.com) into IP addresses",
+        "Resolving a known IPv4 address into its corresponding physical MAC address on a local network",
+        "Encrypting web traffic with TLS",
+        "Automatically assigning IP addresses to new hosts"
+      ],
+      "a": 1,
+      "e": "When a host knows a destination IP on the same LAN, it broadcasts an ARP request asking who owns that IP so it can build the Ethernet frame with the correct MAC address.",
+      "img": null,
+      "sourceId": "NET/96"
+    },
+    {
+      "q": "Which protocol automatically assigns IP addresses, subnet masks, default gateways, and DNS server addresses to devices joining a network?",
+      "o": [
+        "SMTP",
+        "DHCP (Dynamic Host Configuration Protocol)",
+        "TELNET",
+        "FTP"
+      ],
+      "a": 1,
+      "e": "DHCP uses the DORA process (Discover, Offer, Request, Acknowledge) over UDP ports 67/68 to dynamically configure network clients.",
+      "img": null,
+      "sourceId": "NET/97"
+    },
+    {
+      "q": "What is the purpose of ICMP (Internet Control Message Protocol) in TCP/IP networks?",
+      "o": [
+        "Transferring large video files",
+        "Sending diagnostic, status, and error-reporting messages (such as ping echo requests/replies and \"Destination Unreachable\")",
+        "Hosting interactive web forms",
+        "Managing remote shell logins"
+      ],
+      "a": 1,
+      "e": "ICMP operates alongside IP to provide network diagnostics and error feedback used by tools like ping and traceroute.",
+      "img": null,
+      "sourceId": "NET/98"
+    },
+    {
+      "q": "In FTP, which mode allows the client to initiate both the control connection and the data connection to the server, making it friendlier to client-side firewalls?",
+      "o": [
+        "Active mode",
+        "Passive mode (PASV)",
+        "Simplex mode",
+        "Broadcast mode"
+      ],
+      "a": 1,
+      "e": "In active mode, the server tries to connect back to the client for data transfer, which firewalls often block. In passive mode, the client initiates both connections to the server.",
+      "img": null,
+      "sourceId": "NET/99"
+    },
+    {
+      "q": "Which HTTP status code indicates that a requested resource was not found on the server?",
+      "o": [
+        "200 OK",
+        "301 Moved Permanently",
+        "404 Not Found",
+        "500 Internal Server Error"
+      ],
+      "a": 2,
+      "e": "HTTP status codes are grouped as 2xx (Success), 3xx (Redirection), 4xx (Client Error, e.g., 404 Not Found), and 5xx (Server Error, e.g., 500 Internal Server Error). 25",
+      "img": null,
+      "sourceId": "NET/100"
+    }
+  ]
+}

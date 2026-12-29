@@ -1,0 +1,268 @@
+{
+  "title": "Automata and Compiler Design",
+  "subtitle": "20 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "For Σ = {a, b, c}, how many strings have length two?",
+      "o": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "a": 2,
+      "e": "Three choices per position give 3².",
+      "img": null,
+      "sourceId": "AUTO/1"
+    },
+    {
+      "q": "Which regular expression denotes one or more copies of symbol 1? Here + is positive closure.",
+      "o": [
+        "1*",
+        "1+",
+        "1?",
+        "ε"
+      ],
+      "a": 1,
+      "e": "Positive closure requires at least one copy.",
+      "img": null,
+      "sourceId": "AUTO/2"
+    },
+    {
+      "q": "What is the transition function type for a DFA?",
+      "o": [
+        "Q × Σ → 2^Q",
+        "Q × (Σ ∪ {ε}) → Q",
+        "Q × Σ → Q",
+        "Q × Γ → Q × Γ × {L,R}"
+      ],
+      "a": 2,
+      "e": "Each state and input symbol determine one next state.",
+      "img": null,
+      "sourceId": "AUTO/3"
+    },
+    {
+      "q": "For an n-state NFA, what is the worst-case number of DFA states in subset construction?",
+      "o": [
+        "n",
+        "2n",
+        "n²",
+        "2ⁿ"
+      ],
+      "a": 3,
+      "e": "A DFA state represents a subset of the n states.",
+      "img": null,
+      "sourceId": "AUTO/4"
+    },
+    {
+      "q": "Which statement about NFA and DFA equivalence is correct?",
+      "o": [
+        "NFAs recognize strictly more languages",
+        "DFAs recognize strictly more languages",
+        "Every NFA has an equivalent DFA",
+        "Only DFAs without final states can become NFAs"
+      ],
+      "a": 2,
+      "e": "Subset construction preserves the recognized language.",
+      "img": null,
+      "sourceId": "AUTO/5"
+    },
+    {
+      "q": "What is the ε-closure of q?",
+      "o": [
+        "All unreachable states",
+        "States reachable by zero or more ε moves, including q",
+        "Only states one move away",
+        "Only self-loop states"
+      ],
+      "a": 1,
+      "e": "An empty sequence of moves leaves the machine in q.",
+      "img": null,
+      "sourceId": "AUTO/6"
+    },
+    {
+      "q": "Which language cannot be recognized by a finite automaton?",
+      "o": [
+        "Binary strings ending in 01",
+        "Strings over a,b with an even number of a’s",
+        "aⁿbⁿ for n ≥ 1",
+        "Binary strings containing 110"
+      ],
+      "a": 2,
+      "e": "Matching arbitrary counts requires more than finite memory.",
+      "img": null,
+      "sourceId": "AUTO/7"
+    },
+    {
+      "q": "Which production set is right-linear?",
+      "o": [
+        "S → aS or b",
+        "S → Sa or b",
+        "S → aSb or ε",
+        "S → aS or Sb or ε"
+      ],
+      "a": 0,
+      "e": "A nonterminal on the right side may occur only at the right end.",
+      "img": null,
+      "sourceId": "AUTO/8"
+    },
+    {
+      "q": "What is a lexeme in lexical analysis?",
+      "o": [
+        "Abstract token category",
+        "Actual source characters matching a token pattern",
+        "Root of the syntax tree",
+        "Machine instruction"
+      ],
+      "a": 1,
+      "e": "For instance, count is a lexeme of the identifier token.",
+      "img": null,
+      "sourceId": "AUTO/9"
+    },
+    {
+      "q": "Why place a sentinel at the end of each half of a two-buffer input system?",
+      "o": [
+        "Encrypt tokens",
+        "Combine buffer-end and input-end checking",
+        "Insert semicolons",
+        "Convert regular expressions"
+      ],
+      "a": 1,
+      "e": "Sentinels reduce checks during scanning.",
+      "img": null,
+      "sourceId": "AUTO/10"
+    },
+    {
+      "q": "Which correspondence is standard in compiler design?",
+      "o": [
+        "Lexical analysis — PDA, parsing — finite automata",
+        "Lexical analysis — finite automata, parsing — context-free grammar",
+        "Lexical analysis — Turing machine, parsing — regular expression",
+        "Semantics — finite automata, code generation — grammar"
+      ],
+      "a": 1,
+      "e": "Tokens typically follow regular patterns and parsing handles nested structure.",
+      "img": null,
+      "sourceId": "AUTO/11"
+    },
+    {
+      "q": "Which grammars contain left recursion? I. S → aS or b. II. A → Ba, B → Ab or c. III. E → E + T or T.",
+      "o": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "All three"
+      ],
+      "a": 2,
+      "e": "II returns to A indirectly and III starts directly with E.",
+      "img": null,
+      "sourceId": "AUTO/12"
+    },
+    {
+      "q": "Eliminate immediate left recursion in A → Aα or β. Which replacement is correct?",
+      "o": [
+        "A → αA′, A′ → βA′ or ε",
+        "A → βA′, A′ → αA′ or ε",
+        "A → βA, A → α or ε",
+        "A → A′β, A′ → A′α or ε"
+      ],
+      "a": 1,
+      "e": "β comes first, followed by zero or more copies of α.",
+      "img": null,
+      "sourceId": "AUTO/13"
+    },
+    {
+      "q": "Given S → AB, A → a or ε, B → b or ε, find FIRST(A) and FOLLOW(A).",
+      "o": [
+        "{a}, {b}",
+        "{a, ε}, {b, $}",
+        "{a, ε}, {a}",
+        "{a, ε}, ∅"
+      ],
+      "a": 1,
+      "e": "B can produce b or disappear, so the end marker can also follow A.",
+      "img": null,
+      "sourceId": "AUTO/14"
+    },
+    {
+      "q": "What always belongs to FOLLOW(S) for start symbol S?",
+      "o": [
+        "ε",
+        "A comment symbol",
+        "$ (end marker)",
+        "Kleene star"
+      ],
+      "a": 2,
+      "e": "The input may end after the start symbol.",
+      "img": null,
+      "sourceId": "AUTO/15"
+    },
+    {
+      "q": "Which statement about LR and LL parsing is accurate?",
+      "o": [
+        "LR produces leftmost derivations directly",
+        "LR uses shift-reduce operations and supports left recursion",
+        "LR needs backtracking for all input",
+        "LL(1) is more powerful than CLR(1)"
+      ],
+      "a": 1,
+      "e": "LR constructs a rightmost derivation in reverse.",
+      "img": null,
+      "sourceId": "AUTO/16"
+    },
+    {
+      "q": "Why generate intermediate code?",
+      "o": [
+        "Replace lexical analysis",
+        "Increase symbol table storage",
+        "Separate optimization and retargeting from machine details",
+        "Avoid assembly and linking entirely"
+      ],
+      "a": 2,
+      "e": "The same intermediate representation can serve multiple targets.",
+      "img": null,
+      "sourceId": "AUTO/17"
+    },
+    {
+      "q": "Which three-address sequence correctly evaluates x = a + b * c?",
+      "o": [
+        "x = a + b * c in one instruction",
+        "t1 = a + b, x = t1 * c",
+        "t1 = b * c, x = a + t1",
+        "t1 = b + c, x = a * t1"
+      ],
+      "a": 2,
+      "e": "Multiply before adding, using one operation per instruction.",
+      "img": null,
+      "sourceId": "AUTO/18"
+    },
+    {
+      "q": "Which representation avoids explicit temporaries while allowing instruction reordering via pointers?",
+      "o": [
+        "Quadruples",
+        "Triples",
+        "Indirect triples",
+        "Parse trees"
+      ],
+      "a": 2,
+      "e": "A separate pointer list determines the execution order.",
+      "img": null,
+      "sourceId": "AUTO/19"
+    },
+    {
+      "q": "What optimization moves an unchanged calculation outside a loop?",
+      "o": [
+        "Dead code elimination",
+        "Loop-invariant code motion",
+        "Strength reduction",
+        "Left factoring"
+      ],
+      "a": 1,
+      "e": "An invariant computation can be hoisted when safe.",
+      "img": null,
+      "sourceId": "AUTO/20"
+    }
+  ]
+}

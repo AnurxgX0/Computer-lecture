@@ -1,0 +1,658 @@
+{
+  "title": "Artificial Intelligence — Set 1",
+  "subtitle": "50 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "Which of the following is the primary goal of Artificial Intelligence (AI) in designing an intelligent system?",
+      "o": [
+        "To replace all computer hardware with biological neurons",
+        "To create systems capable of performing tasks that typically require human intelligence",
+        "To exclusively speed up arithmetic calculations in CPUs",
+        "To eliminate the need for any data storage in computing"
+      ],
+      "a": 1,
+      "e": "The primary objective of AI is to build intelligent systems capable of performing tasks such as learning, reasoning, problem-solving, perception, and decision-making—activities that typically require human intelligence.",
+      "img": null,
+      "sourceId": "AI/1"
+    },
+    {
+      "q": "In the history of AI, who proposed the famous test (originally called the \"Imitation Game\") to determine whether a machine can exhibit intelligent behavior equivalent to a human?",
+      "o": [
+        "John McCarthy",
+        "Alan Turing",
+        "Marvin Minsky",
+        "Herbert Simon"
+      ],
+      "a": 1,
+      "e": "Alan Turing proposed the \"Turing Test\" (originally called the Imitation Game) in",
+      "img": null,
+      "sourceId": "AI/2"
+    },
+    {
+      "q": "Which of the following is a widely used application of AI in the healthcare domain? (PYQ Pattern Match)",
+      "o": [
+        "Automated stock trading platforms",
+        "Intelligent traffic signal control",
+        "Medical diagnosis support systems",
+        "Automated compiler optimization"
+      ],
+      "a": 2,
+      "e": "In healthcare, AI is widely used for medical imaging analysis, disease prediction, and medical diagnosis support systems.",
+      "img": null,
+      "sourceId": "AI/3"
+    },
+    {
+      "q": "How does a \"Blind Search\" (Uninformed Search) technique differ from a \"Heuristic Search\" (Informed Search) technique?",
+      "o": [
+        "Blind search uses domain-specific knowledge to estimate the distance to the goal",
+        "Blind search has no additional information about states beyond the problem definition",
+        "Blind search is always faster than heuristic search",
+        "Heuristic search can only be applied to tree structures, not graphs"
+      ],
+      "a": 1,
+      "e": "Blind search techniques (such as BFS and DFS) do not use any heuristic function or domain-specific hints to reach the goal. Heuristic search techniques (such as A* and Best-First Search) use a heuristic function h(n) to prioritize the most promising paths.",
+      "img": null,
+      "sourceId": "AI/4"
+    },
+    {
+      "q": "Which of the following is a major limitation of the standard Hill Climbing search algorithm?",
+      "o": [
+        "It consumes exponential memory to store all visited nodes",
+        "It can get stuck in a local maximum, plateau, or ridge",
+        "It cannot operate on continuous state spaces",
+        "It always guarantees finding the global optimum"
+      ],
+      "a": 1,
+      "e": "Hill climbing is a greedy local search algorithm that only looks for a better neighboring state. Because of this, it can easily get trapped at a local maximum, plateau (a flat region), or ridge, missing the global optimum.",
+      "img": null,
+      "sourceId": "AI/5"
+    },
+    {
+      "q": "In Best-First Search, how is the next node to be expanded chosen from the open list?",
+      "o": [
+        "The node that was added most recently (LIFO)",
+        "The node that was added earliest (FIFO)",
+        "The node that appears most promising according to a heuristic evaluation function",
+        "The node with the highest depth in the search tree"
+      ],
+      "a": 2,
+      "e": "Best-First Search maintains a priority queue (OPEN list) and expands the node that appears most promising (lowest cost/highest value) according to a heuristic evaluation function f(n).",
+      "img": null,
+      "sourceId": "AI/6"
+    },
+    {
+      "q": "What is the primary purpose of Alpha-Beta Pruning in the Minimax search algorithm for game playing?",
+      "o": [
+        "To change the final minimax value of the root node to a better score",
+        "To reduce the number of nodes evaluated in the search tree without affecting the final decision",
+        "To convert a two-player game into a single-player puzzle",
+        "To allow the AI to make random moves when stuck"
+      ],
+      "a": 1,
+      "e": "Alpha-Beta pruning cuts off (prunes) branches in the search tree that cannot influence the final minimax decision. This reduces time complexity while keeping the final value of the root node identical to standard Minimax.",
+      "img": null,
+      "sourceId": "AI/7"
+    },
+    {
+      "q": "Which statement correctly distinguishes between Procedural Knowledge and Declarative Knowledge?",
+      "o": [
+        "Procedural knowledge describes what is true, while declarative knowledge describes how to do something",
+        "Procedural knowledge describes how to perform a task, while declarative knowledge describes what facts and rules are true",
+        "Both are identical terms used for database indexing",
+        "Declarative knowledge can only be stored as C++ functions"
+      ],
+      "a": 1,
+      "e": "Declarative knowledge represents facts, concepts, and relationships (\"what\" is true, e.g., \"Shimla is the capital of Himachal Pradesh\"). Procedural knowledge represents rules, algorithms, and steps (\"how\" to perform a task).",
+      "img": null,
+      "sourceId": "AI/8"
+    },
+    {
+      "q": "In predicate logic, what do ∀ and ∃ mean respectively?",
+      "o": [
+        "At least one, all",
+        "For all, there exists at least one",
+        "Both negate a proposition",
+        "Both define arithmetic operators"
+      ],
+      "a": 1,
+      "e": "∀ applies to every element. ∃ requires at least one witness.",
+      "img": null,
+      "sourceId": "AI/9"
+    },
+    {
+      "q": "In a rule-based system using Forward Reasoning (Chaining), what is the purpose of \"Conflict Resolution\"?",
+      "o": [
+        "To delete the entire knowledge base when a contradiction occurs",
+        "To decide which rule to fire first when multiple rules are applicable at the same time",
+        "To convert predicate logic into propositional calculus",
+        "To prevent the user from entering input facts"
+      ],
+      "a": 1,
+      "e": "In forward chaining, when the condition (IF-part) of multiple rules matches the current facts, they form a conflict set. Conflict resolution strategies (such as specificity, recency, or priority) determine which rule will fire first.",
+      "img": null,
+      "sourceId": "AI/10"
+    },
+    {
+      "q": "Which of the following is an example of Structured Knowledge Representation?",
+      "o": [
+        "Simple text file without formatting",
+        "Semantic Networks and Frames",
+        "Bubble Sort array",
+        "Assembly language opcodes"
+      ],
+      "a": 1,
+      "e": "Semantic Networks (nodes and edges), Frames (slots and fillers), and Scripts are structured knowledge representation techniques used to logically organize objects and their relationships (such as is-a and has-a).",
+      "img": null,
+      "sourceId": "AI/11"
+    },
+    {
+      "q": "What characterizes a Hopfield network?",
+      "o": [
+        "Feedforward with no feedback",
+        "Symmetric recurrent network for associative memory",
+        "Requires 100 hidden layers",
+        "Sorts arrays"
+      ],
+      "a": 1,
+      "e": "Feedback lets the network settle into a stored pattern.",
+      "img": null,
+      "sourceId": "AI/12"
+    },
+    {
+      "q": "Why is a Multilayer Perceptron (MLP) more powerful than a Single-Layer Perceptron?",
+      "o": [
+        "A single-layer perceptron can solve only linearly separable problems, whereas an MLP with non-linear activation functions can solve non-linearly separable problems (like XOR)",
+        "An MLP does not require any weights or biases",
+        "A single-layer perceptron cannot take more than one input",
+        "An MLP completely eliminates the need for training data"
+      ],
+      "a": 0,
+      "e": "A single-layer perceptron can only classify linearly separable problems (like AND and OR gates) and cannot solve non-linear problems like XOR. An MLP uses hidden layers and non-linear activation functions (such as Sigmoid or ReLU) to learn complex non-linear patterns.",
+      "img": null,
+      "sourceId": "AI/13"
+    },
+    {
+      "q": "What is the typical cycle of a genetic algorithm?",
+      "o": [
+        "Mutation → Selection → Crossover → Fitness",
+        "Initialization → Fitness evaluation → Selection → Crossover → Mutation",
+        "Compilation → Linking → Loading → Execution",
+        "Crossover → Deletion → Insertion → Sorting"
+      ],
+      "a": 1,
+      "e": "Evaluate the population, choose parents and generate varied offspring.",
+      "img": null,
+      "sourceId": "AI/14"
+    },
+    {
+      "q": "What is a common problem associated with Genetic Algorithms during optimization?",
+      "o": [
+        "Premature convergence to a local optimum due to loss of population diversity",
+        "Complete inability to handle parallel search spaces",
+        "Guaranteed zero computation time",
+        "Requirement that the objective function must always be differentiable"
+      ],
+      "a": 0,
+      "e": "In a Genetic Algorithm, if population diversity is lost too quickly, the algorithm can settle on a sub-optimal solution before reaching the global optimum—a problem known as premature convergence.",
+      "img": null,
+      "sourceId": "AI/15"
+    },
+    {
+      "q": "In an Expert System, which component is responsible for applying logical rules to the knowledge base to deduce new facts or reach a conclusion?",
+      "o": [
+        "User Interface",
+        "Inference Engine",
+        "Knowledge Acquisition Module",
+        "Lexical Analyzer"
+      ],
+      "a": 1,
+      "e": "The Inference Engine is considered the \"brain\" of an Expert System. It applies reasoning strategies (Forward or Backward Chaining) to the rules and facts stored in the Knowledge Base to draw conclusions.",
+      "img": null,
+      "sourceId": "AI/16"
+    },
+    {
+      "q": "Which chaining strategy is \"Goal-Driven,\" starting from a hypothesis and working backward to see if the available facts support it?",
+      "o": [
+        "Forward Chaining",
+        "Backward Chaining",
+        "Hill Climbing",
+        "Breadth-First Chaining"
+      ],
+      "a": 1,
+      "e": "Forward chaining is data-driven (moving from facts to a conclusion). Backward chaining is goal-driven—it starts with a hypothesis/goal and works backward to check whether the supporting facts exist.",
+      "img": null,
+      "sourceId": "AI/17"
+    },
+    {
+      "q": "Which of the following best describes \"Knowledge Engineering\" in the context of building an Expert System?",
+      "o": [
+        "Writing device drivers for computer keyboards",
+        "The process of extracting, structuring, and encoding domain knowledge from human experts into a computer-usable form",
+        "Increasing the clock speed of a multicore processor",
+        "Designing web page layouts using CSS"
+      ],
+      "a": 1,
+      "e": "Knowledge Engineering is the discipline in which knowledge engineers gather expertise from human domain experts and encode it into rules, frames, or logic within an Expert System's Knowledge Base.",
+      "img": null,
+      "sourceId": "AI/18"
+    },
+    {
+      "q": "In Natural Language Processing (NLP), what is the primary difference between Syntactic Analysis and Semantic Analysis?",
+      "o": [
+        "Syntactic analysis checks grammatical structure, while semantic analysis determines the actual meaning of the sentence",
+        "Syntactic analysis translates audio to text, while semantic analysis compresses images",
+        "Semantic analysis only checks spelling, while syntactic analysis extracts database keys",
+        "Both perform the exact same task of tokenizing characters"
+      ],
+      "a": 0,
+      "e": "Syntactic analysis (Parsing) verifies whether a sentence is structurally valid according to grammatical rules. Semantic analysis determines the logical/real-world meaning of the sentence (for example, \"Colorless green ideas sleep furiously\" is syntactically valid but semantically meaningless).",
+      "img": null,
+      "sourceId": "AI/19"
+    },
+    {
+      "q": "How does Top-Down Parsing differ from Bottom-Up Parsing in language parsing?",
+      "o": [
+        "Top-down parsing starts from the input tokens and builds up to the start symbol; bottom-up starts from the start symbol",
+        "Top-down parsing starts from the Start Symbol (S) and derives the input string, whereas bottom-up parsing starts from the input tokens and reduces them to the Start Symbol (S)",
+        "Top-down parsing cannot be used for Context-Free Grammars",
+        "Bottom-up parsing only works on binary numbers"
+      ],
+      "a": 1,
+      "e": "Top-down parsing starts at the root (Start Symbol S) and expands down to the leaves (input tokens). Bottom-up parsing starts at the leaves (input tokens) and uses reductions to work up to the root (Start Symbol S).",
+      "img": null,
+      "sourceId": "AI/20"
+    },
+    {
+      "q": "In which year and conference was the term \"Artificial Intelligence\" officially coined?",
+      "o": [
+        "1950, London Conference",
+        "1956, Dartmouth Conference",
+        "1965, MIT Symposium",
+        "1974, Stanford AI Workshop"
+      ],
+      "a": 1,
+      "e": "John McCarthy coined the term \"Artificial Intelligence\" in 1956 during the Dartmouth Summer Research Project on Artificial Intelligence, which is widely considered the birthplace of AI as a field.",
+      "img": null,
+      "sourceId": "AI/21"
+    },
+    {
+      "q": "What is an \"Intelligent Agent\" in AI?",
+      "o": [
+        "A human programmer who writes C++ code",
+        "Anything that perceives its environment through sensors and acts upon that environment through actuators",
+        "A passive database that only stores static tables",
+        "A compiler that converts source code into bytecode"
+      ],
+      "a": 1,
+      "e": "In AI, an agent perceives its environment via sensors (e.g., cameras, microphones, keyboard input) and acts on it via actuators (e.g., motors, screen output, network packets) to achieve specific goals.",
+      "img": null,
+      "sourceId": "AI/22"
+    },
+    {
+      "q": "Which type of AI agent chooses its actions based solely on the current percept, ignoring the rest of the percept history?",
+      "o": [
+        "Model-based reflex agent",
+        "Simple reflex agent",
+        "Goal-based agent",
+        "Utility-based agent"
+      ],
+      "a": 1,
+      "e": "A simple reflex agent works on condition-action rules (if-then rules) using only the current percept. It has no internal memory of past states.",
+      "img": null,
+      "sourceId": "AI/23"
+    },
+    {
+      "q": "Which of the following is considered a \"Weak AI\" (Narrow AI) system?",
+      "o": [
+        "A hypothetical machine with human-level consciousness across all domains",
+        "A voice assistant like Siri or a chess-playing program",
+        "A self-aware robot capable of feeling emotions",
+        "An AI that can perform every intellectual task a human can"
+      ],
+      "a": 1,
+      "e": "Weak AI (Narrow AI) is designed and trained for a specific, limited task (such as speech recognition, chess, or image classification). Strong AI (General AI) refers to theoretical systems with broad human-like intelligence.",
+      "img": null,
+      "sourceId": "AI/24"
+    },
+    {
+      "q": "Which period in the history of AI is known as the \"AI Winter\"?",
+      "o": [
+        "A phase of rapid breakthroughs in deep learning",
+        "Periods of reduced funding and diminished interest in AI research due to unmet expectations",
+        "The decade when the first personal computers were sold",
+        "The time when the Turing Test was first published"
+      ],
+      "a": 1,
+      "e": "\"AI Winters\" occurred (notably in the mid-1970s and late 1980s) when funding and enthusiasm dropped because early AI systems failed to deliver on overly optimistic promises.",
+      "img": null,
+      "sourceId": "AI/25"
+    },
+    {
+      "q": "Which environment property describes a game like Chess, where the entire state of the board is visible to the agent at all times?",
+      "o": [
+        "Partially observable",
+        "Fully observable",
+        "Stochastic",
+        "Continuous"
+      ],
+      "a": 1,
+      "e": "An environment is fully observable if the agent's sensors give it complete access to the state of the environment at each point in time, as in Chess.",
+      "img": null,
+      "sourceId": "AI/26"
+    },
+    {
+      "q": "What distinguishes a \"Utility-Based Agent\" from a \"Goal-Based Agent\"?",
+      "o": [
+        "A utility-based agent has no sensors",
+        "A utility-based agent uses a utility function to measure how \"good\" or desirable a state is, especially when trade-offs exist",
+        "A goal-based agent only works in random environments",
+        "A utility-based agent ignores all goals and acts randomly"
+      ],
+      "a": 1,
+      "e": "Goal-based agents only distinguish between goal and non-goal states. Utility-based agents assign a numerical happiness/utility score to states so they can choose the best path among multiple valid goal states (e.g., shortest vs. safest route).",
+      "img": null,
+      "sourceId": "AI/27"
+    },
+    {
+      "q": "Which of the following is NOT typically classified as an application of AI?",
+      "o": [
+        "Autonomous driving systems",
+        "Spam email filtering",
+        "Basic manual arithmetic on an abacus",
+        "Speech-to-text transcription"
+      ],
+      "a": 2,
+      "e": "AI applications involve automated perception, learning, reasoning, or prediction (autonomous vehicles, spam filters, speech recognition). Using a manual abacus involves no AI.",
+      "img": null,
+      "sourceId": "AI/28"
+    },
+    {
+      "q": "The \"Chinese Room Argument,\" proposed by John Searle, was designed to argue against which concept?",
+      "o": [
+        "Weak AI",
+        "Strong AI (that a computer running a program can actually possess a mind and understanding)",
+        "Machine Learning",
+        "Expert Systems"
+      ],
+      "a": 1,
+      "e": "Searle argued that a computer manipulating symbols according to syntactic rules (like a person following a rulebook in a room with Chinese characters) does not truly \"understand\" semantics or have genuine consciousness.",
+      "img": null,
+      "sourceId": "AI/29"
+    },
+    {
+      "q": "In AI, what is the PEAS framework used for?",
+      "o": [
+        "Designing CPU registers",
+        "Specifying the task environment of an intelligent agent (Performance measure, Environment, Actuators, Sensors)",
+        "Measuring database normalization levels",
+        "Encrypting network packets"
+      ],
+      "a": 1,
+      "e": "PEAS stands for Performance measure, Environment, Actuators, and Sensors—the four components used to define an agent's task environment.",
+      "img": null,
+      "sourceId": "AI/30"
+    },
+    {
+      "q": "Which uninformed (blind) search strategy uses a FIFO (First-In, First-Out) queue to explore nodes level by level?",
+      "o": [
+        "Depth-First Search (DFS)",
+        "Breadth-First Search (BFS)",
+        "Depth-Limited Search",
+        "Hill Climbing"
+      ],
+      "a": 1,
+      "e": "BFS explores all nodes at the current depth before moving to the next depth level, which is naturally implemented using a FIFO queue.",
+      "img": null,
+      "sourceId": "AI/31"
+    },
+    {
+      "q": "Which uninformed search uses a LIFO stack and O(bm) space for branching factor b and depth m?",
+      "o": [
+        "Breadth-first search",
+        "Uniform-cost search",
+        "Depth-first search",
+        "Best-first search"
+      ],
+      "a": 2,
+      "e": "DFS explores the deepest pending node first.",
+      "img": null,
+      "sourceId": "AI/32"
+    },
+    {
+      "q": "What is the main advantage of Iterative Deepening Depth-First Search (IDDFS)?",
+      "o": [
+        "It uses a heuristic function to skip levels",
+        "It combines the low memory usage of DFS with the completeness and optimality (for unit step costs) of BFS",
+        "It never visits any node more than once",
+        "It works only on weighted graphs"
+      ],
+      "a": 1,
+      "e": "IDDFS runs DFS repeatedly with increasing depth limits (0, 1, 2, ...). It avoids DFS's infinite-path trap and BFS's exponential memory consumption.",
+      "img": null,
+      "sourceId": "AI/33"
+    },
+    {
+      "q": "What does f(n) = g(n) + h(n) represent in A*?",
+      "o": [
+        "Actual cost so far plus estimated cost to goal",
+        "Only actual cost",
+        "Two random weights",
+        "Edge count"
+      ],
+      "a": 0,
+      "e": "g is the known path cost and h estimates the remaining cost.",
+      "img": null,
+      "sourceId": "AI/34"
+    },
+    {
+      "q": "When is a heuristic admissible?",
+      "o": [
+        "Always overestimates",
+        "Never overestimates the true remaining cost",
+        "Always negative",
+        "Returns zero for every non-goal state only"
+      ],
+      "a": 1,
+      "e": "An admissible h satisfies h(n) ≤ h*(n).",
+      "img": null,
+      "sourceId": "AI/35"
+    },
+    {
+      "q": "What evaluation does A* use if g(n) is set to zero everywhere?",
+      "o": [
+        "Uniform-cost evaluation",
+        "Pure heuristic evaluation f(n) = h(n)",
+        "Breadth-first order",
+        "Depth-first order"
+      ],
+      "a": 1,
+      "e": "Only the heuristic remains, giving greedy best-first search.",
+      "img": null,
+      "sourceId": "AI/36"
+    },
+    {
+      "q": "In the \"Generate-and-Test\" search strategy, what is the role of the \"Tester\"?",
+      "o": [
+        "To create all possible candidate solutions randomly",
+        "To evaluate each generated candidate solution and check if it is the goal state",
+        "To prune the game tree using alpha and beta bounds",
+        "To train a neural network using backpropagation"
+      ],
+      "a": 1,
+      "e": "Generate-and-Test has two modules: a Generator that proposes candidate solutions, and a Tester that checks whether each candidate satisfies the goal criteria.",
+      "img": null,
+      "sourceId": "AI/37"
+    },
+    {
+      "q": "Which problem in Hill Climbing occurs when a flat region of the search space gives all neighboring states the same evaluation value?",
+      "o": [
+        "Local maximum",
+        "Plateau",
+        "Ridge",
+        "Deadlock"
+      ],
+      "a": 1,
+      "e": "A plateau is a flat area of the state-space landscape where neighboring states have identical heuristic values, making it impossible for standard hill climbing to determine which direction to move.",
+      "img": null,
+      "sourceId": "AI/38"
+    },
+    {
+      "q": "Which technique modifies Hill Climbing to allow occasional \"downhill\" (worse) moves to escape local maxima?",
+      "o": [
+        "Depth-First Search",
+        "Simulated Annealing",
+        "Breadth-First Search",
+        "Minimax Search"
+      ],
+      "a": 1,
+      "e": "Simulated Annealing borrows from metallurgy: it accepts worse moves with a probability that decreases as a \"temperature\" parameter cools down, helping escape local maxima.",
+      "img": null,
+      "sourceId": "AI/39"
+    },
+    {
+      "q": "What is the key assumption of the Minimax algorithm in two-player zero-sum games?",
+      "o": [
+        "Both players make random moves",
+        "The opponent (MIN) plays optimally to minimize MAX's score, while MAX plays optimally to maximize its own score",
+        "The game always ends in a draw",
+        "Only one player can move at a time for the entire game"
+      ],
+      "a": 1,
+      "e": "Minimax assumes a rational, optimal opponent. MAX tries to pick the move that maximizes the utility, assuming MIN will respond with the move that minimizes it.",
+      "img": null,
+      "sourceId": "AI/40"
+    },
+    {
+      "q": "What do α and β track in alpha-beta pruning?",
+      "o": [
+        "MIN’s lowest and MAX’s highest choices respectively",
+        "Best lower bound for MAX and upper bound for MIN",
+        "Search depth",
+        "Branching factor"
+      ],
+      "a": 1,
+      "e": "MAX raises α and MIN lowers β.",
+      "img": null,
+      "sourceId": "AI/41"
+    },
+    {
+      "q": "With ideal ordering, what is the best-case time complexity of alpha-beta pruning for branching factor b and even depth d?",
+      "o": [
+        "O(bᵈ)",
+        "O(b^(d/2))",
+        "O(dᵇ)",
+        "O(bd)"
+      ],
+      "a": 1,
+      "e": "Optimal move ordering approximately halves the exponent.",
+      "img": null,
+      "sourceId": "AI/42"
+    },
+    {
+      "q": "Which condition triggers an alpha-beta cutoff?",
+      "o": [
+        "α < β",
+        "α ≥ β",
+        "α = 0",
+        "β = ∞"
+      ],
+      "a": 1,
+      "e": "The branch can no longer improve the ancestor’s choice.",
+      "img": null,
+      "sourceId": "AI/43"
+    },
+    {
+      "q": "Which search technique maintains a list of k best states in parallel rather than just one current state?",
+      "o": [
+        "Simple Hill Climbing",
+        "Local Beam Search",
+        "Depth-First Search",
+        "Binary Search"
+      ],
+      "a": 1,
+      "e": "Local Beam Search keeps track of k states simultaneously. At each step, it generates all successors of all k states and selects the best k successors from the combined pool.",
+      "img": null,
+      "sourceId": "AI/44"
+    },
+    {
+      "q": "In Uniform Cost Search (UCS), how are nodes prioritized in the frontier?",
+      "o": [
+        "By the lowest path cost g(n) from the start node",
+        "By the highest depth in the tree",
+        "By the heuristic estimate h(n) only",
+        "Alphabetically by node name"
+      ],
+      "a": 0,
+      "e": "UCS expands the node with the lowest cumulative path cost g(n) from the start state, guaranteeing an optimal solution when all step costs are positive.",
+      "img": null,
+      "sourceId": "AI/45"
+    },
+    {
+      "q": "Which connective expresses “If P, then Q”?",
+      "o": [
+        "P ∧ Q",
+        "P ∨ Q",
+        "P → Q",
+        "P ↔ Q"
+      ],
+      "a": 2,
+      "e": "Implication is false only when P is true and Q is false.",
+      "img": null,
+      "sourceId": "AI/46"
+    },
+    {
+      "q": "A formula true under every truth assignment is called what?",
+      "o": [
+        "Contradiction",
+        "Tautology",
+        "Contingency",
+        "Literal"
+      ],
+      "a": 1,
+      "e": "For example, P ∨ ¬P is always true.",
+      "img": null,
+      "sourceId": "AI/47"
+    },
+    {
+      "q": "Why is first-order predicate logic more expressive than propositional logic?",
+      "o": [
+        "Only uses AND and OR",
+        "Models objects, properties, relations, functions and quantifiers",
+        "Propositional logic is only used in hardware",
+        "Requires no syntax"
+      ],
+      "a": 1,
+      "e": "Quantifiers make general statements about objects possible.",
+      "img": null,
+      "sourceId": "AI/48"
+    },
+    {
+      "q": "Which is a well-formed propositional formula?",
+      "o": [
+        "P ∧ ∨ Q",
+        "→ P",
+        "(P ∧ Q) → ¬R",
+        "P ( )"
+      ],
+      "a": 2,
+      "e": "Each binary connective has two operands and negation has one.",
+      "img": null,
+      "sourceId": "AI/49"
+    },
+    {
+      "q": "What is the negation of ∀x P(x)?",
+      "o": [
+        "∀x ¬P(x)",
+        "∃x ¬P(x)",
+        "¬∃x P(x)",
+        "∃x P(x)"
+      ],
+      "a": 1,
+      "e": "A single counterexample disproves a universal claim.",
+      "img": null,
+      "sourceId": "AI/50"
+    }
+  ]
+}

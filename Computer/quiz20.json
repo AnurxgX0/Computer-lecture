@@ -1,0 +1,203 @@
+{
+  "title": "Object-Oriented Programming",
+  "subtitle": "15 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "(Encapsulation — Scenario)\n    Which statement best shows encapsulation in OOP?",
+      "o": [
+        "A class hides internal fields and exposes validated methods to modify them",
+        "A class automatically compiles without type checking",
+        "A subclass replaces all parent methods with static blocks",
+        "A program stores all variables in global memory"
+      ],
+      "a": 0,
+      "e": "Encapsulation pairs state with controlled access/validation.",
+      "img": null,
+      "sourceId": "OOP/1"
+    },
+    {
+      "q": "(Abstraction — Scenario)\n    A PaymentGateway exposes pay(amount) while hiding encryption, retries, and bank APIs.\n    Which pillar is primarily illustrated?",
+      "o": [
+        "Encapsulation",
+        "Abstraction",
+        "Multiple inheritance",
+        "Operator overloading"
+      ],
+      "a": 1,
+      "e": "Hiding complex internals behind a simple pay() contract is abstraction.",
+      "img": null,
+      "sourceId": "OOP/2"
+    },
+    {
+      "q": "(Encapsulation vs. Abstraction)\n    What is the sharpest exam distinction between abstraction and encapsulation?",
+      "o": [
+        "Abstraction is runtime; encapsulation is compile-time",
+        "Abstraction focuses on interface/hiding complexity; encapsulation focuses on bundling & access restriction",
+        "Encapsulation forbids constructors; abstraction forbids destructors",
+        "There is no difference in C++ or Java"
+      ],
+      "a": 1,
+      "e": "Interface/complexity hiding vs. bundling & visibility control.",
+      "img": null,
+      "sourceId": "OOP/3"
+    },
+    {
+      "q": "(Inheritance — Relationship)\n    Which relationship best models OOP inheritance?",
+      "o": [
+        "Has-a only",
+        "Is-a",
+        "Uses-a temporary variable",
+        "Deletes-a"
+      ],
+      "a": 1,
+      "e": "Inheritance models an is-a hierarchy.",
+      "img": null,
+      "sourceId": "OOP/4"
+    },
+    {
+      "q": "(Inheritance — Access Mode)\n    In C++, if class Sub : private Base, what happens to Base's public members inside Sub?",
+      "o": [
+        "Remain public to outside callers",
+        "Become private inside Sub",
+        "Become virtual",
+        "Cause a linker error automatically"
+      ],
+      "a": 1,
+      "e": "private inheritance demotes inherited public/protected members to private in the derived class.",
+      "img": null,
+      "sourceId": "OOP/5"
+    },
+    {
+      "q": "(Inheritance — Diamond Problem)\n    In C++ multiple inheritance, when does the diamond problem arise?",
+      "o": [
+        "When a class has two constructors",
+        "When two base classes share a common ancestor and a derived class inherits both without virtual base sharing",
+        "When a private field is accessed inside its own class",
+        "When an if condition is false"
+      ],
+      "a": 1,
+      "e": "Duplicate subobjects of the shared ancestor cause ambiguity without virtual inheritance.",
+      "img": null,
+      "sourceId": "OOP/6"
+    },
+    {
+      "q": "(Inheritance — Java Trap)\nWhich statement is accurate regarding Java inheritance?",
+      "o": [
+        "Java allows multiple inheritance of concrete classes",
+        "Java supports single class inheritance and multiple interface implementation",
+        "Java private members are inherited as protected",
+        "Java has no concept of super"
+      ],
+      "a": 1,
+      "e": "Single class inheritance + multiple interfaces is standard Java.",
+      "img": null,
+      "sourceId": "OOP/7"
+    },
+    {
+      "q": "(Polymorphism — Compile-Time)\nWhich of the following is an example of compile-time polymorphism?",
+      "o": [
+        "Virtual function dispatch via base pointer",
+        "Function overloading with distinct parameter lists",
+        "Dynamic instanceof branching at runtime",
+        "Garbage collection finalization"
+      ],
+      "a": 1,
+      "e": "Overloading resolves during compilation.",
+      "img": null,
+      "sourceId": "OOP/8"
+    },
+    {
+      "q": "(Polymorphism — Runtime)\nIn C++, what is required for Base* p = new Derived(); p->show(); to invoke Derived::show()?",
+      "o": [
+        "show() must be static in Base",
+        "show() must be virtual in Base (and overridden in Derived)",
+        "Derived must be declared final",
+        "p must be cast to void*"
+      ],
+      "a": 1,
+      "e": "Runtime dispatch in C++ relies on virtual member functions.",
+      "img": null,
+      "sourceId": "OOP/9"
+    },
+    {
+      "q": "(Polymorphism — Destructor Trap)\nWhat happens if Base* p = new Derived(); delete p; runs when ~Base() is not virtual?",
+      "o": [
+        "Compiler converts delete into a no-op",
+        "Undefined behavior / potential resource leak because ~Derived() may be skipped",
+        "Derived automatically becomes abstract",
+        "Only main() exits early"
+      ],
+      "a": 1,
+      "e": "Non-virtual base destructors break polymorphic cleanup on delete.",
+      "img": null,
+      "sourceId": "OOP/10"
+    },
+    {
+      "q": "(Polymorphism — Slicing)\nWhat is object slicing in C++?",
+      "o": [
+        "Splitting an array into two const pointers",
+        "Copying a derived object by value into a base object, losing derived-specific fields",
+        "Overloading operator[] for 2D matrices",
+        "Inlining a recursive function"
+      ],
+      "a": 1,
+      "e": "Value-copying into a base object truncates derived parts.",
+      "img": null,
+      "sourceId": "OOP/11"
+    },
+    {
+      "q": "(Abstraction — Abstract Class)\nWhich statement about an abstract class is true?",
+      "o": [
+        "You can directly instantiate it with new in standard OOP rules",
+        "It can define a contract (and optional shared helpers) while leaving required methods for subclasses",
+        "It disables inheritance",
+        "All its methods must be private"
+      ],
+      "a": 1,
+      "e": "Abstract classes frame contracts and optional shared logic.",
+      "img": null,
+      "sourceId": "OOP/12"
+    },
+    {
+      "q": "(Polymorphism — Overloading Rule)\nIn C++ / Java, can two functions in the same scope be overloaded solely by changing their\nreturn type?",
+      "o": [
+        "Yes, in both languages",
+        "No, parameter lists must differ sufficiently to resolve calls unambiguously",
+        "Yes, only for virtual destructors",
+        "Only when const is removed from main"
+      ],
+      "a": 1,
+      "e": "Return type alone does not disambiguate overloaded calls.",
+      "img": null,
+      "sourceId": "OOP/13"
+    },
+    {
+      "q": "(Encapsulation — Getter/Setter)\nWhy do developers often prefer methods like setAge(int a) over a public age field?",
+      "o": [
+        "To allow validation and keep invariants intact",
+        "To bypass memory allocation",
+        "To force runtime polymorphism",
+        "To turn classes into structs"
+      ],
+      "a": 0,
+      "e": "Encapsulated setters enforce domain rules (e.g., non-negative age).",
+      "img": null,
+      "sourceId": "OOP/14"
+    },
+    {
+      "q": "(Mixed OOP — Distractor Check)\nWhich pair is correctly matched?",
+      "o": [
+        "Encapsulation — Multiple inheritance resolution",
+        "Abstraction — Interface/contract hiding internal mechanics",
+        "Polymorphism — sizeof of a char[] literal",
+        "Inheritance — Replacing switch with goto"
+      ],
+      "a": 1,
+      "e": "Abstraction directly maps to exposing contracts while hiding mechanics.",
+      "img": null,
+      "sourceId": "OOP/15"
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "title": "Operating Systems — Set 1",
+  "subtitle": "50 questions · Computer Science",
+  "section": "Computer",
+  "section_title": "Computer",
+  "questions": [
+    {
+      "q": "What is the primary function of system software such as an Operating System? (PYQ Pattern Match)",
+      "o": [
+        "To create graphics and multimedia presentations",
+        "To connect directly to web servers and browse websites",
+        "To manage hardware resources and provide a platform for running application software",
+        "To perform specific user tasks such as word processing"
+      ],
+      "a": 2,
+      "e": "An OS acts as an intermediary between computer hardware and users/applications, managing CPU, memory, storage, and I/O devices while providing services for application programs.",
+      "img": null,
+      "sourceId": "OS/1"
+    },
+    {
+      "q": "Which type of operating system executes similar jobs grouped together in batches without direct user interaction during execution?",
+      "o": [
+        "Time-sharing OS",
+        "Batch OS",
+        "Real-Time OS",
+        "Distributed OS"
+      ],
+      "a": 1,
+      "e": "In a Batch OS, an operator groups jobs with similar requirements into batches and runs them sequentially, minimizing setup overhead but offering no interactive feedback.",
+      "img": null,
+      "sourceId": "OS/2"
+    },
+    {
+      "q": "What is the main objective of Multiprogramming?",
+      "o": [
+        "To give each user a tiny fixed time quantum for interactive response",
+        "To keep multiple jobs in main memory simultaneously so the CPU always has a job to execute whenever one waits for I/O",
+        "To connect multiple computers over a network",
+        "To run a single program across 10 CPUs"
+      ],
+      "a": 1,
+      "e": "Multiprogramming increases CPU utilization by switching the CPU to another ready job in memory whenever the running job blocks for I/O.",
+      "img": null,
+      "sourceId": "OS/3"
+    },
+    {
+      "q": "How does Time-Sharing (Multitasking) differ from basic Multiprogramming?",
+      "o": [
+        "Time-sharing does not allow more than one program in memory",
+        "Time-sharing extends multiprogramming by switching the CPU among jobs frequently (using short time slices) so users can interact with each program smoothly",
+        "Multiprogramming requires multiple physical CPUs; time-sharing uses only one",
+        "Time-sharing eliminates the need for CPU scheduling"
+      ],
+      "a": 1,
+      "e": "Multiprogramming maximizes CPU utilization; Time-sharing minimizes response time so multiple users or tasks appear to run concurrently.",
+      "img": null,
+      "sourceId": "OS/4"
+    },
+    {
+      "q": "Which operating system feature uses two or more physical CPUs (or cores) within a single computer system to execute multiple instructions truly in parallel?",
+      "o": [
+        "Batch processing",
+        "Multiprocessing",
+        "Spooling",
+        "Swapping"
+      ],
+      "a": 1,
+      "e": "Multiprocessing enables true hardware parallelism, improving throughput and reliability (graceful degradation if one CPU fails).",
+      "img": null,
+      "sourceId": "OS/5"
+    },
+    {
+      "q": "What is the key difference between Symmetric Multiprocessing (SMP) and Asymmetric Multiprocessing (AMP)?",
+      "o": [
+        "In SMP, each processor runs an identical copy of the OS and shares tasks equally; in AMP, one master processor controls the system and assigns work to slave processors",
+        "SMP cannot share memory; AMP shares memory",
+        "AMP is used exclusively in modern multi-core laptops",
+        "Both terms describe single-core systems"
+      ],
+      "a": 0,
+      "e": "Most modern operating systems (Linux, Windows, macOS) use SMP for load balancing across cores.",
+      "img": null,
+      "sourceId": "OS/6"
+    },
+    {
+      "q": "Which statement best describes a Distributed Operating System?",
+      "o": [
+        "A single CPU running multiple virtual machines offline",
+        "A system managing a collection of physically separate, independent computers connected via a network so they appear to users as a single unified system",
+        "An OS designed solely for standalone calculators",
+        "A BIOS firmware stored in ROM"
+      ],
+      "a": 1,
+      "e": "Distributed OS provides transparency (location, access, concurrency) while enabling resource sharing, scalability, and fault tolerance across nodes.",
+      "img": null,
+      "sourceId": "OS/7"
+    },
+    {
+      "q": "In a Hard Real-Time Operating System (e.g., pacemaker or aircraft flight control), what happens if a critical task misses its deadline?",
+      "o": [
+        "It is simply queued for tomorrow",
+        "It is considered a total system failure with potentially catastrophic consequences",
+        "The CPU lowers its clock speed",
+        "The task is converted to a background batch job"
+      ],
+      "a": 1,
+      "e": "Hard RTOS enforces strict, deterministic deadlines. Soft RTOS (e.g., video streaming) degrades gracefully if a deadline is occasionally missed.",
+      "img": null,
+      "sourceId": "OS/8"
+    },
+    {
+      "q": "What is the role of the Kernel in an operating system?",
+      "o": [
+        "The graphical wallpaper displayed on the desktop",
+        "The core component that remains resident in memory, managing CPU, memory, interrupts, and hardware access in privileged mode",
+        "A web browser extension",
+        "An optional text editor"
+      ],
+      "a": 1,
+      "e": "The kernel executes in supervisor/kernel mode with full access to hardware, exposing controlled services to user programs via system calls.",
+      "img": null,
+      "sourceId": "OS/9"
+    },
+    {
+      "q": "How do Monolithic Kernels differ from Microkernels?",
+      "o": [
+        "Microkernels put every service (file system, drivers, networking) into kernel space; monolithic kernels move them to user space",
+        "Monolithic kernels run core OS services together in kernel space for speed; microkernels keep only minimal functions (IPC, basic scheduling, memory) in kernel space and run other services in user space",
+        "Microkernels cannot use IPC",
+        "Monolithic kernels cannot run on x86 processors"
+      ],
+      "a": 1,
+      "e": "Monolithic kernels (traditional Linux) offer lower overhead and high speed; microkernels (e.g., QNX, MINIX) offer better modularity, isolation, and reliability.",
+      "img": null,
+      "sourceId": "OS/10"
+    },
+    {
+      "q": "What is a System Call?",
+      "o": [
+        "A hardware interrupt triggered by a keyboard key",
+        "The programmatic interface through which a user-mode process requests a privileged service from the OS kernel",
+        "A telephone alert sent by a network router",
+        "A compiler syntax error"
+      ],
+      "a": 1,
+      "e": "User programs cannot access hardware directly; they invoke system calls (e.g., fork(), read(), write(), open()) to transition safely into kernel mode via a software interrupt/trap.",
+      "img": null,
+      "sourceId": "OS/11"
+    },
+    {
+      "q": "What is Dual-Mode Operation (User Mode vs. Kernel Mode) in modern OS hardware?",
+      "o": [
+        "Running two monitors simultaneously",
+        "A hardware protection mechanism (using a mode bit) that prevents user programs from executing privileged instructions that could crash the system",
+        "Dual-booting Windows and Linux",
+        "Switching between 32-bit and 64-bit apps"
+      ],
+      "a": 1,
+      "e": "The mode bit is 0 for Kernel Mode and 1 for User Mode. Privileged instructions (like halting the CPU or modifying page tables) are allowed only in Kernel Mode.",
+      "img": null,
+      "sourceId": "OS/12"
+    },
+    {
+      "q": "What is Spooling (Simultaneous Peripheral Operations On-Line)?",
+      "o": [
+        "Compressing images before emailing",
+        "Buffering data for slow peripheral devices (like printers) on disk so the CPU can continue working without waiting",
+        "Increasing RAM voltage",
+        "Encrypting network packets"
+      ],
+      "a": 1,
+      "e": "Print spooling lets multiple programs submit print jobs simultaneously to a disk queue while the printer processes them sequentially.",
+      "img": null,
+      "sourceId": "OS/13"
+    },
+    {
+      "q": "Which component acts as a command-line or graphical intermediary between the user and the OS kernel?",
+      "o": [
+        "ALU",
+        "Shell",
+        "Cache controller",
+        "Linker"
+      ],
+      "a": 1,
+      "e": "The shell (e.g., Bash, PowerShell, GUI desktop) interprets user commands and invokes the necessary OS system calls.",
+      "img": null,
+      "sourceId": "OS/14"
+    },
+    {
+      "q": "What is a Clustered System compared to a standard SMP system?",
+      "o": [
+        "Clustered systems link two or more individual computer systems together to share storage and provide high availability/failover",
+        "Clustered systems use only one shared CPU register",
+        "Clustered systems cannot connect to a LAN",
+        "SMP systems require separate power grids"
+      ],
+      "a": 0,
+      "e": "Clustering provides high availability (active-passive or active-active failover) and high-performance parallel computing.",
+      "img": null,
+      "sourceId": "OS/15"
+    },
+    {
+      "q": "Which property of interrupts is directly supported by handling them in a FIFO (First-In, First-Out) queue? (PYQ Pattern Match)",
+      "o": [
+        "Skipping repeated interrupts permanently",
+        "Processing interrupts in the exact order in which they were generated",
+        "Merging unrelated interrupts into one",
+        "Prioritizing slow devices over CPU faults"
+      ],
+      "a": 1,
+      "e": "FIFO queues process items sequentially in arrival order, ensuring earlier interrupts are serviced before later ones of equal priority.",
+      "img": null,
+      "sourceId": "OS/16"
+    },
+    {
+      "q": "What happens during a Trap (Software Interrupt)?",
+      "o": [
+        "A hard disk physically disconnects",
+        "An exceptional condition (e.g., division by zero) or an explicit system call transfers control to the OS kernel",
+        "The CPU shuts down permanently",
+        "A user logs out normally"
+      ],
+      "a": 1,
+      "e": "Traps are synchronous interrupts generated by the currently executing instruction itself.",
+      "img": null,
+      "sourceId": "OS/17"
+    },
+    {
+      "q": "Which of the following is an example of an Embedded Operating System?",
+      "o": [
+        "Windows 11 Enterprise Server",
+        "RTOS running inside a smart washing machine, microwave, or automotive ECU",
+        "Standard desktop Ubuntu",
+        "Database mainframe OS"
+      ],
+      "a": 1,
+      "e": "Embedded OSs are stripped-down, resource-constrained systems designed for dedicated hardware appliances.",
+      "img": null,
+      "sourceId": "OS/18"
+    },
+    {
+      "q": "What is the difference between a Program and a Process?",
+      "o": [
+        "A program is an active entity in RAM; a process is a passive file on disk",
+        "A program is a passive entity (executable file on disk); a process is an active instance of a program currently loaded in memory and executing",
+        "Both terms mean the exact same thing",
+        "A process contains multiple programs always"
+      ],
+      "a": 1,
+      "e": "One executable program on disk can spawn multiple independent processes running simultaneously (e.g., multiple browser tabs/instances).",
+      "img": null,
+      "sourceId": "OS/19"
+    },
+    {
+      "q": "Which of the following is NOT typically stored inside a Process Control Block (PCB)?",
+      "o": [
+        "Process ID (PID) and Process State",
+        "Program Counter (PC) and CPU register contents",
+        "CPU scheduling information and memory-management tables",
+        "The full source code comments of the program"
+      ],
+      "a": 3,
+      "e": "A PCB stores PID, state, PC, registers, priority/scheduling info, open file descriptors, accounting info, and page table pointers—not source code comments.",
+      "img": null,
+      "sourceId": "OS/20"
+    },
+    {
+      "q": "What is a Context Switch?",
+      "o": [
+        "Turning off the monitor to save power",
+        "Saving the state (PCB) of the currently running process and loading the saved state of the next scheduled process into the CPU",
+        "Translating C++ code to assembly",
+        "Moving a file from C: to D: drive"
+      ],
+      "a": 1,
+      "e": "Context switching enables multitasking, but the time spent saving/restoring PCBs and flushing caches is pure overhead during which no useful user work is done.",
+      "img": null,
+      "sourceId": "OS/21"
+    },
+    {
+      "q": "A running process requests blocking I/O. Which state transition follows?",
+      "o": [
+        "Ready → Running",
+        "Running → Blocked",
+        "Blocked → Ready",
+        "Running → Terminated"
+      ],
+      "a": 1,
+      "e": "The process must wait for I/O.",
+      "img": null,
+      "sourceId": "OS/22"
+    },
+    {
+      "q": "Which transition occurs when a running process's time quantum expires in Round-Robin scheduling?",
+      "o": [
+        "Running → Waiting",
+        "Running → Ready",
+        "Running → Terminated",
+        "Ready → New"
+      ],
+      "a": 1,
+      "e": "The process is still runnable—it simply yielded the CPU so another ready process can take a turn.",
+      "img": null,
+      "sourceId": "OS/23"
+    },
+    {
+      "q": "What is a Zombie Process in UNIX/Linux?",
+      "o": [
+        "A process consuming 100% CPU in an infinite loop",
+        "A terminated process whose entry remains in the process table because its parent has not yet called wait() to read its exit status",
+        "A process whose parent exited before it did",
+        "A virus hidden in RAM"
+      ],
+      "a": 1,
+      "e": "Zombies hold no memory except their PCB slot until reaped by the parent. An Orphan Process is one still running after its parent terminated (adopted by init/systemd).",
+      "img": null,
+      "sourceId": "OS/24"
+    },
+    {
+      "q": "Which sections make up the standard memory layout of a running process?",
+      "o": [
+        "Text (code), Data (globals/statics), Heap (dynamic allocation), and Stack (function calls/locals)",
+        "BIOS, CMOS, MBR, and FAT",
+        "Cache, Register, ROM, and USB",
+        "HTML, CSS, JS, and DOM"
+      ],
+      "a": 0,
+      "e": "The stack typically grows downward and the heap grows upward inside the process's virtual address space.",
+      "img": null,
+      "sourceId": "OS/25"
+    },
+    {
+      "q": "What is the key difference between a Process and a Thread?",
+      "o": [
+        "Threads within the same process share the code, data, heap, and open files, while each thread has its own stack, registers, and program counter",
+        "Processes share the exact same stack automatically",
+        "Threads are heavier to create and switch than processes",
+        "A process cannot contain more than one thread"
+      ],
+      "a": 0,
+      "e": "Because threads share an address space, creating and context-switching threads is much faster than processes.",
+      "img": null,
+      "sourceId": "OS/26"
+    },
+    {
+      "q": "What does the fork() system call return to the parent process and child process on success?",
+      "o": [
+        "0 to parent; child PID to child",
+        "Child's PID (positive integer) to parent; 0 to child",
+        "-1 to both",
+        "1 to both"
+      ],
+      "a": 1,
+      "e": "Returning -1 to the parent indicates fork() failed.",
+      "img": null,
+      "sourceId": "OS/27"
+    },
+    {
+      "q": "What are the two primary models of Inter-Process Communication (IPC)?",
+      "o": [
+        "Shared Memory and Message Passing",
+        "Polling and Interrupts",
+        "Paging and Segmentation",
+        "Static and Dynamic linking"
+      ],
+      "a": 0,
+      "e": "Shared memory is faster after setup (no kernel intervention per read/write), while message passing is easier to implement safely in distributed systems.",
+      "img": null,
+      "sourceId": "OS/28"
+    },
+    {
+      "q": "Which OS component moves processes between the Ready queue and the CPU?",
+      "o": [
+        "Long-term scheduler",
+        "Short-term scheduler (CPU scheduler)",
+        "Disk controller",
+        "Loader"
+      ],
+      "a": 1,
+      "e": "The short-term scheduler runs very frequently (milliseconds) to pick which ready process gets the CPU next.",
+      "img": null,
+      "sourceId": "OS/29"
+    },
+    {
+      "q": "What is the primary role of the Dispatcher?",
+      "o": [
+        "Compiling C++ code",
+        "Performing the actual context switch, switching to user mode, and jumping to the proper instruction location to resume the selected process",
+        "Deleting zombie processes from disk",
+        "Allocating IP addresses"
+      ],
+      "a": 1,
+      "e": "Dispatch latency is the time taken by the dispatcher to stop one process and start another running.",
+      "img": null,
+      "sourceId": "OS/30"
+    },
+    {
+      "q": "Which statement accurately defines Non-Preemptive Scheduling? (PYQ Pattern Match)",
+      "o": [
+        "A process can be forcibly interrupted at any clock tick",
+        "Once the CPU is allocated to a process, it keeps the CPU until it finishes or voluntarily blocks for I/O",
+        "It always uses a fixed time quantum",
+        "It prioritizes only the shortest process"
+      ],
+      "a": 1,
+      "e": "Non-preemptive scheduling (e.g., FCFS, non-preemptive SJF) never forcibly revokes the CPU from a running process.",
+      "img": null,
+      "sourceId": "OS/31"
+    },
+    {
+      "q": "Which pair of CPU scheduling algorithms may suffer from Starvation (Indefinite Blocking)? (PYQ Pattern Match)",
+      "o": [
+        "HRRN and SRTF",
+        "FCFS and Round-Robin",
+        "SJF and SRTF (and static Priority scheduling)",
+        "Only Round-Robin"
+      ],
+      "a": 2,
+      "e": "In SJF, SRTF, and Priority scheduling, a steady stream of shorter or higher-priority jobs can indefinitely delay long or low-priority jobs. HRRN (Highest Response Ratio Next) and Aging prevent starvation.",
+      "img": null,
+      "sourceId": "OS/32"
+    },
+    {
+      "q": "What is the Convoy Effect in CPU scheduling?",
+      "o": [
+        "Short processes getting stuck waiting behind one very long CPU-bound process in FCFS scheduling",
+        "Too many interrupts occurring at once",
+        "A deadlock between two printers",
+        "Memory fragmentation near the start of the free list"
+      ],
+      "a": 0,
+      "e": "FCFS suffers badly from the convoy effect, leading to poor average waiting time and low I/O device utilization.",
+      "img": null,
+      "sourceId": "OS/33"
+    },
+    {
+      "q": "Which scheduling criterion measures the total time from process submission (arrival) to process completion?",
+      "o": [
+        "Waiting Time",
+        "Turnaround Time (CT - AT)",
+        "Response Time",
+        "Throughput"
+      ],
+      "a": 1,
+      "e": "Turnaround Time = Completion Time - Arrival Time. Waiting Time = Turnaround Time - Burst Time.",
+      "img": null,
+      "sourceId": "OS/34"
+    },
+    {
+      "q": "Which scheduling algorithm minimizes the average waiting time for a given set of processes (theoretically optimal)?",
+      "o": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest Job First (SJF) / SRTF",
+        "Round-Robin (RR)",
+        "LIFO"
+      ],
+      "a": 1,
+      "e": "Executing shorter jobs first reduces waiting time for all subsequent jobs, though true burst times are unknown in advance and must be estimated using exponential averaging.",
+      "img": null,
+      "sourceId": "OS/35"
+    },
+    {
+      "q": "In Round-Robin (RR) scheduling, what happens if the time quantum (q) is made extremely large?",
+      "o": [
+        "It causes infinite context switching",
+        "It degenerates into First-Come, First-Served (FCFS) scheduling",
+        "It behaves like Shortest Remaining Time First",
+        "All processes finish instantly"
+      ],
+      "a": 1,
+      "e": "Conversely, if q is too small, context-switch overhead dominates CPU time.",
+      "img": null,
+      "sourceId": "OS/36"
+    },
+    {
+      "q": "Which technique prevents starvation in Priority Scheduling?",
+      "o": [
+        "Aging (gradually increasing the priority of processes that wait in the ready queue for a long time)",
+        "Increasing the page size",
+        "Disabling interrupts",
+        "Using a smaller hard disk"
+      ],
+      "a": 0,
+      "e": "Aging ensures even the lowest-priority job eventually rises high enough to execute.",
+      "img": null,
+      "sourceId": "OS/37"
+    },
+    {
+      "q": "Which scheduler controls the Degree of Multiprogramming (number of processes resident in memory)?",
+      "o": [
+        "Short-term scheduler",
+        "Long-term scheduler (Job scheduler)",
+        "Medium-term scheduler",
+        "Dispatcher"
+      ],
+      "a": 1,
+      "e": "The long-term scheduler admits jobs from disk into memory, trying to maintain a good mix of I/O-bound and CPU-bound processes.",
+      "img": null,
+      "sourceId": "OS/38"
+    },
+    {
+      "q": "What is the role of the Medium-Term Scheduler?",
+      "o": [
+        "Selecting which instruction the ALU executes next",
+        "Swapping partially executed processes out of main memory to disk (and later back in) to relieve memory pressure",
+        "Compiling kernel modules",
+        "Assigning MAC addresses"
+      ],
+      "a": 1,
+      "e": "Medium-term scheduling reduces the degree of multiprogramming temporarily via swapping.",
+      "img": null,
+      "sourceId": "OS/39"
+    },
+    {
+      "q": "What is Response Time in an interactive system?",
+      "o": [
+        "Total time spent executing on the CPU",
+        "Time from submission of a request until the first response is produced (not completion)",
+        "Total number of processes completed per hour",
+        "Time spent writing to disk"
+      ],
+      "a": 1,
+      "e": "Interactive users care most about fast initial response, which is why Round-Robin is widely used in time-sharing systems.",
+      "img": null,
+      "sourceId": "OS/40"
+    },
+    {
+      "q": "How does Highest Response Ratio Next (HRRN) calculate the Response Ratio?",
+      "o": [
+        "(Waiting time + Burst time) / Burst time",
+        "Burst time / Waiting time",
+        "Arrival time × Priority",
+        "Completion time − Priority"
+      ],
+      "a": 0,
+      "e": "As a process waits longer, its waiting time grows, increasing its response ratio— naturally preventing starvation while still favoring shorter jobs.",
+      "img": null,
+      "sourceId": "OS/41"
+    },
+    {
+      "q": "Three processes arrive at time zero with CPU bursts of 6, 2 and 4 units. What is the mean waiting time under non-preemptive SJF?",
+      "o": [
+        "2",
+        "2.67",
+        "4",
+        "6"
+      ],
+      "a": 1,
+      "e": "In order 2, 4, 6 the waits are 0, 2, 6. The mean is 8/3. The original choices omitted this value.",
+      "img": null,
+      "sourceId": "OS/43"
+    },
+    {
+      "q": "Which scheduling algorithm is best suited for Multilevel Feedback Queue (MLFQ) systems?",
+      "o": [
+        "Fixed FCFS only",
+        "Moving processes dynamically between priority queues based on their observed CPU burst behavior (rewarding I/O-bound/interactive jobs with higher priority)",
+        "Running all processes in LIFO order",
+        "Ignoring all burst history"
+      ],
+      "a": 1,
+      "e": "MLFQ is the most general and widely used practical scheduler in modern OSs because it adapts without needing advance knowledge of burst times.",
+      "img": null,
+      "sourceId": "OS/44"
+    },
+    {
+      "q": "Which term measures the number of processes that complete their execution per unit of time?",
+      "o": [
+        "Latency",
+        "Throughput",
+        "Turnaround time",
+        "Utilization"
+      ],
+      "a": 1,
+      "e": "Higher throughput indicates more work completed per second/minute.",
+      "img": null,
+      "sourceId": "OS/45"
+    },
+    {
+      "q": "Why should a I/O-bound process generally receive higher scheduling priority than a CPU- bound process?",
+      "o": [
+        "To keep I/O devices busy and maintain snappy interactive responsiveness, since I/O-bound processes use the CPU in very short bursts",
+        "Because I/O-bound processes never use RAM",
+        "Because CPU-bound processes cannot be preempted",
+        "To double the disk capacity"
+      ],
+      "a": 0,
+      "e": "Letting short CPU bursts run quickly keeps both CPU and I/O devices overlapping effectively.",
+      "img": null,
+      "sourceId": "OS/46"
+    },
+    {
+      "q": "Which algorithm is inherently preemptive?",
+      "o": [
+        "FCFS",
+        "Non-preemptive SJF",
+        "Round-Robin (RR)",
+        "Cooperative scheduling"
+      ],
+      "a": 2,
+      "e": "Round-Robin relies on a hardware timer interrupt to preempt processes after each time quantum.",
+      "img": null,
+      "sourceId": "OS/47"
+    },
+    {
+      "q": "In round robin with n ready processes including the current one, quantum q and no overhead, what is the maximum wait between consecutive turns?",
+      "o": [
+        "nq",
+        "(n − 1)q",
+        "q/n",
+        "2q"
+      ],
+      "a": 1,
+      "e": "At most n − 1 other processes take a quantum.",
+      "img": null,
+      "sourceId": "OS/48"
+    },
+    {
+      "q": "Which four Coffman conditions must hold simultaneously for a deadlock to occur?",
+      "o": [
+        "Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait",
+        "Starvation, Aging, Preemption, Thrashing",
+        "Paging, Swapping, Allocation, Coalescing",
+        "Authentication, Encryption, Integrity, Availability"
+      ],
+      "a": 0,
+      "e": "Breaking any one of these four necessary conditions prevents deadlock.",
+      "img": null,
+      "sourceId": "OS/49"
+    },
+    {
+      "q": "Which Coffman condition is violated by requiring a process to request all its required resources at once before execution (or release all held resources before requesting new ones)?",
+      "o": [
+        "Mutual Exclusion",
+        "Hold and Wait",
+        "No Preemption",
+        "Circular Wait"
+      ],
+      "a": 1,
+      "e": "Preventing Hold and Wait stops a process from holding some resources while waiting indefinitely for others, though it causes low resource utilization.",
+      "img": null,
+      "sourceId": "OS/50"
+    },
+    {
+      "q": "Which practical strategy prevents Circular Wait in deadlock prevention?",
+      "o": [
+        "Disabling interrupts",
+        "Imposing a strict global numerical ordering on all resource types and requiring processes to request resources only in strictly increasing order",
+        "Adding more RAM",
+        "Using FIFO queues"
+      ],
+      "a": 1,
+      "e": "If every process acquires resources in ascending order (R_1 < R_2 < R_3), a cycle in the resource allocation graph cannot form.",
+      "img": null,
+      "sourceId": "OS/51"
+    }
+  ]
+}
